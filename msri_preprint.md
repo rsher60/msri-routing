@@ -5,7 +5,7 @@ author: "Riddhiman Sherlekar"
 
 <!-- ABSTRACT -->
 
-A document pipeline can save on inference by routing each PDF. If its text extracts cleanly, plain text extraction and a small language model (SLM) can handle it; if not, it goes to OCR, a vision-language model (VLM) or a larger model. The routing signal has to be computed before inference and cost little next to the inference it saves. A natural choice is how structurally complex a document looks. We test whether that signal predicts what the router depends on, namely whether cheap text extraction will lose content. We build a five-tier rubric on which annotators judge, from the visible layout alone, how hard a document will be for automated extraction, and double-annotate 90 born-digital PDFs from five document families (weighted Cohen's κ = 0.56 on a first independent pass). MSRI (Multimodal Structural Richness Index), a closed-form layout score computed with `pdfplumber` in a median 0.8 s per document on a CPU, reaches leave-one-out κ = 0.38, statistically tied with XGBoost (0.33) and a raw layout-box count (0.37); a 3B zero-shot VLM scores 0.06 and runs about 280 times slower on a 139-page filing. In a pre-registered experiment we then measure how much text `pdfplumber` loses against a Docling reference checked on 30 sampled pages. Neither MSRI nor the human ratings predict it. Spearman's ρ with 4-gram sequence loss is −0.22 for MSRI (95% CI −0.43 to −0.003; the upper bound reaches zero after a disclosed markup correction) and −0.06 for the human tiers. SEC 10-K filings, rated among the most complex, lose 2.5% to 7.4% of their word sequence; arXiv papers lose a median of 51%, mostly because on 32 of 47 the extractor drops the spaces between words, a failure found at every complexity tier. Since text lost at extraction never reaches the model, we argue that a router should choose the extraction path from a direct quality signal before it chooses between small and large models.
+A document pipeline can save on inference by routing each PDF. If its text extracts cleanly, plain text extraction and a small language model (SLM) can handle it; if not, it goes to OCR, a vision-language model (VLM) or a larger model. The routing signal has to be computed before inference and cost little next to the inference it saves. A natural choice is how structurally complex a document looks. We test whether that signal predicts whether cheap text extraction will lose content. We build a five-tier rubric on which annotators judge, from the visible layout alone, how hard a document will be for automated extraction, and double-annotate 90 born-digital PDFs from five document families (weighted Cohen's κ = 0.56 on a first independent pass). MSRI (Multimodal Structural Richness Index), a closed-form layout score computed with `pdfplumber` in a median 0.8 s per document on a CPU, reaches leave-one-out κ = 0.38, statistically tied with XGBoost (0.33) and a raw layout-box count (0.37); a 3B zero-shot VLM scores 0.06 and runs about 280 times slower on a 139-page filing. In a pre-registered experiment we then measure how much text `pdfplumber` loses against a Docling reference checked on 30 sampled pages. Neither MSRI nor the human ratings predict it. Spearman's ρ with 4-gram sequence loss is −0.22 for MSRI (95% CI −0.43 to −0.003; the upper bound reaches zero after a disclosed markup correction) and −0.06 for the human tiers. SEC 10-K filings, rated among the most complex, lose 2.5% to 7.4% of their word sequence; arXiv papers lose a median of 51%, mostly because on 32 of 47 the extractor drops the spaces between words, a failure found at every complexity tier. Since text lost at extraction never reaches the model, we argue that a router should choose the extraction path from a direct quality signal before it chooses between small and large models.
 
 <!-- BODY -->
 
@@ -185,7 +185,7 @@ Our next study will test such estimates, computed from the cheap extraction itse
 
 ## AI Use Statement {-}
 
-Generative AI tools were used for coding assistance and draft editing. \confirm{Check that this matches how you used AI tools; edit if not.}
+Generative AI tools were used for coding assistance and draft editing.
 
 ## Reproducibility Statement {-}
 
@@ -193,7 +193,7 @@ Code, configuration, per-document losses and a full technical report are in the 
 
 ## Ethics Statement {-}
 
-Human annotation consisted of rating the visual layout of documents on a five-tier rubric. Annotators are referred to by role only, and no information about them is reported. Annotators were not paid. \confirm{State where the 110 documents came from and that they are public or licensed for this use.}
+Human annotation consisted of rating the visual layout of documents on a five-tier rubric. Annotators are referred to by role only, and no information about them is reported. Annotators were not paid. All 110 documents are publicly available. They are not redistributed with the code; the repository lists each file's name and SHA-256 hash.
 
 <!-- APPENDIX -->
 
