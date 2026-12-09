@@ -1,0 +1,17 @@
+{
+  "primary_metric": "sequence_loss",
+  "ngram_n": 4,
+  "primary_set": "all_90",
+  "sensitivity_set": {"scanned_page_fraction_lt": 0.1},
+  "primary_test": "spearman(overall_msri, sequence_loss)",
+  "primary_comparison": "paired_bootstrap(spearman(overall_msri) - spearman(total_boxes))",
+  "n_bootstrap": 2000,
+  "bootstrap_seed": 20261205,
+  "ci": 0.95,
+  "predictors": ["overall_msri", "total_boxes", "total_tables", "total_pages", "total_words", "table_share", "gold_mean", "vlm_tier"],
+  "secondary_metrics": ["text_loss", "order_loss", "table_row_loss"],
+  "high_loss_threshold": "median_of_primary_set",
+  "table_row_min_cells": 2,
+  "spotcheck": {"n_docs_per_tier": 3, "pages_per_doc": 2, "seed": 20261205, "min_table_heavy": 3, "table_heavy_prefixes": ["10k", "pb-"], "force_scanned_fraction_ge": 0.1, "accept_min_pages": 24, "accept_ratings": ["usable", "minor"]},
+  "docling": {"do_ocr": true, "do_table_structure": true, "table_mode": "accurate", "document_timeout_s": 1800}
+}

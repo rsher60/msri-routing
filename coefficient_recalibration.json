@@ -1,0 +1,36 @@
+{
+  "run_timestamp": "2026-08-19T19:48:18.026288",
+  "n_documents": 90,
+  "gold_definition": "mean(A1, A2), A3 excluded (IRR outlier)",
+  "human_ceiling_eval_set": {
+    "spearman": 0.9156,
+    "weighted_kappa": 0.8631
+  },
+  "baseline_raw_spearman": 0.592,
+  "model_C_quantile": {
+    "method": "rank/quantile calibration to gold class frequencies (LOO)",
+    "loo_weighted_kappa": 0.378,
+    "loo_spearman": 0.549
+  },
+  "model_A_scale_only": {
+    "formula": "gold = a + b*overall_msri",
+    "a": 1.7745,
+    "b": 0.4722,
+    "loo_weighted_kappa": 0.2778,
+    "loo_spearman": 0.5777
+  },
+  "model_B_reweighted": {
+    "formula": "gold = a + b_t*A_text + b_v*A_vis + b_b*A_tab",
+    "a": 1.7357,
+    "b_text": 0.1039,
+    "b_vis": 0.1325,
+    "b_tab": 0.1519,
+    "recovered_internal_weights": {
+      "text": 0.2676,
+      "visuals": 0.3411,
+      "tables": 0.3912
+    },
+    "loo_weighted_kappa": 0.2883,
+    "loo_spearman": 0.5711
+  }
+}

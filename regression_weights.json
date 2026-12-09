@@ -1,0 +1,51 @@
+{
+  "run_timestamp": "2026-08-19T19:50:13.755023",
+  "gold_source": "gold_labels_full.csv",
+  "n_documents": 90,
+  "n_rescored": 39,
+  "n_original_agreement": 51,
+  "regression_fit": {
+    "formula": "gold_mean = a + b_t*A_text + b_v*A_vis + b_b*A_tab",
+    "a": 1.7357,
+    "b_text": 0.1039,
+    "b_vis": 0.1325,
+    "b_tab": 0.1519
+  },
+  "new_weights_text_vis_tab": [
+    0.2676,
+    0.3411,
+    0.3912
+  ],
+  "current_weights_text_vis_tab": [
+    0.2,
+    0.51,
+    0.3
+  ],
+  "model_B_linear_scale_only": {
+    "loo_weighted_kappa": 0.2883,
+    "loo_spearman": 0.5711,
+    "beats_current_scale_only": true,
+    "beats_current_quantile_calib": false
+  },
+  "model_D_new_weights_plus_quantile_calib": {
+    "method": "nested LOO: weights AND quantile thresholds refit per fold from training data only",
+    "loo_weighted_kappa": 0.3418,
+    "loo_spearman": 0.5455,
+    "fold_weights_mean_text_vis_tab": [
+      0.2677,
+      0.341,
+      0.3913
+    ],
+    "fold_weights_std_text_vis_tab": [
+      0.0151,
+      0.0173,
+      0.0191
+    ],
+    "beats_current_quantile_calib": false
+  },
+  "current_formula_reference": {
+    "scale_only_loo_weighted_kappa": 0.278,
+    "quantile_calib_loo_weighted_kappa": 0.378
+  },
+  "recommendation": "keep_current_weights"
+}

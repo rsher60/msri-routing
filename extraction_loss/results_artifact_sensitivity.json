@@ -1,0 +1,929 @@
+{
+  "pre_registered": false,
+  "reason": "final code review: Docling markdown artifacts and repeated merged cells counted as loss",
+  "prereg_commit": "5209485d7f696475d3f046985c14415f3b888ae3",
+  "n_primary": 90,
+  "primary": {
+    "rho": -0.20584688455808242,
+    "ci": [
+      -0.4100376063553571,
+      0.010041250912031152
+    ],
+    "n": 90
+  },
+  "primary_comparison": {
+    "diff": 0.047241702177652056,
+    "ci": [
+      -0.05523412935114412,
+      0.15192624470485533
+    ],
+    "excludes_zero": false,
+    "n": 90
+  },
+  "sensitivity": {
+    "rho": -0.22111172262184597,
+    "ci": [
+      -0.4162571151739881,
+      -0.004177506345673623
+    ],
+    "n": 88
+  },
+  "by_metric": {
+    "sequence_loss": {
+      "overall_msri": {
+        "rho": -0.20584688455808242,
+        "ci": [
+          -0.4100376063553571,
+          0.010041250912031152
+        ],
+        "n": 90
+      },
+      "total_boxes": {
+        "rho": -0.2530885867357345,
+        "ci": [
+          -0.43852906055519114,
+          -0.05269799947976728
+        ],
+        "n": 90
+      },
+      "total_tables": {
+        "rho": -0.23902707866836836,
+        "ci": [
+          -0.4281627421059324,
+          -0.036041079286367315
+        ],
+        "n": 90
+      },
+      "total_pages": {
+        "rho": -0.28166669995173355,
+        "ci": [
+          -0.4577809166389429,
+          -0.08525380004828993
+        ],
+        "n": 90
+      },
+      "total_words": {
+        "rho": -0.28141977544367985,
+        "ci": [
+          -0.4660449331180216,
+          -0.07418350380678469
+        ],
+        "n": 90
+      },
+      "table_share": {
+        "rho": -0.05130737919184739,
+        "ci": [
+          -0.2520227318272972,
+          0.14506540766238463
+        ],
+        "n": 90
+      },
+      "gold_mean": {
+        "rho": -0.04150672340201199,
+        "ci": [
+          -0.26863088325302703,
+          0.17638642916041355
+        ],
+        "n": 90
+      },
+      "vlm_tier": {
+        "rho": -0.112837270067652,
+        "ci": [
+          -0.32545065001306445,
+          0.11250582184800377
+        ],
+        "n": 87
+      }
+    },
+    "text_loss": {
+      "overall_msri": {
+        "rho": 0.08368214613578062,
+        "ci": [
+          -0.12738263992030793,
+          0.27084271819585953
+        ],
+        "n": 90
+      },
+      "total_boxes": {
+        "rho": 0.07170527674555163,
+        "ci": [
+          -0.13629957696922596,
+          0.2649869339374922
+        ],
+        "n": 90
+      },
+      "total_tables": {
+        "rho": 0.09289914512446959,
+        "ci": [
+          -0.12115065566734745,
+          0.29438049853128967
+        ],
+        "n": 90
+      },
+      "total_pages": {
+        "rho": 0.05745878741812355,
+        "ci": [
+          -0.15375993671194135,
+          0.2553031209887205
+        ],
+        "n": 90
+      },
+      "total_words": {
+        "rho": 0.029040861347996445,
+        "ci": [
+          -0.19163853371062547,
+          0.23872740622172725
+        ],
+        "n": 90
+      },
+      "table_share": {
+        "rho": 0.10225256927982164,
+        "ci": [
+          -0.10991278666752745,
+          0.297142020533897
+        ],
+        "n": 90
+      },
+      "gold_mean": {
+        "rho": 0.05831883114526891,
+        "ci": [
+          -0.15414937863798833,
+          0.2504308207439899
+        ],
+        "n": 90
+      },
+      "vlm_tier": {
+        "rho": -0.01193193232694893,
+        "ci": [
+          -0.216156478564964,
+          0.19314923928540692
+        ],
+        "n": 87
+      }
+    },
+    "order_loss": {
+      "overall_msri": {
+        "rho": -0.26643124375140775,
+        "ci": [
+          -0.47679129617086113,
+          -0.02919349027391424
+        ],
+        "n": 90
+      },
+      "total_boxes": {
+        "rho": -0.39072747884222053,
+        "ci": [
+          -0.5794001521023313,
+          -0.1692220500255651
+        ],
+        "n": 90
+      },
+      "total_tables": {
+        "rho": -0.38390295776476585,
+        "ci": [
+          -0.5625519680363529,
+          -0.16173918026000356
+        ],
+        "n": 90
+      },
+      "total_pages": {
+        "rho": -0.4635755854413736,
+        "ci": [
+          -0.6364521564068039,
+          -0.2543234130285788
+        ],
+        "n": 90
+      },
+      "total_words": {
+        "rho": -0.3140825129235126,
+        "ci": [
+          -0.5073255339080219,
+          -0.08669170401182542
+        ],
+        "n": 90
+      },
+      "table_share": {
+        "rho": -0.23739026287721593,
+        "ci": [
+          -0.43795690137673493,
+          -0.014095479949789968
+        ],
+        "n": 90
+      },
+      "gold_mean": {
+        "rho": -0.0722744721518788,
+        "ci": [
+          -0.2916279231997257,
+          0.14059515983275575
+        ],
+        "n": 90
+      },
+      "vlm_tier": {
+        "rho": -0.08445248295769563,
+        "ci": [
+          -0.29903179736614766,
+          0.1360673321233038
+        ],
+        "n": 87
+      }
+    },
+    "table_row_loss": {
+      "overall_msri": {
+        "rho": -0.2853724833710187,
+        "ci": [
+          -0.5226566718194623,
+          -0.01915092080464251
+        ],
+        "n": 56
+      },
+      "total_boxes": {
+        "rho": -0.3477153480508533,
+        "ci": [
+          -0.5664168286526817,
+          -0.08564877578725012
+        ],
+        "n": 56
+      },
+      "total_tables": {
+        "rho": -0.32708621563744666,
+        "ci": [
+          -0.5500513629649244,
+          -0.04901746684589586
+        ],
+        "n": 56
+      },
+      "total_pages": {
+        "rho": -0.36168478416147565,
+        "ci": [
+          -0.5658838081224521,
+          -0.09660527401819598
+        ],
+        "n": 56
+      },
+      "total_words": {
+        "rho": -0.3232102291000543,
+        "ci": [
+          -0.5341182575666034,
+          -0.057684841246091814
+        ],
+        "n": 56
+      },
+      "table_share": {
+        "rho": 0.03154854499358609,
+        "ci": [
+          -0.27915060100023925,
+          0.33995152426281555
+        ],
+        "n": 56
+      },
+      "gold_mean": {
+        "rho": -0.24415633565914505,
+        "ci": [
+          -0.4880353067891682,
+          0.02077130033026511
+        ],
+        "n": 56
+      },
+      "vlm_tier": {
+        "rho": 0.017675748866117582,
+        "ci": [
+          -0.2660796373399671,
+          0.29795892760003057
+        ],
+        "n": 54
+      }
+    }
+  },
+  "per_doc": [
+    {
+      "norm": "10k-2025-cisco-full-annual-report",
+      "sequence_loss": 0.060210056135691414,
+      "text_loss": 0.006428151076639854,
+      "order_loss": 0.05378190505905156,
+      "table_row_loss": 0.13802816901408452
+    },
+    {
+      "norm": "10k-goog-10-k-2025",
+      "sequence_loss": 0.04987969293052741,
+      "text_loss": 0.012087303557448137,
+      "order_loss": 0.03779238937307927,
+      "table_row_loss": 0.21224489795918366
+    },
+    {
+      "norm": "10k-amazon",
+      "sequence_loss": 0.02473456454397127,
+      "text_loss": 0.008606828714650572,
+      "order_loss": 0.0161277358293207,
+      "table_row_loss": 0.07348242811501597
+    },
+    {
+      "norm": "10k-coca-cola-2025",
+      "sequence_loss": 0.026377554316229235,
+      "text_loss": 0.007945308715077815,
+      "order_loss": 0.01843224560115142,
+      "table_row_loss": 0.276541095890411
+    },
+    {
+      "norm": "10k-ey-2025",
+      "sequence_loss": 0.06625911808760676,
+      "text_loss": 0.030077934729663913,
+      "order_loss": 0.03618118335794285,
+      "table_row_loss": 0.2676056338028169
+    },
+    {
+      "norm": "10k-hsbc-2025",
+      "sequence_loss": 0.04440476721867603,
+      "text_loss": 0.013542466389330321,
+      "order_loss": 0.030862300829345712,
+      "table_row_loss": 0.12240802675585284
+    },
+    {
+      "norm": "10k-nvda-10k",
+      "sequence_loss": 0.04317561018591942,
+      "text_loss": 0.016430994229329143,
+      "order_loss": 0.02674461595659028,
+      "table_row_loss": 0.08791208791208792
+    },
+    {
+      "norm": "10k-oracle",
+      "sequence_loss": 0.03587941557240615,
+      "text_loss": 0.00815048678352992,
+      "order_loss": 0.027728928788876228,
+      "table_row_loss": 0.10902255639097744
+    },
+    {
+      "norm": "10k-target",
+      "sequence_loss": 0.049410290632745935,
+      "text_loss": 0.004602897919163351,
+      "order_loss": 0.04480739271358258,
+      "table_row_loss": 0.19420289855072465
+    },
+    {
+      "norm": "10k-walmart-2025",
+      "sequence_loss": 0.03011073783750151,
+      "text_loss": 0.007978351140764284,
+      "order_loss": 0.022132386696737227,
+      "table_row_loss": 0.08299866131191433
+    },
+    {
+      "norm": "pitchdeckguidelines",
+      "sequence_loss": 0.02252816020025028,
+      "text_loss": 0.0,
+      "order_loss": 0.02252816020025028,
+      "table_row_loss": null
+    },
+    {
+      "norm": "arxiv_1505.02767",
+      "sequence_loss": 0.18595109141637944,
+      "text_loss": 0.04183070866141736,
+      "order_loss": 0.14412038275496208,
+      "table_row_loss": null
+    },
+    {
+      "norm": "arxiv_1505.03305",
+      "sequence_loss": 0.16098515739683572,
+      "text_loss": 0.03553961525921101,
+      "order_loss": 0.1254455421376247,
+      "table_row_loss": 0.3333333333333333
+    },
+    {
+      "norm": "arxiv_1505.03308",
+      "sequence_loss": 0.17677070828331332,
+      "text_loss": 0.0383808095952024,
+      "order_loss": 0.1383898986881109,
+      "table_row_loss": null
+    },
+    {
+      "norm": "arxiv_1606.03963",
+      "sequence_loss": 0.15823293172690767,
+      "text_loss": 0.10395344170178611,
+      "order_loss": 0.05427949002512156,
+      "table_row_loss": 0.8611111111111112
+    },
+    {
+      "norm": "arxiv_1611.04529",
+      "sequence_loss": 0.29534218058808226,
+      "text_loss": 0.20644825793031718,
+      "order_loss": 0.08889392265776508,
+      "table_row_loss": null
+    },
+    {
+      "norm": "arxiv_1704.06910",
+      "sequence_loss": 0.7573544752764448,
+      "text_loss": 0.6257297748123436,
+      "order_loss": 0.13162470046410124,
+      "table_row_loss": null
+    },
+    {
+      "norm": "arxiv_1801.00862",
+      "sequence_loss": 0.13758139534883718,
+      "text_loss": 0.08360457546731148,
+      "order_loss": 0.053976819881525695,
+      "table_row_loss": null
+    },
+    {
+      "norm": "arxiv_1804.03719",
+      "sequence_loss": 0.9334402566158782,
+      "text_loss": 0.7480005908544176,
+      "order_loss": 0.18543966576146054,
+      "table_row_loss": 0.835820895522388
+    },
+    {
+      "norm": "arxiv_2005.06839",
+      "sequence_loss": 0.0365151515151515,
+      "text_loss": 0.01014690292291387,
+      "order_loss": 0.02636824859223763,
+      "table_row_loss": 0.16666666666666666
+    },
+    {
+      "norm": "arxiv_2008.13369",
+      "sequence_loss": 0.9425604771898818,
+      "text_loss": 0.8036660777385158,
+      "order_loss": 0.13889439945136595,
+      "table_row_loss": 0.660377358490566
+    },
+    {
+      "norm": "arxiv_2103.07934",
+      "sequence_loss": 0.9433005820138932,
+      "text_loss": 0.6715680140157677,
+      "order_loss": 0.2717325679981255,
+      "table_row_loss": 1.0
+    },
+    {
+      "norm": "arxiv_2112.01298",
+      "sequence_loss": 0.2748204807992507,
+      "text_loss": 0.19648849005072178,
+      "order_loss": 0.07833199074852892,
+      "table_row_loss": null
+    },
+    {
+      "norm": "arxiv_2203.13619",
+      "sequence_loss": 0.19469915839718632,
+      "text_loss": 0.1790557508789553,
+      "order_loss": 0.01564340751823101,
+      "table_row_loss": 0.375
+    },
+    {
+      "norm": "arxiv_2211.02350",
+      "sequence_loss": 0.43866978609625673,
+      "text_loss": 0.19525638884249208,
+      "order_loss": 0.24341339725376465,
+      "table_row_loss": 0.9090909090909091
+    },
+    {
+      "norm": "arxiv_2211.12434",
+      "sequence_loss": 0.8399269628727937,
+      "text_loss": 0.7417982989064398,
+      "order_loss": 0.09812866396635389,
+      "table_row_loss": null
+    },
+    {
+      "norm": "arxiv_2301.01279",
+      "sequence_loss": 0.020968439256377036,
+      "text_loss": 0.0012961762799740262,
+      "order_loss": 0.01967226297640301,
+      "table_row_loss": 0.6
+    },
+    {
+      "norm": "arxiv_2302.12119",
+      "sequence_loss": 0.5088157712064418,
+      "text_loss": 0.27005273383291706,
+      "order_loss": 0.23876303737352478,
+      "table_row_loss": null
+    },
+    {
+      "norm": "arxiv_2306.05212",
+      "sequence_loss": 0.7951491314323172,
+      "text_loss": 0.5533726260641781,
+      "order_loss": 0.2417765053681391,
+      "table_row_loss": null
+    },
+    {
+      "norm": "arxiv_2308.02033",
+      "sequence_loss": 0.7092833876221498,
+      "text_loss": 0.5087433916226108,
+      "order_loss": 0.20053999599953898,
+      "table_row_loss": null
+    },
+    {
+      "norm": "arxiv_2308.12400",
+      "sequence_loss": 0.26138107416879797,
+      "text_loss": 0.17130292493352428,
+      "order_loss": 0.09007814923527369,
+      "table_row_loss": 0.0
+    },
+    {
+      "norm": "arxiv_2312.05276",
+      "sequence_loss": 0.9579748838129141,
+      "text_loss": 0.7681890075128509,
+      "order_loss": 0.18978587630006316,
+      "table_row_loss": 0.8450704225352113
+    },
+    {
+      "norm": "arxiv_2312.06975",
+      "sequence_loss": 0.42843808338518985,
+      "text_loss": 0.1625738265464719,
+      "order_loss": 0.26586425683871795,
+      "table_row_loss": null
+    },
+    {
+      "norm": "arxiv_2401.15284",
+      "sequence_loss": 0.0952432549572001,
+      "text_loss": 0.0014081455805892151,
+      "order_loss": 0.09383510937661088,
+      "table_row_loss": 0.8181818181818182
+    },
+    {
+      "norm": "arxiv_2403.02240",
+      "sequence_loss": 0.6999731158705977,
+      "text_loss": 0.5684465149614764,
+      "order_loss": 0.13152660090912138,
+      "table_row_loss": null
+    },
+    {
+      "norm": "arxiv_2404.08668",
+      "sequence_loss": 0.7981678781240665,
+      "text_loss": 0.5698785586303006,
+      "order_loss": 0.22828931949376596,
+      "table_row_loss": 0.8958333333333334
+    },
+    {
+      "norm": "arxiv_2407.01572",
+      "sequence_loss": 0.05821221477520899,
+      "text_loss": 0.04140942629122124,
+      "order_loss": 0.01680278848398775,
+      "table_row_loss": 0.07086614173228346
+    },
+    {
+      "norm": "arxiv_2407.07093",
+      "sequence_loss": 0.8229516670974412,
+      "text_loss": 0.6522413124919262,
+      "order_loss": 0.17071035460551498,
+      "table_row_loss": 0.7391304347826086
+    },
+    {
+      "norm": "arxiv_2408.00025",
+      "sequence_loss": 0.2637677208287895,
+      "text_loss": 0.1872189671617387,
+      "order_loss": 0.07654875366705083,
+      "table_row_loss": 0.7777777777777778
+    },
+    {
+      "norm": "arxiv_2408.03613",
+      "sequence_loss": 0.4759884081970607,
+      "text_loss": 0.1742369374030005,
+      "order_loss": 0.3017514707940602,
+      "table_row_loss": 0.65625
+    },
+    {
+      "norm": "arxiv_2408.13006",
+      "sequence_loss": 0.6259693262105808,
+      "text_loss": 0.48255663709191143,
+      "order_loss": 0.14341268911866933,
+      "table_row_loss": 0.33663366336633666
+    },
+    {
+      "norm": "arxiv_2501.02842",
+      "sequence_loss": 0.24993503118503113,
+      "text_loss": 0.17927898668398834,
+      "order_loss": 0.07065604450104279,
+      "table_row_loss": null
+    },
+    {
+      "norm": "arxiv_2503.04521",
+      "sequence_loss": 0.6190887353878852,
+      "text_loss": 0.2553290391128229,
+      "order_loss": 0.3637596962750623,
+      "table_row_loss": 0.8235294117647058
+    },
+    {
+      "norm": "arxiv_2504.08817",
+      "sequence_loss": 0.19654471544715446,
+      "text_loss": 0.11497054641478777,
+      "order_loss": 0.0815741690323667,
+      "table_row_loss": null
+    },
+    {
+      "norm": "arxiv_2504.09138",
+      "sequence_loss": 0.48577859627583386,
+      "text_loss": 0.12392638036809811,
+      "order_loss": 0.36185221590773575,
+      "table_row_loss": 0.9
+    },
+    {
+      "norm": "arxiv_2504.16770",
+      "sequence_loss": 0.9344955991875423,
+      "text_loss": 0.8177973270174251,
+      "order_loss": 0.11669827217011719,
+      "table_row_loss": 1.0
+    },
+    {
+      "norm": "arxiv_2506.15909",
+      "sequence_loss": 0.4551521099116781,
+      "text_loss": 0.2036691847346218,
+      "order_loss": 0.2514829251770563,
+      "table_row_loss": null
+    },
+    {
+      "norm": "arxiv_2506.21988",
+      "sequence_loss": 0.9282143996596831,
+      "text_loss": 0.788858175632575,
+      "order_loss": 0.13935622402710812,
+      "table_row_loss": 1.0
+    },
+    {
+      "norm": "arxiv_2508.04217",
+      "sequence_loss": 0.49254200031402107,
+      "text_loss": 0.19146264908976773,
+      "order_loss": 0.30107935122425333,
+      "table_row_loss": 0.14285714285714285
+    },
+    {
+      "norm": "arxiv_2509.09254",
+      "sequence_loss": 0.616706685201567,
+      "text_loss": 0.4268115484237791,
+      "order_loss": 0.1898951367777879,
+      "table_row_loss": 0.4326923076923077
+    },
+    {
+      "norm": "arxiv_2509.11056",
+      "sequence_loss": 0.5027112939416605,
+      "text_loss": 0.1763716235162165,
+      "order_loss": 0.326339670425444,
+      "table_row_loss": 0.8918918918918919
+    },
+    {
+      "norm": "arxiv_2510.00183",
+      "sequence_loss": 0.8253653703244984,
+      "text_loss": 0.6863861386138614,
+      "order_loss": 0.13897923171063697,
+      "table_row_loss": 0.8
+    },
+    {
+      "norm": "arxiv_2510.11852",
+      "sequence_loss": 0.6518117451062058,
+      "text_loss": 0.3702393340270551,
+      "order_loss": 0.28157241107915065,
+      "table_row_loss": 0.22580645161290322
+    },
+    {
+      "norm": "arxiv_2512.10504",
+      "sequence_loss": 0.5800042725913266,
+      "text_loss": 0.24935952177625964,
+      "order_loss": 0.33064475081506695,
+      "table_row_loss": null
+    },
+    {
+      "norm": "arxiv_2512.15072",
+      "sequence_loss": 0.516689529035208,
+      "text_loss": 0.15689635470231977,
+      "order_loss": 0.35979317433288827,
+      "table_row_loss": null
+    },
+    {
+      "norm": "arxiv_2601.16513",
+      "sequence_loss": 0.04260832013818916,
+      "text_loss": 0.018705035971222972,
+      "order_loss": 0.023903284166966188,
+      "table_row_loss": 0.9285714285714286
+    },
+    {
+      "norm": "arxiv_2603.28944",
+      "sequence_loss": 0.518098560837331,
+      "text_loss": 0.36577656675749315,
+      "order_loss": 0.15232199407983782,
+      "table_row_loss": 0.9411764705882353
+    },
+    {
+      "norm": "arxiv_2606.05868",
+      "sequence_loss": 0.6223529411764706,
+      "text_loss": 0.2830262642101137,
+      "order_loss": 0.3393266769663569,
+      "table_row_loss": 0.625
+    },
+    {
+      "norm": "cureus-0010-00000003231",
+      "sequence_loss": 0.04902309058614562,
+      "text_loss": 0.00035486160397446564,
+      "order_loss": 0.04866822898217116,
+      "table_row_loss": null
+    },
+    {
+      "norm": "legal-20m2020-2020-toauthorizethecouncilofthecityofcalgarytoprohibitbusiness",
+      "sequence_loss": 0.06500956022944548,
+      "text_loss": 0.008579599618684486,
+      "order_loss": 0.056429960610761,
+      "table_row_loss": 0.5
+    },
+    {
+      "norm": "legal-32m98-businesslicence-officeconsolidation",
+      "sequence_loss": 0.07366491627860894,
+      "text_loss": 0.0023280003962553586,
+      "order_loss": 0.07133691588235358,
+      "table_row_loss": 0.5336322869955157
+    },
+    {
+      "norm": "legal-33m2016-buildingmaintenancebylaw",
+      "sequence_loss": 0.09872434830837495,
+      "text_loss": 0.004983388704318914,
+      "order_loss": 0.09374095960405604,
+      "table_row_loss": 0.8333333333333334
+    },
+    {
+      "norm": "legal-jus-kb-affidavit-records",
+      "sequence_loss": 0.17299205648720217,
+      "text_loss": 0.0030850594975759815,
+      "order_loss": 0.1699069969896262,
+      "table_row_loss": 0.625
+    },
+    {
+      "norm": "misc-2025-annual-financial-report",
+      "sequence_loss": 0.2137981665939125,
+      "text_loss": 0.0020634511220015694,
+      "order_loss": 0.21173471547191092,
+      "table_row_loss": 0.09984152139461172
+    },
+    {
+      "norm": "pb-apis_bpis_current",
+      "sequence_loss": 0.14967046135410422,
+      "text_loss": 0.0014374700527072237,
+      "order_loss": 0.148232991301397,
+      "table_row_loss": 0.16831683168316833
+    },
+    {
+      "norm": "pb-airbus-commercial-aircraft-cadc",
+      "sequence_loss": 0.0635333018422296,
+      "text_loss": 0.0068444654236488045,
+      "order_loss": 0.0566888364185808,
+      "table_row_loss": 0.06896551724137931
+    },
+    {
+      "norm": "pb-nvidia-h100-nvl-gpu",
+      "sequence_loss": 0.0371036653923994,
+      "text_loss": 0.006292134831460627,
+      "order_loss": 0.03081153056093877,
+      "table_row_loss": 0.15702479338842976
+    },
+    {
+      "norm": "pb-ai-systems-security-assessment-data-sheetpdf",
+      "sequence_loss": 0.27760252365930604,
+      "text_loss": 0.0015698587127158659,
+      "order_loss": 0.2760326649465902,
+      "table_row_loss": null
+    },
+    {
+      "norm": "pb-att-sase-with-pan-solution-brief",
+      "sequence_loss": 0.2502937720329025,
+      "text_loss": 0.008797653958944274,
+      "order_loss": 0.2414961180739582,
+      "table_row_loss": null
+    },
+    {
+      "norm": "pb-falcon-cloud-security-cdr-data-sheetpdf",
+      "sequence_loss": 0.1761786600496278,
+      "text_loss": 0.004950495049504955,
+      "order_loss": 0.17122816500012283,
+      "table_row_loss": null
+    },
+    {
+      "norm": "pb-falcon-shield-key-features-data-sheetpdf",
+      "sequence_loss": 0.014166130070830674,
+      "text_loss": 0.0009649404953361307,
+      "order_loss": 0.013201189575494543,
+      "table_row_loss": null
+    },
+    {
+      "norm": "pb-ipad_pro_11_and_13_inch_per_oct2025",
+      "sequence_loss": 0.2686804451510334,
+      "text_loss": 0.004763795156808248,
+      "order_loss": 0.26391664999422515,
+      "table_row_loss": 0.058823529411764705
+    },
+    {
+      "norm": "pb-next-gen-siem-simplifying-security-data-onboardingpdf",
+      "sequence_loss": 0.12281976744186052,
+      "text_loss": 0.0007251631617113397,
+      "order_loss": 0.12209460428014918,
+      "table_row_loss": null
+    },
+    {
+      "norm": "pb-nvidia-l40s-product-brief",
+      "sequence_loss": 0.037460978147762725,
+      "text_loss": 0.009617884065505566,
+      "order_loss": 0.027843094082257158,
+      "table_row_loss": 0.2066115702479339
+    },
+    {
+      "norm": "pb-palo-alto-networks-ngfw-panorama-solution-brief",
+      "sequence_loss": 0.2921615201900237,
+      "text_loss": 0.0011834319526626835,
+      "order_loss": 0.29097808823736104,
+      "table_row_loss": null
+    },
+    {
+      "norm": "pb-splunk-app-for-aws",
+      "sequence_loss": 0.1920529801324503,
+      "text_loss": 0.0013192612137202797,
+      "order_loss": 0.19073371891873003,
+      "table_row_loss": null
+    },
+    {
+      "norm": "petn4-781-exhibits",
+      "sequence_loss": 0.24061946902654863,
+      "text_loss": 0.0008847208705653475,
+      "order_loss": 0.23973474815598328,
+      "table_row_loss": null
+    },
+    {
+      "norm": "reseach-who-leadership-is-essential-for-the-elimination-of",
+      "sequence_loss": 0.5300429184549356,
+      "text_loss": 0.0149732620320856,
+      "order_loss": 0.51506965642285,
+      "table_row_loss": null
+    },
+    {
+      "norm": "research-annual-report-2025-final-oct-8-2025",
+      "sequence_loss": 0.4390126574667027,
+      "text_loss": 0.045003607503607546,
+      "order_loss": 0.39400904996309516,
+      "table_row_loss": 0.07755102040816327
+    },
+    {
+      "norm": "research-artificial-intelligence-in-health-care--within-tou",
+      "sequence_loss": 0.3594164456233422,
+      "text_loss": 0.006605019815059454,
+      "order_loss": 0.35281142580828273,
+      "table_row_loss": null
+    },
+    {
+      "norm": "research-concerns-about-cardiotoxicity-in-the-hera-trial_la",
+      "sequence_loss": 0.5225872689938398,
+      "text_loss": 0.007164790174002067,
+      "order_loss": 0.5154224788198377,
+      "table_row_loss": null
+    },
+    {
+      "norm": "research-dangerous-words_lancet",
+      "sequence_loss": 0.386052303860523,
+      "text_loss": 0.01985111662531014,
+      "order_loss": 0.3662011872352129,
+      "table_row_loss": null
+    },
+    {
+      "norm": "research-department-of-error_2017_lancet",
+      "sequence_loss": 0.5087538619979403,
+      "text_loss": 0.02566735112936347,
+      "order_loss": 0.4830865108685768,
+      "table_row_loss": null
+    },
+    {
+      "norm": "research-esfframework",
+      "sequence_loss": 0.398857686815802,
+      "text_loss": 0.029541127814613044,
+      "order_loss": 0.369316559001189,
+      "table_row_loss": 0.08163265306122448
+    },
+    {
+      "norm": "research-offline--are-china's-global-ambitions-good-for-glo",
+      "sequence_loss": 0.3476394849785408,
+      "text_loss": 0.009971509971509973,
+      "order_loss": 0.33766797500703083,
+      "table_row_loss": null
+    },
+    {
+      "norm": "research-our-responsibility-to-protect-the-rohingya_lancet",
+      "sequence_loss": 0.386052303860523,
+      "text_loss": 0.01985111662531014,
+      "order_loss": 0.3662011872352129,
+      "table_row_loss": null
+    },
+    {
+      "norm": "research-paper-1407.7260v1",
+      "sequence_loss": 0.33934480476505624,
+      "text_loss": 0.012898958161071561,
+      "order_loss": 0.3264458466039847,
+      "table_row_loss": 0.8
+    },
+    {
+      "norm": "research-paper-41598_2020_article_59514",
+      "sequence_loss": 0.14330770747092447,
+      "text_loss": 0.036446020488573705,
+      "order_loss": 0.10686168698235077,
+      "table_row_loss": 0.6595744680851063
+    },
+    {
+      "norm": "sample-tables",
+      "sequence_loss": 0.20321229050279332,
+      "text_loss": 0.05505226480836234,
+      "order_loss": 0.14816002569443099,
+      "table_row_loss": 0.1658291457286432
+    },
+    {
+      "norm": "ubc_enewsletter_guide",
+      "sequence_loss": 0.31923464249748235,
+      "text_loss": 0.012066365007541435,
+      "order_loss": 0.3071682774899409,
+      "table_row_loss": 0.0
+    }
+  ]
+}

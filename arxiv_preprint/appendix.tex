@@ -1,0 +1,108 @@
+\section{Related Work}
+
+LLM routing systems choose a model per request. RouteLLM \citep{ong2024routellm} learns from preference data to send each query to a strong or a weak model, and FrugalGPT \citep{chen2023frugalgpt} escalates through a cascade of models of increasing cost. Both work from the query and model outputs. Neither looks at the document that accompanies a request, which is the input this paper studies.
+
+PDF conversion systems such as Docling \citep{auer2024docling}, MinerU \citep{wang2024mineru} and Nougat \citep{blecher2023nougat} decide internally whether to trust a text layer, run OCR, or apply a layout or vision model. We use Docling as the reference converter in Section 4. Layout-analysis datasets and models, including PubLayNet \citep{zhong2019publaynet}, DocBank \citep{li2020docbank}, DocLayNet \citep{pfitzmann2022doclaynet} and LayoutLM \citep{xu2020layoutlm}, detect and label page regions. Our complexity score uses the same primitives (text blocks, tables, images) but reduces them to one number validated against human ratings. Readability formulas such as Flesch Reading Ease \citep{flesch1948} are the closest analogue in form: a closed-form score from surface features, though they measure the difficulty of reading text, not its layout.
+
+\section{The Five-Tier Rubric}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.0606}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2121}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.7273}}@{}}
+\caption{Tier definitions, quoted from the annotation guide.}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Tier
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Name
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Definition given to annotators
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Tier
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Name
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Definition given to annotators
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+1 & Flat / Linear & Clean, continuous text with no meaningful layout breaks. Reads like a typed letter or plain essay. A basic text extractor would capture the full content perfectly. \\
+2 & Lightly Segmented & Mostly text-based but with noticeable structural elements --- multi-column layouts, a few small graphics, reference sections, or simple data tables. A text extractor would capture most content but might struggle with column order or skip a figure caption. \\
+3 & Moderate Layouts & Structure actively competes with text for space. Multiple graphic elements, dense data tables, or a complex page hierarchy where text, images, and tables are mixed throughout. A text extractor would produce garbled or incomplete output. \\
+4 & High Structural Deficit & The document cannot be read as text at all, or contains large portions that are image-only. Automated extraction would either fail completely or produce near-useless output without OCR or a vision model. \\
+5 & Extreme / Chaotic & The document's primary content is spatial, schematic, or multi-dimensional in a way that cannot be conveyed by text extraction alone. Structure is deeply nested or visually encoded. Even a vision model would need significant effort to parse it correctly. \\
+\end{longtable}
+
+The guide introduces the task as rating ``how difficult it would be for an automated system to extract and interpret its content'', adding that ``this is about layout and structure, not about how intellectually difficult the topic is''. Each tier also lists visual indicators (for tier 2, a two-column layout, one to three figures, one or two basic tables) and an ``ask yourself'' question. Annotators spent 60 to 90 seconds looking at each document without reading it. The guide includes a seven-step decision tree (for example, ``can you select and copy text from this file? If no, score 4 and stop''). The calibration answer key was revised after annotation: annotators, including one who scored twice months apart, rated a 128-page annual report with 132 tables as tier 5, not the tier 3 we had intended.
+
+\section{The MSRI Formula}
+
+For each page, \texttt{pdfplumber} gives word count \(w\), visual count \(v\) (raster images covering at least 1\% of the page), table count \(b\), and paragraph count \(p\), with \(\mathrm{boxes} = p + b + v\). The densities are
+
+\[
+\varphi_t = \min\!\left(1, \frac{\log(w+1)}{\log(t_{\max}+1)}\right), \qquad
+\psi_v = \min\!\left(1, \frac{v}{v_{\max}}\right), \qquad
+\tau_b = \min\!\left(1, \frac{b}{b_{\max}}\right),
+\]
+
+the fragmentation multiplier is \(L = 1 + \log(1 + \mathrm{boxes})\), and the page score is
+
+\[
+s_{\text{page}} = \left(w_t \varphi_t + w_v \psi_v + w_b \tau_b\right) L .
+\]
+
+The document score over \(N\) pages is
+
+\[
+\text{MSRI} = \left(\frac{1}{N}\sum_{p=1}^{N} s_{\text{page}}\right)\left(1 + \lambda \log N\right).
+\]
+
+Parameters: \(t_{\max}=800\), \(v_{\max}=5\), \(b_{\max}=3\), \(w_t=0.20\), \(w_v=0.51\), \(w_b=0.30\), \(\lambda=1.5\). A page is flagged as scanned if it has fewer than 5 extractable words and at least one visual element, rectangle or vector drawing. If more than half of a document's pages are flagged, its score is set to a fixed 6.5. The rubric puts such documents in tier 4, but 6.5 is above 97\% of evaluation-set scores, so quantile calibration on this corpus would place it in tier 5; a router should act on the scanned flag itself. The override has not been checked against human labels because no such document is in the evaluation set. MSRI ranges from about 0.6 to 8.7 on the corpus before the override.
+
+\section{Annotation Record}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.6364}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.0727}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2909}}@{}}
+\caption{Inter-annotator agreement at each stage.}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Comparison
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+n
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Weighted \ensuremath{\kappa}
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Comparison
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+n
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Weighted \ensuremath{\kappa}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+A1 vs.~A2, first independent pass & 93 & 0.561 \\
+A1 vs.~A2, after blind re-scoring of the 46 disagreements & 90 & 0.863 (Spearman \ensuremath{\rho} 0.916) \\
+A1 vs.~A3, first pass (A3 excluded) & 93 & 0.273 \\
+A3 vs.~A2, first pass (A3 excluded) & 94 & 0.128 \\
+\end{longtable}
+
+Of the 46 re-scored documents, 39 received a new score from both annotators (32 now agree, 7 still disagree and are averaged), and 7 could not be re-scored because the source file could no longer be located; those keep their original scores. Of 93 documents with a consensus label, 3 could not be matched to their feature records and are excluded, leaving 90. Gold tiers in the evaluation set: tier 1, 5 documents; tier 2, 15; tier 3, 21; tier 4, 23; tier 5, 26.
+
+\section{Robustness of the Complexity Score}
+
+None of these checks moved \ensuremath{\kappa} outside the bootstrap noise band. Refitting the weights inside each fold gives 0.27, 0.34 and 0.39 for text, visual and table (stable within 0.02 across folds) and \ensuremath{\kappa} = 0.342. Raising the table cap \(b_{\max}\) from 3 to 8 gives \ensuremath{\kappa} = 0.389. Adding a lines-per-page term for vector graphics gives \ensuremath{\kappa} = 0.413, but the term was not refit under nested cross-validation, so we do not adopt it. Adding 7 hard documents during development reversed the sign of two of these three differences, so differences of a few hundredths of \ensuremath{\kappa} at n = 90 should not be read as directional.

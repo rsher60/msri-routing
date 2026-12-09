@@ -1,0 +1,9 @@
+{
+  "n": 87,
+  "weighted_kappa": 0.0574,
+  "spearman": 0.2237,
+  "median_latency_s": 44.868,
+  "mean_latency_s": 45.237,
+  "total_input_tokens": 398110,
+  "total_output_tokens": 10506
+}

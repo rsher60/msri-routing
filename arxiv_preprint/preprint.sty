@@ -1,0 +1,61 @@
+% preprint.sty: conference-preprint layout (Times, 5.5in column, small-caps
+% headings, "Preprint" running head). Written for this paper; no venue's
+% official style file is used or copied.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{preprint}[2026/12/07]
+
+\RequirePackage{times}
+\RequirePackage[letterpaper,textwidth=5.5in,textheight=9in,top=1in,headheight=12pt,headsep=18pt,footskip=30pt,hcentering]{geometry}
+\RequirePackage{fancyhdr}
+\RequirePackage[nobottomtitles*]{titlesec}
+\renewcommand{\bottomtitlespace}{0.15\textheight}
+\RequirePackage{etoolbox}
+\RequirePackage[font=small,labelsep=colon,skip=4pt]{caption}
+
+% Running head and page numbers
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Preprint}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyhead[L]{\small Preprint}\fancyfoot[C]{\thepage}%
+  \renewcommand{\headrulewidth}{0.4pt}}
+
+% Paragraphs: no indent, space between
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5.5pt plus 1pt}
+
+% Headings in small caps
+\setcounter{secnumdepth}{2}
+\titleformat{\section}{\normalfont\large\scshape}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalfont\normalsize\scshape}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}{\normalfont\normalsize\bfseries}{\thesubsubsection}{1em}{}
+\titlespacing*{\section}{0pt}{14pt plus 3pt}{6pt}
+\titlespacing*{\subsection}{0pt}{10pt plus 2pt}{4pt}
+
+% Smaller type in tables
+\AtBeginEnvironment{longtable}{\small}
+\AtBeginEnvironment{tabular}{\small}
+
+% Title block
+\newcommand{\preprinttitle}[1]{\def\@preprinttitle{#1}}
+\newcommand{\preprintauthor}[1]{\def\@preprintauthor{#1}}
+\renewcommand{\maketitle}{%
+  \thispagestyle{plain}%
+  \vspace*{0.3in}%
+  {\raggedright\LARGE\scshape\@preprinttitle\par}%
+  \vspace{0.35in}%
+  {\raggedright\@preprintauthor\par}%
+  \vspace{0.3in}}
+
+% Abstract: centered small-caps heading, indented block
+\renewenvironment{abstract}{%
+  \begin{center}{\large\scshape Abstract}\end{center}\vspace{-4pt}%
+  \list{}{\leftmargin=0.5in\rightmargin=0.5in}\item\relax}%
+  {\endlist\vspace{18pt}}
+
+% Reviewer-facing marker for items the author must confirm before upload
+\RequirePackage{xcolor}
+\newcommand{\confirm}[1]{\textcolor{red}{[CONFIRM: #1]}}
+
+\endinput

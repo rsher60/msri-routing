@@ -1,0 +1,31 @@
+page_id,file,page_no,missing_lines,wrong_cells,total_cells,rating,note
+arxiv_1505.03308#p3,arxiv_1505.03308.pdf,3,,,,usable,
+arxiv_1505.03308#p4,arxiv_1505.03308.pdf,4,,,,usable,
+arxiv_1801.00862#p7,arxiv_1801.00862.pdf,7,,,,usable,
+arxiv_1801.00862#p14,arxiv_1801.00862.pdf,14,5,,,minor,first paragraph from system to Minor is missing.
+pitchdeckguidelines#p1,Pitch deck Guidelines.pdf,1,,,,usable,
+pitchdeckguidelines#p2,Pitch deck Guidelines.pdf,2,,,,usable,
+arxiv_1505.03305#p11,arxiv_1505.03305.pdf,11,,,,usable,
+arxiv_1505.03305#p13,arxiv_1505.03305.pdf,13,,,,usable,
+arxiv_2306.05212#p3,arxiv_2306.05212.pdf,3,,,,usable,
+arxiv_2306.05212#p5,arxiv_2306.05212.pdf,5,,,,usable,
+arxiv_2603.28944#p19,arxiv_2603.28944.pdf,19,,,,usable,
+arxiv_2603.28944#p40,arxiv_2603.28944.pdf,40,,,,unusable,no text due to image
+arxiv_2503.04521#p2,arxiv_2503.04521.pdf,2,,,,usable,
+arxiv_2503.04521#p3,arxiv_2503.04521.pdf,3,,,,minor,Image missing
+arxiv_2504.16770#p9,arxiv_2504.16770.pdf,9,,,,usable,
+arxiv_2504.16770#p11,arxiv_2504.16770.pdf,11,,,,minor,Headline missing
+pb-splunk-app-for-aws#p1,pb-splunk-app-for-aws.pdf,1,,,,unusable,lots of images skipped and so contenxt lost
+pb-splunk-app-for-aws#p2,pb-splunk-app-for-aws.pdf,2,,,,minor,images not available
+arxiv_2005.06839#p9,arxiv_2005.06839.pdf,9,,,,usable,table perfectly showing up
+arxiv_2005.06839#p10,arxiv_2005.06839.pdf,10,,,,minor,image missing
+arxiv_2008.13369#p3,arxiv_2008.13369.pdf,3,,,,usable,
+arxiv_2008.13369#p9,arxiv_2008.13369.pdf,9,,,,usable,
+arxiv_2203.13619#p6,arxiv_2203.13619.pdf,6,,,,usable,
+arxiv_2203.13619#p14,arxiv_2203.13619.pdf,14,,,,usable,
+10k-hsbc-2025#p79,10k-hsbc-2025.pdf,79,,,,minor,the first paragraph is missing
+10k-hsbc-2025#p103,10k-hsbc-2025.pdf,103,,,,usable,
+misc-2025-annual-financial-report#p62,misc-2025-Annual-Financial-Report.pdf,62,,,,usable,
+misc-2025-annual-financial-report#p64,misc-2025-Annual-Financial-Report.pdf,64,,,,usable,table placement a little different than source
+pb-airbus-commercial-aircraft-cadc#p34,pb-Airbus-Commercial-Aircraft-CADC.pdf,34,,,,unusable,only Image
+pb-airbus-commercial-aircraft-cadc#p53,pb-Airbus-Commercial-Aircraft-CADC.pdf,53,,,,usable,

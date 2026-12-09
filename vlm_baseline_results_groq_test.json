@@ -1,0 +1,817 @@
+[
+  {
+    "norm": "10k-2025-cisco-full-annual-report",
+    "file": "10k-2025-cisco-full-annual-report.pdf",
+    "gold_int": 5,
+    "gold_cont": 5.0,
+    "predicted_tier": 2,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The document is a clean, single-column title page with a logo and a simple graphic element, lacking any complex layouts, tables, or dense text structures."
+      },
+      {
+        "page": "page65.jpg",
+        "tier": 2,
+        "reasoning": "The document features a standard single-column layout with paragraphs of text and one structured financial table, fitting the criteria for a lightly segmented layout."
+      },
+      {
+        "page": "page128.jpg",
+        "tier": 1,
+        "reasoning": "The document features a clean, single-column layout consisting primarily of text blocks and a logo, with no complex tables, charts, or multi-column structures."
+      }
+    ],
+    "elapsed_seconds": 25.172,
+    "usage": {
+      "input_tokens": 6081,
+      "output_tokens": 154
+    },
+    "provider": "xai",
+    "model": "qwen/qwen3.6-27b"
+  },
+  {
+    "norm": "10k-amazon",
+    "file": "10k-amazon.pdf",
+    "gold_int": 4,
+    "gold_cont": 3.5,
+    "predicted_tier": 1,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The document is a standard SEC Form 10-K cover page featuring a clean, single-column layout with simple text blocks, checkboxes, and basic form fields, lacking complex tables or figures."
+      },
+      {
+        "page": "page42.jpg",
+        "tier": 1,
+        "reasoning": "The document features a standard single-column layout with clear headings and paragraphs, containing no tables, figures, or complex structural elements."
+      },
+      {
+        "page": "page83.jpg",
+        "tier": 1,
+        "reasoning": "The document features a clean, single-column layout consisting primarily of standard text paragraphs and a signature block, with no complex elements like tables, figures, or multi-column structures."
+      }
+    ],
+    "elapsed_seconds": 69.013,
+    "usage": {
+      "input_tokens": 6081,
+      "output_tokens": 161
+    },
+    "provider": "xai",
+    "model": "qwen/qwen3.6-27b"
+  },
+  {
+    "norm": "10k-coca-cola-2025",
+    "file": "10k-coca-cola-2025.pdf",
+    "gold_int": 3,
+    "gold_cont": 2.5,
+    "predicted_tier": 2,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 2,
+        "reasoning": "The document features a standard single-column layout with a clear hierarchy, containing a few checkboxes and a simple list of securities that functions as a basic table."
+      },
+      {
+        "page": "page70.jpg",
+        "tier": 2,
+        "reasoning": "The document features a standard single-column layout with paragraphs of text and a simple, clean financial table, fitting the criteria for a lightly segmented structure."
+      },
+      {
+        "page": "page139.jpg",
+        "tier": 1,
+        "reasoning": "The document features a simple, linear layout consisting of signature blocks arranged in a single column with standard text and horizontal lines, lacking complex tables, figures, or multi-column structures."
+      }
+    ],
+    "elapsed_seconds": 69.377,
+    "usage": {
+      "input_tokens": 6081,
+      "output_tokens": 152
+    },
+    "provider": "xai",
+    "model": "qwen/qwen3.6-27b"
+  },
+  {
+    "norm": "10k-ey-2025",
+    "file": "10k-ey-2025.pdf",
+    "gold_int": 5,
+    "gold_cont": 5.0,
+    "predicted_tier": 1,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The document is a cover page featuring a single-column layout with a background image and overlaid text, lacking complex structural elements like tables, charts, or multi-column grids."
+      },
+      {
+        "page": "page75.jpg",
+        "tier": 1,
+        "reasoning": "The document features a clean, single-column layout consisting primarily of standard text paragraphs with simple hierarchical headings and a footnote, lacking complex elements like tables or figures."
+      },
+      {
+        "page": "page150.jpg",
+        "tier": 1,
+        "reasoning": "The document features a clean, single-column layout consisting entirely of text paragraphs with no tables, figures, or complex structural elements."
+      }
+    ],
+    "elapsed_seconds": 67.282,
+    "usage": {
+      "input_tokens": 6081,
+      "output_tokens": 156
+    },
+    "provider": "xai",
+    "model": "qwen/qwen3.6-27b"
+  },
+  {
+    "norm": "10k-goog-10-k-2025",
+    "file": "10k-GOOG-10-K-2025.pdf",
+    "gold_int": 5,
+    "gold_cont": 5.0,
+    "predicted_tier": 2,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The document is a standard SEC Form 10-K cover page featuring a clean, single-column layout with a simple list of securities and basic checkboxes, lacking complex tables, figures, or multi-column structures."
+      },
+      {
+        "page": "page50.jpg",
+        "tier": 2,
+        "reasoning": "The document features a standard financial statement layout with a single-column structure containing a clear, well-formatted table with alternating row shading, fitting the criteria for a lightly segmented layout."
+      },
+      {
+        "page": "page99.jpg",
+        "tier": 2,
+        "reasoning": "The document features a structured table layout with multiple columns (Signature, Title, Date) and horizontal lines separating entries, which classifies it as a basic table."
+      }
+    ],
+    "elapsed_seconds": 46.994,
+    "usage": {
+      "input_tokens": 6081,
+      "output_tokens": 169
+    },
+    "provider": "xai",
+    "model": "qwen/qwen3.6-27b"
+  },
+  {
+    "norm": "10k-hsbc-2025",
+    "file": "10k-hsbc-2025.pdf",
+    "gold_int": 4,
+    "gold_cont": 3.5,
+    "predicted_tier": 2,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The document is a standard SEC Form 10-K cover page featuring a clean, single-column layout with text, checkboxes, and a small, simple table for security registration details."
+      },
+      {
+        "page": "page99.jpg",
+        "tier": 2,
+        "reasoning": "The document features a standard single-column layout with paragraphs of text interspersed with two distinct financial tables, fitting the criteria for a lightly segmented structure."
+      },
+      {
+        "page": "page197.jpg",
+        "tier": 1,
+        "reasoning": "The document features a standard single-column layout with paragraphs and a simple numbered list, containing no tables, figures, or complex structural elements."
+      }
+    ],
+    "elapsed_seconds": 68.678,
+    "usage": {
+      "input_tokens": 6081,
+      "output_tokens": 157
+    },
+    "provider": "xai",
+    "model": "qwen/qwen3.6-27b"
+  },
+  {
+    "norm": "10k-nvda-10k",
+    "file": "10k-nvda-10k.pdf",
+    "gold_int": 5,
+    "gold_cont": 4.5,
+    "predicted_tier": 2,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 2,
+        "reasoning": "The document is a standard SEC Form 10-Q cover page featuring a clean, single-column layout with a simple table for security registration details and checkboxes, fitting the criteria for a lightly segmented structure."
+      },
+      {
+        "page": "page23.jpg",
+        "tier": 1,
+        "reasoning": "The document features a clean, single-column layout consisting entirely of text paragraphs and section headers, with no tables, figures, or complex structural elements."
+      },
+      {
+        "page": "page45.jpg",
+        "tier": 1,
+        "reasoning": "The document features a standard single-column layout with paragraphs and a numbered list, containing no tables, figures, or complex structural elements."
+      }
+    ],
+    "elapsed_seconds": 46.298,
+    "usage": {
+      "input_tokens": 6081,
+      "output_tokens": 164
+    },
+    "provider": "xai",
+    "model": "qwen/qwen3.6-27b"
+  },
+  {
+    "norm": "10k-oracle",
+    "file": "10k-oracle.pdf",
+    "gold_int": 2,
+    "gold_cont": 1.5,
+    "predicted_tier": 3,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The document is a standard SEC Form 10-K cover page featuring a clean, single-column layout with text blocks, checkboxes, and a small table, lacking complex figures or multi-column structures."
+      },
+      {
+        "page": "page70.jpg",
+        "tier": 3,
+        "reasoning": "The document features a dense, multi-column financial table with a clear hierarchical structure, spanning across multiple pages, which aligns with the characteristics of a Tier 3 layout."
+      },
+      {
+        "page": "page139.jpg",
+        "tier": 1,
+        "reasoning": "The document features a clean, single-column layout consisting primarily of standard text paragraphs and a simple numbered list, with no complex tables, figures, or multi-column structures."
+      }
+    ],
+    "elapsed_seconds": 70.143,
+    "usage": {
+      "input_tokens": 6081,
+      "output_tokens": 175
+    },
+    "provider": "xai",
+    "model": "qwen/qwen3.6-27b"
+  },
+  {
+    "norm": "10k-target",
+    "file": "10k-target.pdf",
+    "gold_int": 5,
+    "gold_cont": 5.0,
+    "predicted_tier": 1,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The document is a cover page featuring a single full-page photograph with a simple text overlay in the corner, lacking any complex layout elements like columns, tables, or charts."
+      },
+      {
+        "page": "page46.jpg",
+        "tier": 1,
+        "reasoning": "The document features a standard, clean single-column layout consisting of text paragraphs and section headers, with no tables, figures, or complex spatial arrangements."
+      },
+      {
+        "page": "page91.jpg",
+        "tier": 1,
+        "reasoning": "The document features a simple, single-column layout with a small block of text in the corner and no tables, figures, or complex structural elements."
+      }
+    ],
+    "elapsed_seconds": 65.84,
+    "usage": {
+      "input_tokens": 6081,
+      "output_tokens": 154
+    },
+    "provider": "xai",
+    "model": "qwen/qwen3.6-27b"
+  },
+  {
+    "norm": "10k-walmart-2025",
+    "file": "10k-walmart-2025.pdf",
+    "gold_int": 2,
+    "gold_cont": 2.0,
+    "predicted_tier": 2,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 2,
+        "reasoning": "The document features a standard single-column layout with a clear header, address block, and a simple two-column table listing securities, fitting the criteria for a lightly segmented structure."
+      },
+      {
+        "page": "page51.jpg",
+        "tier": 1,
+        "reasoning": "The document features a clean, single-column layout consisting of standard paragraphs and a signature block, with no tables, figures, or complex formatting elements."
+      },
+      {
+        "page": "page102.jpg",
+        "tier": 1,
+        "reasoning": "The document features a clean, single-column layout consisting entirely of text with simple headings and no tables, figures, or complex spatial arrangements."
+      }
+    ],
+    "elapsed_seconds": 626.142,
+    "usage": {
+      "input_tokens": 6081,
+      "output_tokens": 156
+    },
+    "provider": "xai",
+    "model": "qwen/qwen3.6-27b"
+  },
+  {
+    "norm": "arxiv_1505.02767",
+    "file": "arxiv_1505.02767.pdf",
+    "gold_int": 1,
+    "gold_cont": 1.0,
+    "predicted_tier": 1,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The document features a standard single-column academic layout with clear headings, bilingual abstracts, and numbered lists, but lacks complex elements like tables, figures, or multi-column grids."
+      },
+      {
+        "page": "page7.jpg",
+        "tier": 1,
+        "reasoning": "The document features a standard single-column text layout with paragraphs, footnotes, and a page number, lacking any complex elements like tables, figures, or multi-column structures."
+      },
+      {
+        "page": "page13.jpg",
+        "tier": 1,
+        "reasoning": "The document features a standard single-column layout with paragraphs and a numbered list, containing no tables, figures, or complex structural elements."
+      }
+    ],
+    "elapsed_seconds": 1224.487,
+    "usage": {
+      "input_tokens": 6081,
+      "output_tokens": 161
+    },
+    "provider": "xai",
+    "model": "qwen/qwen3.6-27b"
+  },
+  {
+    "norm": "arxiv_1505.03305",
+    "file": "arxiv_1505.03305.pdf",
+    "gold_int": 2,
+    "gold_cont": 2.0,
+    "predicted_tier": 2,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 2,
+        "reasoning": "The document features a standard academic layout with bilingual abstracts, a single-column text body, and one simple comparison table, fitting the criteria for a lightly segmented structure."
+      },
+      {
+        "page": "page7.jpg",
+        "tier": 2,
+        "reasoning": "The document features a standard single-column text layout with a simple, segmented diagram (Figure 1) at the top, fitting the criteria for a lightly segmented structure."
+      },
+      {
+        "page": "page13.jpg",
+        "tier": 1,
+        "reasoning": "The document features a standard single-column academic layout with numbered lists, footnotes, and a publication citation block, but lacks complex elements like tables, figures, or multi-column grids."
+      }
+    ],
+    "elapsed_seconds": 48.284,
+    "usage": {
+      "input_tokens": 6081,
+      "output_tokens": 162
+    },
+    "provider": "xai",
+    "model": "qwen/qwen3.6-27b"
+  },
+  {
+    "norm": "arxiv_1505.03308",
+    "file": "arxiv_1505.03308.pdf",
+    "gold_int": 1,
+    "gold_cont": 1.0,
+    "predicted_tier": 1,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The document features a standard single-column academic layout with a title, abstract, and body text, containing no tables, figures, or complex structural elements."
+      },
+      {
+        "page": "page5.jpg",
+        "tier": 1,
+        "reasoning": "The document features a standard single-column academic layout with paragraphs, numbered lists, and footnotes, lacking complex tables, figures, or multi-column structures."
+      },
+      {
+        "page": "page8.jpg",
+        "tier": 1,
+        "reasoning": "The document features a clean, single-column layout consisting entirely of standard text paragraphs and a citation block, with no tables, figures, or complex structural elements."
+      }
+    ],
+    "elapsed_seconds": 67.502,
+    "usage": {
+      "input_tokens": 6081,
+      "output_tokens": 150
+    },
+    "provider": "xai",
+    "model": "qwen/qwen3.6-27b"
+  },
+  {
+    "norm": "arxiv_1606.03963",
+    "file": "arxiv_1606.03963.pdf",
+    "gold_int": 3,
+    "gold_cont": 3.0,
+    "predicted_tier": 1,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The document features a standard single-column academic layout with clear headings, paragraphs, and footnotes, lacking complex elements like tables, figures, or multi-column structures."
+      },
+      {
+        "page": "page7.jpg",
+        "tier": 1,
+        "reasoning": "The document features a standard single-column academic layout with clear section headings, paragraphs, and embedded mathematical formulas, fitting the description of a clean, linear structure."
+      },
+      {
+        "page": "page14.jpg",
+        "tier": 1,
+        "reasoning": "The document consists of a single-column list of bibliographic references with standard text formatting, lacking any tables, figures, or complex layout elements."
+      }
+    ],
+    "elapsed_seconds": 71.324,
+    "usage": {
+      "input_tokens": 6081,
+      "output_tokens": 160
+    },
+    "provider": "xai",
+    "model": "qwen/qwen3.6-27b"
+  },
+  {
+    "norm": "arxiv_1611.04529",
+    "file": "arxiv_1611.04529.pdf",
+    "gold_int": 4,
+    "gold_cont": 3.5,
+    "predicted_tier": 1,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The document features a standard academic paper layout with a single-column text flow, a title block, an abstract, and an introduction section, lacking complex elements like tables, figures, or multi-column grids."
+      },
+      {
+        "page": "page5.jpg",
+        "tier": 1,
+        "reasoning": "The document features a standard single-column academic layout with clear section headings, paragraphs, and inline mathematical equations, lacking complex tables, figures, or multi-column structures."
+      },
+      {
+        "page": "page10.jpg",
+        "tier": 1,
+        "reasoning": "The document consists of a single-column list of bibliographic references with standard text formatting, lacking any complex layouts, tables, or figures."
+      }
+    ],
+    "elapsed_seconds": 68.776,
+    "usage": {
+      "input_tokens": 6081,
+      "output_tokens": 162
+    },
+    "provider": "xai",
+    "model": "qwen/qwen3.6-27b"
+  },
+  {
+    "norm": "arxiv_1704.06910",
+    "file": "arxiv_1704.06910.pdf",
+    "gold_int": 4,
+    "gold_cont": 4.0,
+    "predicted_tier": 2,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The document features a standard academic paper layout with a single-column text flow, clear headings, and an abstract section, lacking complex elements like tables, figures, or multi-column grids."
+      },
+      {
+        "page": "page7.jpg",
+        "tier": 2,
+        "reasoning": "The document features a standard single-column academic layout with text paragraphs, numbered lists, and multiple line charts, fitting the criteria for a lightly segmented structure."
+      },
+      {
+        "page": "page13.jpg",
+        "tier": 1,
+        "reasoning": "The document consists of a single-column list of bibliographic references with standard text formatting, lacking any tables, figures, or complex layout elements."
+      }
+    ],
+    "elapsed_seconds": 43.771,
+    "usage": {
+      "input_tokens": 6081,
+      "output_tokens": 160
+    },
+    "provider": "xai",
+    "model": "qwen/qwen3.6-27b"
+  },
+  {
+    "norm": "arxiv_1801.00862",
+    "file": "arxiv_1801.00862.pdf",
+    "gold_int": 1,
+    "gold_cont": 1.0,
+    "predicted_tier": 1,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The document features a standard single-column layout with clear headings and paragraphs, lacking any complex elements like tables, figures, or multi-column structures."
+      },
+      {
+        "page": "page11.jpg",
+        "tier": 1,
+        "reasoning": "The document features a standard single-column academic layout with clear section headings and paragraphs, containing no tables, figures, or complex structural elements."
+      },
+      {
+        "page": "page20.jpg",
+        "tier": 1,
+        "reasoning": "The document consists of a simple, single-column list of bibliographic references with standard text formatting and no complex layout elements like tables or figures."
+      }
+    ],
+    "elapsed_seconds": 69.079,
+    "usage": {
+      "input_tokens": 6081,
+      "output_tokens": 152
+    },
+    "provider": "xai",
+    "model": "qwen/qwen3.6-27b"
+  },
+  {
+    "norm": "arxiv_1804.03719",
+    "file": "arxiv_1804.03719.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199939, Requested 2685. Please try again in 18m53.568s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 5,
+    "gold_cont": 5.0,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2005.06839",
+    "file": "arxiv_2005.06839.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199804, Requested 2686. Please try again in 17m55.679999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 3,
+    "gold_cont": 2.5,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2008.13369",
+    "file": "arxiv_2008.13369.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199742, Requested 2694. Please try again in 17m32.352s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 4,
+    "gold_cont": 4.0,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2103.07934",
+    "file": "arxiv_2103.07934.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199681, Requested 2935. Please try again in 18m50.112s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 5,
+    "gold_cont": 5.0,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2112.01298",
+    "file": "arxiv_2112.01298.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199620, Requested 2694. Please try again in 16m39.648s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 3,
+    "gold_cont": 2.5,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2203.13619",
+    "file": "arxiv_2203.13619.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199558, Requested 2935. Please try again in 17m56.976s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 4,
+    "gold_cont": 4.0,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2211.02350",
+    "file": "arxiv_2211.02350.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199496, Requested 2688. Please try again in 15m43.488s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 4,
+    "gold_cont": 4.0,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2211.12434",
+    "file": "arxiv_2211.12434.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199434, Requested 2935. Please try again in 17m3.408s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 1,
+    "gold_cont": 1.0,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2301.01279",
+    "file": "arxiv_2301.01279.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199372, Requested 2685. Please try again in 14m48.624s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 2,
+    "gold_cont": 2.0,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2302.12119",
+    "file": "arxiv_2302.12119.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199311, Requested 2935. Please try again in 16m10.272s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 4,
+    "gold_cont": 3.5,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2306.05212",
+    "file": "arxiv_2306.05212.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199249, Requested 2935. Please try again in 15m43.488s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 4,
+    "gold_cont": 3.5,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2308.02033",
+    "file": "arxiv_2308.02033.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199187, Requested 2935. Please try again in 15m16.704s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 2,
+    "gold_cont": 1.5,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2308.12400",
+    "file": "arxiv_2308.12400.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199126, Requested 2935. Please try again in 14m50.352s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 3,
+    "gold_cont": 3.0,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2312.05276",
+    "file": "arxiv_2312.05276.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199065, Requested 2935. Please try again in 14m24s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 4,
+    "gold_cont": 4.0,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2312.06975",
+    "file": "arxiv_2312.06975.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199004, Requested 2935. Please try again in 13m57.648s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 3,
+    "gold_cont": 3.0,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2401.15284",
+    "file": "arxiv_2401.15284.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198942, Requested 2935. Please try again in 13m30.863999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 3,
+    "gold_cont": 3.0,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2403.02240",
+    "file": "arxiv_2403.02240.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198881, Requested 2935. Please try again in 13m4.512s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 3,
+    "gold_cont": 2.5,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2404.08668",
+    "file": "arxiv_2404.08668.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198819, Requested 2935. Please try again in 12m37.728s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 3,
+    "gold_cont": 3.0,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2407.01572",
+    "file": "arxiv_2407.01572.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198758, Requested 2935. Please try again in 12m11.376s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 5,
+    "gold_cont": 5.0,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2407.07093",
+    "file": "arxiv_2407.07093.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198606, Requested 2935. Please try again in 11m5.712s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 5,
+    "gold_cont": 5.0,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2408.00025",
+    "file": "arxiv_2408.00025.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197613, Requested 2935. Please try again in 3m56.736s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 4,
+    "gold_cont": 3.5,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2408.03613",
+    "file": "arxiv_2408.03613.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197551, Requested 2935. Please try again in 3m29.952s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 5,
+    "gold_cont": 4.5,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2408.13006",
+    "file": "arxiv_2408.13006.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197489, Requested 2935. Please try again in 3m3.168s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 5,
+    "gold_cont": 4.5,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2501.02842",
+    "file": "arxiv_2501.02842.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197428, Requested 2935. Please try again in 2m36.816s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 2,
+    "gold_cont": 1.5,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2503.04521",
+    "file": "arxiv_2503.04521.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197366, Requested 2935. Please try again in 2m10.032s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 3,
+    "gold_cont": 3.0,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2504.08817",
+    "file": "arxiv_2504.08817.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197305, Requested 2935. Please try again in 1m43.68s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 3,
+    "gold_cont": 3.0,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2504.09138",
+    "file": "arxiv_2504.09138.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199939, Requested 2935. Please try again in 20m41.568s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 4,
+    "gold_cont": 3.5,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2504.16770",
+    "file": "arxiv_2504.16770.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199877, Requested 2688. Please try again in 18m28.08s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 2,
+    "gold_cont": 1.5,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2506.15909",
+    "file": "arxiv_2506.15909.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199816, Requested 2688. Please try again in 18m1.728s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 5,
+    "gold_cont": 4.5,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2506.21988",
+    "file": "arxiv_2506.21988.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199755, Requested 2935. Please try again in 19m22.08s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 4,
+    "gold_cont": 4.0,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2508.04217",
+    "file": "arxiv_2508.04217.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199693, Requested 2935. Please try again in 18m55.296s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 5,
+    "gold_cont": 4.5,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2509.09254",
+    "file": "arxiv_2509.09254.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197502, Requested 2935. Please try again in 3m8.784s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 4,
+    "gold_cont": 3.5,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2509.11056",
+    "file": "arxiv_2509.11056.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199938, Requested 2935. Please try again in 20m41.136s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 4,
+    "gold_cont": 3.5,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2510.00183",
+    "file": "arxiv_2510.00183.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199877, Requested 2935. Please try again in 20m14.784s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 3,
+    "gold_cont": 3.0,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2510.11852",
+    "file": "arxiv_2510.11852.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199816, Requested 2935. Please try again in 19m48.432s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 3,
+    "gold_cont": 2.5,
+    "predicted_tier": null
+  },
+  {
+    "norm": "arxiv_2512.10504",
+    "file": "arxiv_2512.10504.pdf",
+    "error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `qwen/qwen3.6-27b` in organization `org_01k7812njpepn8vf95af5sn5t1` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199754, Requested 2935. Please try again in 19m21.648s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "gold_int": 5,
+    "gold_cont": 5.0,
+    "predicted_tier": null
+  }
+]

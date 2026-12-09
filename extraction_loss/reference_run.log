@@ -1,0 +1,247 @@
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+
+Loading weights:   0%|          | 0/770 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 770/770 [00:00<00:00, 9439.87it/s]
+~/Desktop/MSRI-research/.venv/lib/python3.13/site-packages/torch/nn/modules/conv.py:560: UserWarning: Using padding='same' with even kernel lengths and odd dilation may require a zero-padded copy of the input be created (Triggered internally at /Users/runner/work/pytorch/pytorch/aten/src/ATen/native/Convolution.cpp:1136.)
+  return F.conv2d(
+[33m[WARNING] 2026-12-05 19:36:26,661 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 19:36:29,452 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 19:36:52,296 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 19:37:22,608 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+[1/90] 10k-2025-cisco-full-annual-report.pdf ok 301.6s
+[2/90] 10k-GOOG-10-K-2025.pdf ok 128.0s
+[3/90] 10k-amazon.pdf ok 113.3s
+[33m[WARNING] 2026-12-05 19:46:36,439 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 19:46:37,454 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+2026-12-05 19:48:10,614 MatchingPostProcessor WARNING  3 of 33 pdf cells matched neither a row nor a column band of the 3x2 grid and were dropped from the table
+[4/90] 10k-coca-cola-2025.pdf ok 316.8s
+2026-12-05 19:51:02,930 MatchingPostProcessor WARNING  3 of 286 pdf cells matched neither a row nor a column band of the 41x4 grid and were dropped from the table
+2026-12-05 19:52:33,446 MatchingPostProcessor WARNING  10 of 192 pdf cells matched neither a row nor a column band of the 13x16 grid and were dropped from the table
+[5/90] 10k-ey-2025.pdf ok 1064.8s
+[6/90] 10k-hsbc-2025.pdf ok 3564.4s
+[7/90] 10k-nvda-10k.pdf ok 68.5s
+2026-12-05 21:26:30,366 MatchingPostProcessor WARNING  1 of 618 pdf cells matched neither a row nor a column band of the 56x6 grid and were dropped from the table
+[8/90] 10k-oracle.pdf ok 1142.4s
+RapidOCR returned empty result!
+[9/90] 10k-target.pdf ok 2249.9s
+[10/90] 10k-walmart-2025.pdf ok 178.9s
+[11/90] Pitch deck Guidelines.pdf ok 1.4s
+[12/90] arxiv_1505.02767.pdf ok 4.5s
+RapidOCR returned empty result!
+[13/90] arxiv_1505.03305.pdf ok 12.2s
+[14/90] arxiv_1505.03308.pdf ok 3.5s
+[15/90] arxiv_1606.03963.pdf ok 33.5s
+[16/90] arxiv_1611.04529.pdf ok 25.8s
+Skipping page separator extraction on page 6: 8850 separator candidates exceed the limit of 5000. Such dense vector geometry cannot yield trustworthy page separators; reading order falls back to the pre-separator behavior.
+Skipping page separator extraction on page 7: 8666 separator candidates exceed the limit of 5000. Such dense vector geometry cannot yield trustworthy page separators; reading order falls back to the pre-separator behavior.
+[17/90] arxiv_1704.06910.pdf ok 32.2s
+[18/90] arxiv_1801.00862.pdf ok 9.0s
+[33m[WARNING] 2026-12-05 22:10:32,788 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+2026-12-05 22:11:04,363 MatchingPostProcessor WARNING  4 of 288 pdf cells matched neither a row nor a column band of the 7x2 grid and were dropped from the table
+[19/90] arxiv_1804.03719.pdf ok 142.0s
+[20/90] arxiv_2005.06839.pdf ok 18.0s
+[21/90] arxiv_2008.13369.pdf ok 18.3s
+[22/90] arxiv_2103.07934.pdf ok 27.1s
+[23/90] arxiv_2112.01298.pdf ok 24.3s
+Discarding the 22x38 structure predicted for table 5 on page 8 because the predicted structure hit the 1024-step decode limit; its text is kept as a single cell.
+Discarding the 20x38 structure predicted for table 8 on page 9 because the predicted structure hit the 1024-step decode limit; its text is kept as a single cell.
+[24/90] arxiv_2203.13619.pdf ok 99.3s
+[25/90] arxiv_2211.02350.pdf ok 8.2s
+[26/90] arxiv_2211.12434.pdf ok 1.6s
+[27/90] arxiv_2301.01279.pdf ok 5.8s
+[28/90] arxiv_2302.12119.pdf ok 12.5s
+[29/90] arxiv_2306.05212.pdf ok 5.3s
+[30/90] arxiv_2308.02033.pdf ok 2.6s
+RapidOCR returned empty result!
+[31/90] arxiv_2308.12400.pdf ok 12.6s
+[32/90] arxiv_2312.05276.pdf ok 20.2s
+[33/90] arxiv_2312.06975.pdf ok 11.3s
+[34/90] arxiv_2401.15284.pdf ok 14.6s
+[35/90] arxiv_2403.02240.pdf ok 13.3s
+[36/90] arxiv_2404.08668.pdf ok 21.4s
+[37/90] arxiv_2407.01572.pdf ok 118.7s
+[38/90] arxiv_2407.07093.pdf ok 24.0s
+[39/90] arxiv_2408.00025.pdf ok 47.6s
+[40/90] arxiv_2408.03613.pdf ok 26.6s
+[41/90] arxiv_2408.13006.pdf ok 28.2s
+[42/90] arxiv_2501.02842.pdf ok 16.1s
+[33m[WARNING] 2026-12-05 22:29:08,081 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+[43/90] arxiv_2503.04521.pdf ok 432.4s
+[44/90] arxiv_2504.08817.pdf ok 15.2s
+[45/90] arxiv_2504.09138.pdf ok 40.1s
+[46/90] arxiv_2504.16770.pdf ok 21.8s
+[47/90] arxiv_2506.15909.pdf ok 18.5s
+[48/90] arxiv_2506.21988.pdf ok 10.1s
+[49/90] arxiv_2508.04217.pdf ok 4.1s
+Discarding the 64x16 structure predicted for table 0 on page 27 because the predicted structure hit the 1024-step decode limit; its text is kept as a single cell.
+[50/90] arxiv_2509.09254.pdf ok 126.0s
+[51/90] arxiv_2509.11056.pdf ok 22.8s
+[52/90] arxiv_2510.00183.pdf ok 3.6s
+[53/90] arxiv_2510.11852.pdf ok 12.1s
+[54/90] arxiv_2512.10504.pdf ok 14.5s
+[55/90] arxiv_2512.15072.pdf ok 110.4s
+[56/90] arxiv_2601.16513.pdf ok 25.2s
+[57/90] arxiv_2603.28944.pdf ok 106.1s
+[58/90] arxiv_2606.05868.pdf ok 23.3s
+[33m[WARNING] 2026-12-05 22:38:44,523 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+[59/90] cureus-0010-00000003231.pdf ok 11.7s
+[60/90] legal-20M2020 - 2020 - TO AUTHORIZE THE COUNCIL OF THE CITY OF CALGARY TO PROHIBIT BUSINESS.pdf ok 9.1s
+[61/90] legal-32M98 - Business Licence - Office Consolidation.pdf ok 66.1s
+[62/90] legal-33m2016-buildingmaintenancebylaw.pdf ok 10.9s
+[63/90] legal-jus-kb-affidavit-records.pdf ok 33.7s
+[33m[WARNING] 2026-12-05 22:40:56,333 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:41:06,249 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:41:57,330 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:42:04,912 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:42:46,496 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+[64/90] misc-2025-Annual-Financial-Report.pdf ok 300.4s
+[65/90] pb-APIS_BPIS_Current.pdf ok 122.1s
+[66/90] pb-Airbus-Commercial-Aircraft-CADC.pdf ok 118.7s
+[33m[WARNING] 2026-12-05 22:50:04,566 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+2026-12-05 22:50:32,695 MatchingPostProcessor WARNING  2 of 90 pdf cells matched neither a row nor a column band of the 31x3 grid and were dropped from the table
+[67/90] pb-NVIDIA-H100-NVL-GPU.pdf ok 40.1s
+RapidOCR returned empty result!
+[68/90] pb-ai-systems-security-assessment-data-sheetpdf.pdf ok 1.1s
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:50:45,430 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+[69/90] pb-att-sase-with-pan-solution-brief.pdf ok 14.5s
+[70/90] pb-falcon-cloud-security-cdr-data-sheetpdf.pdf ok 3.4s
+[71/90] pb-falcon-shield-key-features-data-sheetpdf.pdf ok 13.1s
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:51:12,199 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+[72/90] pb-iPad_Pro_11_and_13_inch_PER_Oct2025.pdf ok 8.7s
+RapidOCR returned empty result!
+[73/90] pb-next-gen-siem-simplifying-security-data-onboardingpdf.pdf ok 21.9s
+2026-12-05 22:52:18,851 MatchingPostProcessor WARNING  3 of 90 pdf cells matched neither a row nor a column band of the 30x3 grid and were dropped from the table
+[74/90] pb-nvidia-l40s-product-brief.pdf ok 43.3s
+[75/90] pb-palo-alto-networks-ngfw-panorama-solution-brief.pdf ok 23.1s
+RapidOCR returned empty result!
+[76/90] pb-splunk-app-for-aws.pdf ok 13.7s
+[77/90] petn4-781-exhibits.pdf ok 39.8s
+RapidOCR returned empty result!
+[78/90] reseach-WHO-leadership-is-essential-for-the-elimination-of.pdf ok 1.8s
+[33m[WARNING] 2026-12-05 22:53:43,792 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:53:57,444 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:54:13,473 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:55:25,627 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:55:39,998 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:56:01,120 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:56:01,809 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:56:13,875 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:56:22,583 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:56:23,965 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:56:31,214 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:56:32,939 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:56:48,271 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:56:57,425 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:57:02,187 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:57:05,189 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:57:05,468 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:57:07,019 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:57:08,587 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:57:09,916 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:57:10,515 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:57:13,344 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+Dropping hyperlink with unsafe scheme; keeping the link text only.
+[79/90] research-Annual-Report-2025-Final-Oct-8-2025.pdf ok 242.1s
+[80/90] research-Artificial-intelligence-in-health-care--within-tou.pdf ok 1.7s
+[81/90] research-Concerns-about-cardiotoxicity-in-the-HERA-trial_la.pdf ok 0.8s
+[82/90] research-Dangerous-words_lancet.pdf ok 2.3s
+[83/90] research-Department-of-Error_2017_lancet.pdf ok 1.0s
+[33m[WARNING] 2026-12-05 22:58:10,687 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:58:42,141 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:58:58,135 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:59:02,673 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:59:06,657 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+RapidOCR returned empty result!
+[33m[WARNING] 2026-12-05 22:59:16,030 [RapidOCR] main.py:164: The text detection result is empty[0m
+RapidOCR returned empty result!
+[84/90] research-ESFFramework.pdf ok 106.5s
+[85/90] research-Offline--Are-China's-global-ambitions-good-for-glo.pdf ok 3.6s
+[86/90] research-Our-responsibility-to-protect-the-Rohingya_lancet.pdf ok 2.3s
+[87/90] research-paper-1407.7260v1.pdf ok 10.6s
+[88/90] research-paper-41598_2020_Article_59514.pdf ok 23.5s
+2026-12-05 23:00:44,204 MatchingPostProcessor WARNING  2 of 40 pdf cells matched neither a row nor a column band of the 5x5 grid and were dropped from the table
+[89/90] sample-tables.pdf ok 44.4s
+RapidOCR returned empty result!
+[90/90] ubc_enewsletter_guide.pdf ok 14.2s
+done: 90 cached, 0 errors

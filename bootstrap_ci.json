@@ -1,0 +1,38 @@
+{
+  "n_documents": 90,
+  "n_bootstrap": 2000,
+  "seed": 20260816,
+  "method": "percentile bootstrap, resampling documents with replacement; coefficient metric is re-run through full LOO quantile calibration on each resample",
+  "human_ceiling": {
+    "weighted_kappa": {
+      "point": 0.8631,
+      "ci95": [
+        0.7757,
+        0.93
+      ]
+    },
+    "spearman": {
+      "point": 0.9156,
+      "ci95": [
+        0.8453,
+        0.9646
+      ]
+    }
+  },
+  "overall_msri_quantile_loo": {
+    "weighted_kappa": {
+      "point": 0.378,
+      "ci95": [
+        0.2382,
+        0.5142
+      ]
+    },
+    "spearman": {
+      "point": 0.549,
+      "ci95": [
+        0.3866,
+        0.7057
+      ]
+    }
+  }
+}

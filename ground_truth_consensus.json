@@ -1,0 +1,746 @@
+[
+  {
+    "filename": "10k-2025-cisco-full-annual-report",
+    "a1": 5,
+    "a2": 5,
+    "gold_mean": 5.0,
+    "gold": 5,
+    "disagreement": false
+  },
+  {
+    "filename": "10k-amazon",
+    "a1": 5,
+    "a2": 4,
+    "gold_mean": 4.5,
+    "gold": 5,
+    "disagreement": true
+  },
+  {
+    "filename": "10k-coca-cola-2025",
+    "a1": 5,
+    "a2": 5,
+    "gold_mean": 5.0,
+    "gold": 5,
+    "disagreement": false
+  },
+  {
+    "filename": "10k-ey-2025",
+    "a1": 5,
+    "a2": 5,
+    "gold_mean": 5.0,
+    "gold": 5,
+    "disagreement": false
+  },
+  {
+    "filename": "10k-goog-10-k-2025",
+    "a1": 5,
+    "a2": 5,
+    "gold_mean": 5.0,
+    "gold": 5,
+    "disagreement": false
+  },
+  {
+    "filename": "10k-hsbc-2025",
+    "a1": 5,
+    "a2": 5,
+    "gold_mean": 5.0,
+    "gold": 5,
+    "disagreement": false
+  },
+  {
+    "filename": "10k-nvda-10k",
+    "a1": 3,
+    "a2": 4,
+    "gold_mean": 3.5,
+    "gold": 4,
+    "disagreement": true
+  },
+  {
+    "filename": "10k-oracle",
+    "a1": 5,
+    "a2": 5,
+    "gold_mean": 5.0,
+    "gold": 5,
+    "disagreement": false
+  },
+  {
+    "filename": "10k-target",
+    "a1": 5,
+    "a2": 5,
+    "gold_mean": 5.0,
+    "gold": 5,
+    "disagreement": false
+  },
+  {
+    "filename": "10k-walmart-2025",
+    "a1": 2,
+    "a2": 2,
+    "gold_mean": 2.0,
+    "gold": 2,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_1505.02767",
+    "a1": 1,
+    "a2": 1,
+    "gold_mean": 1.0,
+    "gold": 1,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_1505.03305",
+    "a1": 2,
+    "a2": 2,
+    "gold_mean": 2.0,
+    "gold": 2,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_1505.03308",
+    "a1": 1,
+    "a2": 1,
+    "gold_mean": 1.0,
+    "gold": 1,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_1606.03963",
+    "a1": 4,
+    "a2": 5,
+    "gold_mean": 4.5,
+    "gold": 5,
+    "disagreement": true
+  },
+  {
+    "filename": "arxiv_1611.04529",
+    "a1": 4,
+    "a2": 4,
+    "gold_mean": 4.0,
+    "gold": 4,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_1704.06910",
+    "a1": 4,
+    "a2": 4,
+    "gold_mean": 4.0,
+    "gold": 4,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_1801.00862",
+    "a1": 1,
+    "a2": 1,
+    "gold_mean": 1.0,
+    "gold": 1,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_1804.03719",
+    "a1": 5,
+    "a2": 5,
+    "gold_mean": 5.0,
+    "gold": 5,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2005.06839",
+    "a1": 4,
+    "a2": 4,
+    "gold_mean": 4.0,
+    "gold": 4,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2008.13369",
+    "a1": 4,
+    "a2": 4,
+    "gold_mean": 4.0,
+    "gold": 4,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2103.07934",
+    "a1": 5,
+    "a2": 5,
+    "gold_mean": 5.0,
+    "gold": 5,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2112.01298",
+    "a1": 4,
+    "a2": 4,
+    "gold_mean": 4.0,
+    "gold": 4,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2203.13619",
+    "a1": 4,
+    "a2": 4,
+    "gold_mean": 4.0,
+    "gold": 4,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2211.02350",
+    "a1": 4,
+    "a2": 4,
+    "gold_mean": 4.0,
+    "gold": 4,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2211.12434",
+    "a1": 1,
+    "a2": 1,
+    "gold_mean": 1.0,
+    "gold": 1,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2301.01279",
+    "a1": 2,
+    "a2": 2,
+    "gold_mean": 2.0,
+    "gold": 2,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2302.12119",
+    "a1": 2,
+    "a2": 3,
+    "gold_mean": 2.5,
+    "gold": 3,
+    "disagreement": true
+  },
+  {
+    "filename": "arxiv_2306.05212",
+    "a1": 2,
+    "a2": 2,
+    "gold_mean": 2.0,
+    "gold": 2,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2308.02033",
+    "a1": 2,
+    "a2": 2,
+    "gold_mean": 2.0,
+    "gold": 2,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2308.12400",
+    "a1": 3,
+    "a2": 3,
+    "gold_mean": 3.0,
+    "gold": 3,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2312.05276",
+    "a1": 4,
+    "a2": 4,
+    "gold_mean": 4.0,
+    "gold": 4,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2312.06975",
+    "a1": 3,
+    "a2": 3,
+    "gold_mean": 3.0,
+    "gold": 3,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2401.15284",
+    "a1": 3,
+    "a2": 3,
+    "gold_mean": 3.0,
+    "gold": 3,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2403.02240",
+    "a1": 3,
+    "a2": 3,
+    "gold_mean": 3.0,
+    "gold": 3,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2404.08668",
+    "a1": 3,
+    "a2": 3,
+    "gold_mean": 3.0,
+    "gold": 3,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2407.01572",
+    "a1": 5,
+    "a2": 5,
+    "gold_mean": 5.0,
+    "gold": 5,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2407.07093",
+    "a1": 5,
+    "a2": 5,
+    "gold_mean": 5.0,
+    "gold": 5,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2408.00025",
+    "a1": 3,
+    "a2": 4,
+    "gold_mean": 3.5,
+    "gold": 4,
+    "disagreement": true
+  },
+  {
+    "filename": "arxiv_2408.03613",
+    "a1": 5,
+    "a2": 5,
+    "gold_mean": 5.0,
+    "gold": 5,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2408.13006",
+    "a1": 4,
+    "a2": 5,
+    "gold_mean": 4.5,
+    "gold": 5,
+    "disagreement": true
+  },
+  {
+    "filename": "arxiv_2501.02842",
+    "a1": 3,
+    "a2": 3,
+    "gold_mean": 3.0,
+    "gold": 3,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2503.04521",
+    "a1": 3,
+    "a2": 3,
+    "gold_mean": 3.0,
+    "gold": 3,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2504.08817",
+    "a1": 3,
+    "a2": 3,
+    "gold_mean": 3.0,
+    "gold": 3,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2504.09138",
+    "a1": 3,
+    "a2": 3,
+    "gold_mean": 3.0,
+    "gold": 3,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2504.16770",
+    "a1": 3,
+    "a2": 3,
+    "gold_mean": 3.0,
+    "gold": 3,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2506.15909",
+    "a1": 4,
+    "a2": 4,
+    "gold_mean": 4.0,
+    "gold": 4,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2506.21988",
+    "a1": 4,
+    "a2": 4,
+    "gold_mean": 4.0,
+    "gold": 4,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2508.04217",
+    "a1": 3,
+    "a2": 3,
+    "gold_mean": 3.0,
+    "gold": 3,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2509.09254",
+    "a1": 5,
+    "a2": 5,
+    "gold_mean": 5.0,
+    "gold": 5,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2509.11056",
+    "a1": 5,
+    "a2": 5,
+    "gold_mean": 5.0,
+    "gold": 5,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2510.00183",
+    "a1": 2,
+    "a2": 2,
+    "gold_mean": 2.0,
+    "gold": 2,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2510.11852",
+    "a1": 2,
+    "a2": 2,
+    "gold_mean": 2.0,
+    "gold": 2,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2512.10504",
+    "a1": 5,
+    "a2": 5,
+    "gold_mean": 5.0,
+    "gold": 5,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2512.15072",
+    "a1": 5,
+    "a2": 5,
+    "gold_mean": 5.0,
+    "gold": 5,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2601.16513",
+    "a1": 2,
+    "a2": 2,
+    "gold_mean": 2.0,
+    "gold": 2,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2603.28944",
+    "a1": 2,
+    "a2": 2,
+    "gold_mean": 2.0,
+    "gold": 2,
+    "disagreement": false
+  },
+  {
+    "filename": "arxiv_2606.05868",
+    "a1": 4,
+    "a2": 5,
+    "gold_mean": 4.5,
+    "gold": 5,
+    "disagreement": true
+  },
+  {
+    "filename": "cureus-0010-00000003231",
+    "a1": 2,
+    "a2": 2,
+    "gold_mean": 2.0,
+    "gold": 2,
+    "disagreement": false
+  },
+  {
+    "filename": "legal-20m2020-2020-toauthorizethecouncilofthecityofcalgarytoprohibitbusiness",
+    "a1": 5,
+    "a2": 5,
+    "gold_mean": 5.0,
+    "gold": 5,
+    "disagreement": false
+  },
+  {
+    "filename": "legal-32m98-businesslicence-officeconsolidation",
+    "a1": 3,
+    "a2": 3,
+    "gold_mean": 3.0,
+    "gold": 3,
+    "disagreement": false
+  },
+  {
+    "filename": "legal-33m2016-buildingmaintenancebylaw",
+    "a1": 4,
+    "a2": 3,
+    "gold_mean": 3.5,
+    "gold": 4,
+    "disagreement": true
+  },
+  {
+    "filename": "legal-jus-kb-affidavit-records",
+    "a1": 4,
+    "a2": 4,
+    "gold_mean": 4.0,
+    "gold": 4,
+    "disagreement": false
+  },
+  {
+    "filename": "misc-2025-annual-financial-report",
+    "a1": 5,
+    "a2": 5,
+    "gold_mean": 5.0,
+    "gold": 5,
+    "disagreement": false
+  },
+  {
+    "filename": "pb-ai-systems-security-assessment-data-sheetpdf",
+    "a1": 4,
+    "a2": 1,
+    "gold_mean": 2.5,
+    "gold": 3,
+    "disagreement": true
+  },
+  {
+    "filename": "pb-airbus-commercial-aircraft-cadc",
+    "a1": 5,
+    "a2": 5,
+    "gold_mean": 5.0,
+    "gold": 5,
+    "disagreement": false
+  },
+  {
+    "filename": "pb-apis_bpis_current",
+    "a1": 4,
+    "a2": 4,
+    "gold_mean": 4.0,
+    "gold": 4,
+    "disagreement": false
+  },
+  {
+    "filename": "pb-att-sase-with-pan-solution-brief",
+    "a1": 4,
+    "a2": 4,
+    "gold_mean": 4.0,
+    "gold": 4,
+    "disagreement": false
+  },
+  {
+    "filename": "pb-falcon-cloud-security-cdr-data-sheetpdf",
+    "a1": 4,
+    "a2": 4,
+    "gold_mean": 4.0,
+    "gold": 4,
+    "disagreement": false
+  },
+  {
+    "filename": "pb-falcon-shield-key-features-data-sheetpdf",
+    "a1": 2,
+    "a2": 2,
+    "gold_mean": 2.0,
+    "gold": 2,
+    "disagreement": false
+  },
+  {
+    "filename": "pb-ipad_pro_11_and_13_inch_per_oct2025",
+    "a1": 3,
+    "a2": 4,
+    "gold_mean": 3.5,
+    "gold": 4,
+    "disagreement": true
+  },
+  {
+    "filename": "pb-next-gen-siem-simplifying-security-data-onboardingpdf",
+    "a1": 3,
+    "a2": 3,
+    "gold_mean": 3.0,
+    "gold": 3,
+    "disagreement": false
+  },
+  {
+    "filename": "pb-nvidia-h100-nvl-gpu",
+    "a1": 5,
+    "a2": 5,
+    "gold_mean": 5.0,
+    "gold": 5,
+    "disagreement": false
+  },
+  {
+    "filename": "pb-nvidia-l40s-product-brief",
+    "a1": 3,
+    "a2": 3,
+    "gold_mean": 3.0,
+    "gold": 3,
+    "disagreement": false
+  },
+  {
+    "filename": "pb-palo-alto-networks-ngfw-panorama-solution-brief",
+    "a1": 3,
+    "a2": 3,
+    "gold_mean": 3.0,
+    "gold": 3,
+    "disagreement": false
+  },
+  {
+    "filename": "pb-splunk-app-for-aws",
+    "a1": 3,
+    "a2": 3,
+    "gold_mean": 3.0,
+    "gold": 3,
+    "disagreement": false
+  },
+  {
+    "filename": "petn4-781-exhibits",
+    "a1": 4,
+    "a2": 4,
+    "gold_mean": 4.0,
+    "gold": 4,
+    "disagreement": false
+  },
+  {
+    "filename": "pitchdeckguidelines",
+    "a1": 1,
+    "a2": 1,
+    "gold_mean": 1.0,
+    "gold": 1,
+    "disagreement": false
+  },
+  {
+    "filename": "reseach-who-leadership-is-essential-for-the-elimination-of",
+    "a1": 2,
+    "a2": 4,
+    "gold_mean": 3.0,
+    "gold": 3,
+    "disagreement": true
+  },
+  {
+    "filename": "research-annual-report-2025-final-oct-8-2025",
+    "a1": 5,
+    "a2": 5,
+    "gold_mean": 5.0,
+    "gold": 5,
+    "disagreement": false
+  },
+  {
+    "filename": "research-are-new-technologies-translatable-to-",
+    "a1": 2,
+    "a2": 2,
+    "gold_mean": 2.0,
+    "gold": 2,
+    "disagreement": false
+  },
+  {
+    "filename": "research-artificial-intelligence-in-health-care--within-tou",
+    "a1": 2,
+    "a2": 2,
+    "gold_mean": 2.0,
+    "gold": 2,
+    "disagreement": false
+  },
+  {
+    "filename": "research-changes-to-nhs-charges--what-does-this-mean-",
+    "a1": 2,
+    "a2": 2,
+    "gold_mean": 2.0,
+    "gold": 2,
+    "disagreement": false
+  },
+  {
+    "filename": "research-concerns-about-cardiotoxicity-in-the-hera-",
+    "a1": 2,
+    "a2": 2,
+    "gold_mean": 2.0,
+    "gold": 2,
+    "disagreement": false
+  },
+  {
+    "filename": "research-concerns-about-cardiotoxicity-in-the-hera-trial_la",
+    "a1": 2,
+    "a2": 3,
+    "gold_mean": 2.5,
+    "gold": 3,
+    "disagreement": true
+  },
+  {
+    "filename": "research-dangerous-words_lancet",
+    "a1": 2,
+    "a2": 2,
+    "gold_mean": 2.0,
+    "gold": 2,
+    "disagreement": false
+  },
+  {
+    "filename": "research-department-of-error_2017_lancet",
+    "a1": 2,
+    "a2": 3,
+    "gold_mean": 2.5,
+    "gold": 3,
+    "disagreement": true
+  },
+  {
+    "filename": "research-esfframework",
+    "a1": 4,
+    "a2": 4,
+    "gold_mean": 4.0,
+    "gold": 4,
+    "disagreement": false
+  },
+  {
+    "filename": "research-offline--are-china's-global-ambitions-good-for-glo",
+    "a1": 2,
+    "a2": 2,
+    "gold_mean": 2.0,
+    "gold": 2,
+    "disagreement": false
+  },
+  {
+    "filename": "research-our-responsibility-to-protect-the-rohingya_lancet",
+    "a1": 2,
+    "a2": 2,
+    "gold_mean": 2.0,
+    "gold": 2,
+    "disagreement": false
+  },
+  {
+    "filename": "research-paper-1407.7260v1",
+    "a1": 4,
+    "a2": 4,
+    "gold_mean": 4.0,
+    "gold": 4,
+    "disagreement": false
+  },
+  {
+    "filename": "research-paper-41598_2020_article_59514",
+    "a1": 4,
+    "a2": 3,
+    "gold_mean": 3.5,
+    "gold": 4,
+    "disagreement": true
+  },
+  {
+    "filename": "sample-tables",
+    "a1": 5,
+    "a2": 5,
+    "gold_mean": 5.0,
+    "gold": 5,
+    "disagreement": false
+  },
+  {
+    "filename": "ubc_enewsletter_guide",
+    "a1": 4,
+    "a2": 4,
+    "gold_mean": 4.0,
+    "gold": 4,
+    "disagreement": false
+  }
+]

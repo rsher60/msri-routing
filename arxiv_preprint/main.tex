@@ -1,0 +1,41 @@
+\documentclass[10pt]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{array,calc,longtable,booktabs}
+\usepackage{microtype}
+\usepackage[round,authoryear]{natbib}
+\usepackage{preprint}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+
+% Helpers emitted by pandoc
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\newcommand*\real[1]{#1}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+
+\makeatletter
+\preprinttitle{Layout Complexity Does Not Predict Extraction Loss:\\
+A Pre-Registered Test of a Routing Signal\\for Small and Large Language Models}
+\preprintauthor{\textbf{Riddhiman Sherlekar}\\
+Independent Researcher}
+\makeatother
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\input{abstract}
+\end{abstract}
+
+\input{body}
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\clearpage
+\appendix
+\input{appendix}
+
+\end{document}

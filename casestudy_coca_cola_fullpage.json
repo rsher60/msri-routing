@@ -1,0 +1,850 @@
+{
+  "file": "10k-coca-cola-2025.pdf",
+  "n_pages_total": 139,
+  "n_pages_scored": 139,
+  "model": "qwen2.5vl:3b",
+  "per_page": [
+    {
+      "page": "page1.jpg",
+      "tier": 2,
+      "reasoning": "The document is a structured financial report form, clearly formatted and organized into sections with specific headings and data points.",
+      "elapsed_seconds": 33.133
+    },
+    {
+      "page": "page2.jpg",
+      "tier": 1,
+      "reasoning": "The layout is straightforward and consists of multiple questions with check boxes, but it does not include any tables, figures, or complex visual elements.",
+      "elapsed_seconds": 25.996
+    },
+    {
+      "page": "page3.jpg",
+      "tier": 1,
+      "reasoning": "The layout is straightforward and follows a clear table of contents format, which is typical for financial documents or corporate reports. There are no complex layouts such as nested tables or spatial arrangements.",
+      "elapsed_seconds": 28.102
+    },
+    {
+      "page": "page4.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 25.105
+    },
+    {
+      "page": "page5.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of a single-column text without any tables or figures.",
+      "elapsed_seconds": 24.125
+    },
+    {
+      "page": "page6.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of a single-column text without any tables or figures.",
+      "elapsed_seconds": 26.482
+    },
+    {
+      "page": "page7.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 22.597
+    },
+    {
+      "page": "page8.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of single-column text without tables or figures.",
+      "elapsed_seconds": 22.712
+    },
+    {
+      "page": "page9.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of multiple paragraphs without any tables or figures.",
+      "elapsed_seconds": 22.155
+    },
+    {
+      "page": "page10.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 22.077
+    },
+    {
+      "page": "page11.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 22.839
+    },
+    {
+      "page": "page12.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and linear, consisting of text in a single column without tables or figures.",
+      "elapsed_seconds": 21.633
+    },
+    {
+      "page": "page13.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and linear, consisting of single-column text without tables or figures.",
+      "elapsed_seconds": 21.225
+    },
+    {
+      "page": "page14.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 23.814
+    },
+    {
+      "page": "page15.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of a single-column text without tables or figures.",
+      "elapsed_seconds": 25.227
+    },
+    {
+      "page": "page16.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of a single-column text without tables or figures.",
+      "elapsed_seconds": 22.418
+    },
+    {
+      "page": "page17.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and consists of a single-column text, which aligns with the Tier 1 criteria.",
+      "elapsed_seconds": 22.673
+    },
+    {
+      "page": "page18.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of a single-column text without tables or figures.",
+      "elapsed_seconds": 21.525
+    },
+    {
+      "page": "page19.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and linear, consisting of text in a single column without tables or figures.",
+      "elapsed_seconds": 24.937
+    },
+    {
+      "page": "page20.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and linear, consisting of text in a single column without tables or figures.",
+      "elapsed_seconds": 24.448
+    },
+    {
+      "page": "page21.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of a single-column text without tables or figures.",
+      "elapsed_seconds": 22.802
+    },
+    {
+      "page": "page22.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of a single-column text without tables or figures.",
+      "elapsed_seconds": 21.813
+    },
+    {
+      "page": "page23.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and linear, consisting of single-column text without tables or figures.",
+      "elapsed_seconds": 23.444
+    },
+    {
+      "page": "page24.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 25.191
+    },
+    {
+      "page": "page25.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of a single-column text without tables or figures.",
+      "elapsed_seconds": 21.305
+    },
+    {
+      "page": "page26.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and linear, consisting of text in a single column without tables or figures.",
+      "elapsed_seconds": 21.002
+    },
+    {
+      "page": "page27.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and linear, consisting of single-column text without tables or figures.",
+      "elapsed_seconds": 22.576
+    },
+    {
+      "page": "page28.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and linear, consisting of text in a single column without tables or figures.",
+      "elapsed_seconds": 22.165
+    },
+    {
+      "page": "page29.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of a single-column text without tables or figures.",
+      "elapsed_seconds": 27.22
+    },
+    {
+      "page": "page30.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in two columns without any tables or figures.",
+      "elapsed_seconds": 20.928
+    },
+    {
+      "page": "page31.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and linear, consisting of a single-column text without tables or figures.",
+      "elapsed_seconds": 20.319
+    },
+    {
+      "page": "page32.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and linear, consisting of single-column text without tables or figures.",
+      "elapsed_seconds": 20.23
+    },
+    {
+      "page": "page33.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of a single-column text without tables or figures.",
+      "elapsed_seconds": 20.474
+    },
+    {
+      "page": "page34.jpg",
+      "tier": 1,
+      "reasoning": "The page contains a table of information about executive officers, which is straightforward and does not include any complex layouts or figures that would require a higher tier classification.",
+      "elapsed_seconds": 21.757
+    },
+    {
+      "page": "page35.jpg",
+      "tier": 1,
+      "reasoning": "The layout is straightforward and consists of a single-column text format, listing names, ages, positions, and brief biographical information for various executives.",
+      "elapsed_seconds": 21.736
+    },
+    {
+      "page": "page36.jpg",
+      "tier": 1,
+      "reasoning": "The layout is straightforward and includes only text, without any tables or figures.",
+      "elapsed_seconds": 20.105
+    },
+    {
+      "page": "page37.jpg",
+      "tier": 2,
+      "reasoning": "The layout is straightforward and includes a performance graph comparing the Coca-Cola Company's shareowner return with the Dow Jones U.S. Food & Beverage Total Return Index and the S&P 500 Index over five years, along with a table summarizing these returns for specific years.",
+      "elapsed_seconds": 23.22
+    },
+    {
+      "page": "page38.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 20.888
+    },
+    {
+      "page": "page39.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of two tables with percentages for concentrate operations and finished product operations over two years (2024 and 2025). There are no figures or complex layouts.",
+      "elapsed_seconds": 22.441
+    },
+    {
+      "page": "page40.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 20.442
+    },
+    {
+      "page": "page41.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 20.745
+    },
+    {
+      "page": "page42.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and consists of a single-column text without tables, figures, or complex hierarchies.",
+      "elapsed_seconds": 21.584
+    },
+    {
+      "page": "page43.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 23.873
+    },
+    {
+      "page": "page44.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and consists of a single-column text without tables, figures, or complex hierarchies.",
+      "elapsed_seconds": 24.95
+    },
+    {
+      "page": "page45.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 23.36
+    },
+    {
+      "page": "page46.jpg",
+      "tier": 2,
+      "reasoning": "The layout is clean and straightforward, consisting of text in two columns without any tables or figures.",
+      "elapsed_seconds": 23.301
+    },
+    {
+      "page": "page47.jpg",
+      "tier": 1,
+      "reasoning": "The layout is straightforward and includes only text, without any tables or figures.",
+      "elapsed_seconds": 20.914
+    },
+    {
+      "page": "page48.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 24.427
+    },
+    {
+      "page": "page49.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of a table with percentages for different regions and segments in two columns. There are no tables or figures beyond the table itself.",
+      "elapsed_seconds": 23.395
+    },
+    {
+      "page": "page50.jpg",
+      "tier": 2,
+      "reasoning": "The layout is clean and straightforward, consisting of two columns with a table in the middle. There are no figures or tables that would increase the complexity beyond what is already present.",
+      "elapsed_seconds": 24.846
+    },
+    {
+      "page": "page51.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 22.137
+    },
+    {
+      "page": "page52.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 20.715
+    },
+    {
+      "page": "page53.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 20.559
+    },
+    {
+      "page": "page54.jpg",
+      "tier": 1,
+      "reasoning": "The page contains a single paragraph of text without any tables, figures, or other visual elements that would indicate higher structural complexity tiers.",
+      "elapsed_seconds": 24.914
+    },
+    {
+      "page": "page55.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 23.347
+    },
+    {
+      "page": "page56.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 22.61
+    },
+    {
+      "page": "page57.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 24.459
+    },
+    {
+      "page": "page58.jpg",
+      "tier": 1,
+      "reasoning": "The layout is straightforward and includes only one table, which is a simple financial statement showing contractual obligations by period. There are no figures or tables that would suggest a more complex structure.",
+      "elapsed_seconds": 24.785
+    },
+    {
+      "page": "page59.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 22.1
+    },
+    {
+      "page": "page60.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of paragraphs without any tables or figures.",
+      "elapsed_seconds": 19.819
+    },
+    {
+      "page": "page61.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 25.773
+    },
+    {
+      "page": "page62.jpg",
+      "tier": 1,
+      "reasoning": "The layout is straightforward and follows a standard table of contents format, listing items in a clear, hierarchical manner without any additional visual complexity or formatting.",
+      "elapsed_seconds": 27.313
+    },
+    {
+      "page": "page63.jpg",
+      "tier": 1,
+      "reasoning": "The layout is straightforward and consists of a single-column table with financial data for three years, making it simple to follow the progression from one year to another.",
+      "elapsed_seconds": 23.97
+    },
+    {
+      "page": "page64.jpg",
+      "tier": 1,
+      "reasoning": "The layout is straightforward and clean, consisting of a single-column table with no additional elements like figures or tables that would increase the complexity.",
+      "elapsed_seconds": 23.295
+    },
+    {
+      "page": "page65.jpg",
+      "tier": 3,
+      "reasoning": "The document is a financial statement that presents detailed information in tabular form, with clear headings and subheadings for assets, liabilities, and equity. The layout includes multiple columns of data, which indicates moderate complexity.",
+      "elapsed_seconds": 24.074
+    },
+    {
+      "page": "page66.jpg",
+      "tier": 3,
+      "reasoning": "The document is a financial statement that presents detailed information in tabular form, with multiple columns and rows of data. It includes operating activities, investing activities, financing activities, and cash equivalents at the end of each year. The layout is complex due to the extensive use of tables and figures.",
+      "elapsed_seconds": 23.491
+    },
+    {
+      "page": "page67.jpg",
+      "tier": 3,
+      "reasoning": "The document is a financial statement that presents detailed information in tabular form, with multiple columns and rows of data.",
+      "elapsed_seconds": null,
+      "note": "model emitted valid JSON with one stray trailing brace; manually recovered rather than re-queried, since a retry produced byte-identical output at temperature=0.0"
+    },
+    {
+      "page": "page68.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 20.304
+    },
+    {
+      "page": "page69.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 21.959
+    },
+    {
+      "page": "page70.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 21.758
+    },
+    {
+      "page": "page71.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in two columns without any tables or figures.",
+      "elapsed_seconds": 22.446
+    },
+    {
+      "page": "page72.jpg",
+      "tier": 1,
+      "reasoning": "The layout is straightforward and includes only text, without any tables or figures.",
+      "elapsed_seconds": 23.925
+    },
+    {
+      "page": "page73.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 22.018
+    },
+    {
+      "page": "page74.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 20.982
+    },
+    {
+      "page": "page75.jpg",
+      "tier": 1,
+      "reasoning": "The page contains a single paragraph of text without any tables, figures, or complex layouts.",
+      "elapsed_seconds": 20.695
+    },
+    {
+      "page": "page76.jpg",
+      "tier": 3,
+      "reasoning": "The page contains a detailed financial table with multiple columns and rows, indicating moderate complexity in layout.",
+      "elapsed_seconds": 22.364
+    },
+    {
+      "page": "page77.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and consists of a single-column text without tables, figures, or complex hierarchies.",
+      "elapsed_seconds": 22.68
+    },
+    {
+      "page": "page78.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, presenting financial data in a clear tabular format with no additional figures or tables beyond the main table of contents.",
+      "elapsed_seconds": 23.243
+    },
+    {
+      "page": "page79.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of two main sections: Equity Securities and Debt Securities. Each section includes a table with detailed financial data for the years ending December 31, 2025, and December 31, 2024. The tables are well-organized with clear headings and subheadings, making it easy to compare the values across different years.",
+      "elapsed_seconds": 28.594
+    },
+    {
+      "page": "page80.jpg",
+      "tier": 1,
+      "reasoning": "The layout is straightforward and includes only text, tables, and a simple table of contents or index at the beginning. There are no figures, charts, or complex layouts.",
+      "elapsed_seconds": 24.086
+    },
+    {
+      "page": "page81.jpg",
+      "tier": 2,
+      "reasoning": "The page contains a table with financial data, which is segmented into assets and liabilities categories. The layout includes headers for each section, rows for different types of contracts, and columns for the fair value at specific dates.",
+      "elapsed_seconds": 24.027
+    },
+    {
+      "page": "page82.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, featuring a single-column table that presents the fair values of derivatives instruments not designated as hedging instruments for two specific dates (2024 and 2025). There are no tables or figures beyond this table.",
+      "elapsed_seconds": 26.505
+    },
+    {
+      "page": "page83.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and consists of text only, without any tables or figures.",
+      "elapsed_seconds": 19.749
+    },
+    {
+      "page": "page84.jpg",
+      "tier": 1,
+      "reasoning": "The layout is straightforward and consists of two tables, each detailing the impact on financial statements for different types of derivatives over three years (2023 to 2025). There are no additional figures or complex layouts beyond these tables.",
+      "elapsed_seconds": 24.315
+    },
+    {
+      "page": "page85.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of two main tables summarizing the impact of fair value hedging instruments on financial statements. There are no additional figures or complex layouts.",
+      "elapsed_seconds": 26.29
+    },
+    {
+      "page": "page86.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, featuring a single-column table summarizing notional values and gains (losses) recognized in OCI for foreign currency contracts and denominated debt as of December 31, 2025, and the year ended December 31, 2024. There are no tables or figures beyond this table.",
+      "elapsed_seconds": 29.708
+    },
+    {
+      "page": "page87.jpg",
+      "tier": 1,
+      "reasoning": "The layout is straightforward and includes only text without any tables, figures, or complex visual elements.",
+      "elapsed_seconds": 21.889
+    },
+    {
+      "page": "page88.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, presenting data in a clear table format without any additional visual elements or complex structures.",
+      "elapsed_seconds": 20.486
+    },
+    {
+      "page": "page89.jpg",
+      "tier": 3,
+      "reasoning": "The page contains financial data presented in tables and figures, which is typical of a report or financial statement. The presence of multiple columns for different years (2024 vs. 2025) indicates a structured layout with clear distinctions between the two periods.",
+      "elapsed_seconds": 22.94
+    },
+    {
+      "page": "page90.jpg",
+      "tier": 2,
+      "reasoning": "The layout is straightforward and includes only a table summarizing operating lease liabilities, which fits the description of Tier 2 (Lightly Segmented).",
+      "elapsed_seconds": 21.39
+    },
+    {
+      "page": "page91.jpg",
+      "tier": 1,
+      "reasoning": "The page contains a single table summarizing long-term debt, which is straightforward and does not require segmentation or additional complexity beyond the basic structure of a table with headers and rows.",
+      "elapsed_seconds": 21.93
+    },
+    {
+      "page": "page92.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 20.623
+    },
+    {
+      "page": "page93.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of a single-column text without any tables or figures.",
+      "elapsed_seconds": 20.309
+    },
+    {
+      "page": "page94.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 20.148
+    },
+    {
+      "page": "page95.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of a single-column text format without tables or figures.",
+      "elapsed_seconds": 21.344
+    },
+    {
+      "page": "page96.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 20.266
+    },
+    {
+      "page": "page97.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of two main tables summarizing performance share units and nonvested restricted stock awards. There are no figures or complex layouts.",
+      "elapsed_seconds": 24.475
+    },
+    {
+      "page": "page98.jpg",
+      "tier": 1,
+      "reasoning": "The table is presented in a clean, single-column format without any additional elements like tables or figures.",
+      "elapsed_seconds": 26.446
+    },
+    {
+      "page": "page99.jpg",
+      "tier": 2,
+      "reasoning": "The layout is clean and straightforward, consisting of two columns for the Pension Plans section and one column for Other Postretirement Benefit Plans. The table structure is simple with clear headings and subheadings.",
+      "elapsed_seconds": 25.26
+    },
+    {
+      "page": "page100.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 24.107
+    },
+    {
+      "page": "page101.jpg",
+      "tier": 1,
+      "reasoning": "The layout is straightforward and includes only one table, which is segmented into two columns for different years (2023 to 2025). There are no figures or tables beyond the main table provided.",
+      "elapsed_seconds": 23.426
+    },
+    {
+      "page": "page102.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of two tables with a single column each for the years 2025 and 2024. There are no figures or complex layouts.",
+      "elapsed_seconds": 21.89
+    },
+    {
+      "page": "page103.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 24.832
+    },
+    {
+      "page": "page104.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of a table with two columns for the years 2024 and 2023, followed by additional details in bullet points. There are no complex tables or figures.",
+      "elapsed_seconds": 24.677
+    },
+    {
+      "page": "page105.jpg",
+      "tier": 2,
+      "reasoning": "The layout is straightforward and includes only basic tables, simple lists, and a few small figures, which are typical for financial disclosures or tax reports.",
+      "elapsed_seconds": 24.493
+    },
+    {
+      "page": "page106.jpg",
+      "tier": 1,
+      "reasoning": "The layout is straightforward and consists of a single-column text without any tables, figures, or complex hierarchies.",
+      "elapsed_seconds": 25.452
+    },
+    {
+      "page": "page107.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of two main tables: one for deferred tax assets and another for deferred tax liabilities. There are no figures or complex layouts.",
+      "elapsed_seconds": 25.244
+    },
+    {
+      "page": "page108.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in two columns without any tables or figures.",
+      "elapsed_seconds": 24.676
+    },
+    {
+      "page": "page109.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of two columns for each year's data with clear headings and subheadings. There are no tables or figures that would increase the complexity beyond a basic structure.",
+      "elapsed_seconds": 25.357
+    },
+    {
+      "page": "page110.jpg",
+      "tier": 1,
+      "reasoning": "The layout is straightforward and consists of a single table with clear headings and subheadings, making it easy to follow the information presented without any additional visual complexity or segmentation.",
+      "elapsed_seconds": 24.979
+    },
+    {
+      "page": "page111.jpg",
+      "tier": 2,
+      "reasoning": "The layout is straightforward and includes only one table, which is segmented into two columns for clarity. There are no figures or complex tables present.",
+      "elapsed_seconds": 28.156
+    },
+    {
+      "page": "page112.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 35.599
+    },
+    {
+      "page": "page113.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of two tables summarizing assets and liabilities measured at fair value on a recurring basis.",
+      "elapsed_seconds": 29.195
+    },
+    {
+      "page": "page114.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of a single-column text without any tables or figures.",
+      "elapsed_seconds": 28.753
+    },
+    {
+      "page": "page115.jpg",
+      "tier": 1,
+      "reasoning": "The layout is straightforward and includes only financial data in a tabular format, with no additional elements like figures or tables that would increase the complexity.",
+      "elapsed_seconds": 30.159
+    },
+    {
+      "page": "page116.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of a single table that provides financial data without any additional figures or tables.",
+      "elapsed_seconds": 33.635
+    },
+    {
+      "page": "page117.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 31.722
+    },
+    {
+      "page": "page118.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in two columns without any tables or figures.",
+      "elapsed_seconds": 25.35
+    },
+    {
+      "page": "page119.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of two main tables with a clear structure for each year ended December 31st. There are no complex layouts or figures that would indicate a higher tier.",
+      "elapsed_seconds": 26.173
+    },
+    {
+      "page": "page120.jpg",
+      "tier": 3,
+      "reasoning": "The layout is segmented into two main sections: the first section contains financial data in a tabular format with subtotals and totals, while the second section provides additional information about operating assets and liabilities. The table structure is moderately complex but not nested or chaotic.",
+      "elapsed_seconds": 24.343
+    },
+    {
+      "page": "page121.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 27.398
+    },
+    {
+      "page": "page122.jpg",
+      "tier": 1,
+      "reasoning": "The layout is flat and linear, consisting of three signatures in a single column with no additional elements like tables or figures.",
+      "elapsed_seconds": 26.249
+    },
+    {
+      "page": "page123.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 22.949
+    },
+    {
+      "page": "page124.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in two columns without any tables or figures.",
+      "elapsed_seconds": 22.376
+    },
+    {
+      "page": "page125.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 23.986
+    },
+    {
+      "page": "page126.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures.",
+      "elapsed_seconds": 22.38
+    },
+    {
+      "page": "page127.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in two columns without any tables or figures.",
+      "elapsed_seconds": 28.081
+    },
+    {
+      "page": "page128.jpg",
+      "tier": 1,
+      "reasoning": "The document contains a list of financial instruments and their respective dates, which is typical for regulatory or corporate disclosure documents. The layout is straightforward with no additional visual elements like tables, figures, or complex hierarchies.",
+      "elapsed_seconds": 27.895
+    },
+    {
+      "page": "page129.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and consists of multiple entries, each referencing a specific form note for different years and percentages. There are no tables or figures present.",
+      "elapsed_seconds": 24.835
+    },
+    {
+      "page": "page130.jpg",
+      "tier": 2,
+      "reasoning": "The layout is characterized by multiple entries of similar content, including references to various stock plans and agreements with dates and descriptions provided in a structured format but without additional visual elements like tables or figures.",
+      "elapsed_seconds": 27.817
+    },
+    {
+      "page": "page131.jpg",
+      "tier": 1,
+      "reasoning": "The document contains a list of references to various forms and policies related to the Coca-Cola Company's equity plans, including restricted stock unit agreements, clawback policy for awards under the performance incentive plan, and other documents from different years. The layout is straightforward with no additional visual elements or complex formatting.",
+      "elapsed_seconds": 28.647
+    },
+    {
+      "page": "page132.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of multiple entries in a single-column format with each entry providing details about different forms related to the 2014 Equity Plan and its supplements. There are no tables or figures present.",
+      "elapsed_seconds": 27.687
+    },
+    {
+      "page": "page133.jpg",
+      "tier": 2,
+      "reasoning": "The layout is clean and consists of multiple entries, each referencing amendments to various plans with dates and references provided for each amendment.",
+      "elapsed_seconds": 24.645
+    },
+    {
+      "page": "page134.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and consists of multiple entries, each referencing a specific document or amendment related to the Coca-Cola Company's employee share plan, benefits plans, severance pay plan, and other corporate documents. There are no tables, figures, or complex layouts.",
+      "elapsed_seconds": 26.674
+    },
+    {
+      "page": "page135.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and consists of multiple letters, each dated and referenced to various forms and reports. There are no tables or figures present.",
+      "elapsed_seconds": 21.718
+    },
+    {
+      "page": "page136.jpg",
+      "tier": 3,
+      "reasoning": "The layout is characterized by a dense and complex structure, featuring multiple sections of text with various levels of hierarchy and formatting, including lists, tables, and certification documents.",
+      "elapsed_seconds": 21.822
+    },
+    {
+      "page": "page137.jpg",
+      "tier": 1,
+      "reasoning": "The layout is clean and straightforward, consisting of text in two columns without any tables or figures.",
+      "elapsed_seconds": 22.26
+    },
+    {
+      "page": "page138.jpg",
+      "tier": 1,
+      "reasoning": "The layout is straightforward and consists of a single-column text format without any tables, figures, or complex hierarchies.",
+      "elapsed_seconds": 21.815
+    },
+    {
+      "page": "page139.jpg",
+      "tier": 1,
+      "reasoning": "The layout is simple and clean, consisting of two columns with a single row of text for each director's name, title, and date. There are no tables or figures.",
+      "elapsed_seconds": 22.096
+    }
+  ],
+  "max_aggregated_tier": 3,
+  "tier_distribution": {
+    "1": 121,
+    "2": 11,
+    "3": 7
+  },
+  "total_elapsed_seconds": 3321.1
+}

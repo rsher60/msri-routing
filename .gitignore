@@ -1,0 +1,8 @@
+__pycache__/
+.DS_Store
+documents/
+vlm_pages/
+extraction_loss/cache/
+extraction_loss/packet/
+*.aux
+*.log.tmp

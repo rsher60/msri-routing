@@ -1,0 +1,9 @@
+pdfplumber
+python-pptx
+requests
+scipy
+
+numpy
+xgboost
+scikit-learn
+openai

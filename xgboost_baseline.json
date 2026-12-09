@@ -1,0 +1,51 @@
+{
+  "run_timestamp": "2026-12-07T21:44:03.047516",
+  "n_documents": 90,
+  "human_ceiling": {
+    "spearman": 0.9156,
+    "weighted_kappa": 0.8631
+  },
+  "overall_msri": {
+    "loo_weighted_kappa": 0.378,
+    "loo_spearman": 0.549
+  },
+  "xgboost": {
+    "loo_weighted_kappa": 0.3318,
+    "loo_spearman": 0.5302,
+    "features": [
+      "total_pages",
+      "total_words",
+      "total_visuals",
+      "total_tables",
+      "total_boxes",
+      "avg_layout_multiplier",
+      "scanned_page_fraction",
+      "dominant_scanned"
+    ],
+    "params": {
+      "n_estimators": 100,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "reg_lambda": 1.0,
+      "random_state": 42,
+      "verbosity": 0
+    },
+    "feature_importances_full_fit": {
+      "total_boxes": 0.3137,
+      "total_tables": 0.2368,
+      "avg_layout_multiplier": 0.1213,
+      "total_visuals": 0.0946,
+      "total_words": 0.0826,
+      "total_pages": 0.0799,
+      "scanned_page_fraction": 0.0712,
+      "dominant_scanned": 0.0
+    }
+  },
+  "delta_kappa": -0.0461,
+  "noise_epsilon_from_bootstrap_ci": 0.138,
+  "xgboost_beats_msri": false,
+  "statistically_tied": true,
+  "verdict": "XGBoost and the closed-form MSRI formula are STATISTICALLY TIED (0.332 vs 0.378, delta -0.046) -- this is far smaller than MSRI's own bootstrap noise band on n=90 docs (95% CI half-width 0.138, see bootstrap_ci.json). A flexible model trained directly on the raw features does NOT meaningfully outperform the hand-tuned equation here."
+}

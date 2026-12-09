@@ -1,0 +1,653 @@
+[
+  {
+    "norm": "10k-2025-cisco-full-annual-report",
+    "file": "10k-2025-cisco-full-annual-report.pdf",
+    "gold_int": 5,
+    "gold_cont": 5.0,
+    "predicted_tier": 1,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, featuring a single-column text format without any tables or figures."
+      },
+      {
+        "page": "page2.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, featuring a single-column text format without any tables or figures."
+      },
+      {
+        "page": "page3.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, featuring a single-column text format without any tables or figures."
+      }
+    ],
+    "elapsed_seconds": 36.497,
+    "usage": {
+      "input_tokens": 4665,
+      "output_tokens": 111
+    },
+    "provider": "ollama",
+    "model": "qwen2.5vl:3b"
+  },
+  {
+    "norm": "10k-amazon",
+    "file": "10k-amazon.pdf",
+    "gold_int": 4,
+    "gold_cont": 3.5,
+    "predicted_tier": 1,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, consisting of a single-column text format without any tables or figures."
+      },
+      {
+        "page": "page2.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, consisting of a table of contents with items listed in two columns on each page. There are no tables or figures present."
+      },
+      {
+        "page": "page3.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, consisting of a single-column text format without any tables or figures."
+      }
+    ],
+    "elapsed_seconds": 55.029,
+    "usage": {
+      "input_tokens": 4890,
+      "output_tokens": 125
+    },
+    "provider": "ollama",
+    "model": "qwen2.5vl:3b"
+  },
+  {
+    "norm": "10k-coca-cola-2025",
+    "file": "10k-coca-cola-2025.pdf",
+    "gold_int": 3,
+    "gold_cont": 2.5,
+    "predicted_tier": 2,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 2,
+        "reasoning": "The document is a structured financial report form, clearly formatted and organized into sections with specific headings and data points."
+      },
+      {
+        "page": "page2.jpg",
+        "tier": 1,
+        "reasoning": "The layout is straightforward and consists of multiple questions with check boxes, but it does not include any tables, figures, or complex visual elements."
+      },
+      {
+        "page": "page3.jpg",
+        "tier": 1,
+        "reasoning": "The layout is straightforward and follows a clear table of contents format, which is typical for financial documents or corporate reports. There are no complex layouts such as nested tables or spatial arrangements."
+      }
+    ],
+    "elapsed_seconds": 55.729,
+    "usage": {
+      "input_tokens": 4890,
+      "output_tokens": 141
+    },
+    "provider": "ollama",
+    "model": "qwen2.5vl:3b"
+  },
+  {
+    "norm": "10k-ey-2025",
+    "file": "10k-ey-2025.pdf",
+    "gold_int": 5,
+    "gold_cont": 5.0,
+    "predicted_tier": 1,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, featuring a single-column text format with minimal visual complexity beyond the title and logo."
+      },
+      {
+        "page": "page2.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, consisting of a single-column text format without any tables or figures."
+      },
+      {
+        "page": "page3.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, consisting of a single-column text format without any tables or figures."
+      }
+    ],
+    "elapsed_seconds": 54.504,
+    "usage": {
+      "input_tokens": 4890,
+      "output_tokens": 117
+    },
+    "provider": "ollama",
+    "model": "qwen2.5vl:3b"
+  },
+  {
+    "norm": "10k-goog-10-k-2025",
+    "file": "10k-GOOG-10-K-2025.pdf",
+    "gold_int": 5,
+    "gold_cont": 5.0,
+    "predicted_tier": 1,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The document is a standard financial form used for filing annual reports, which typically follows a structured layout with clear headings and sections. It does not contain complex tables or figures that would indicate higher structural complexity tiers."
+      },
+      {
+        "page": "page2.jpg",
+        "tier": 1,
+        "reasoning": "The layout is straightforward and consists of multiple questions with check boxes for answers, typical of a form or survey rather than a complex report or technical document."
+      },
+      {
+        "page": "page3.jpg",
+        "tier": 1,
+        "reasoning": "The table of contents is clean, organized into clear sections and subsections without any additional visual elements or complex layouts."
+      }
+    ],
+    "elapsed_seconds": 58.303,
+    "usage": {
+      "input_tokens": 4890,
+      "output_tokens": 148
+    },
+    "provider": "ollama",
+    "model": "qwen2.5vl:3b"
+  },
+  {
+    "norm": "10k-hsbc-2025",
+    "file": "10k-hsbc-2025.pdf",
+    "gold_int": 4,
+    "gold_cont": 3.5,
+    "predicted_tier": 2,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 2,
+        "reasoning": "The document is a standard SEC Form 10-K, which follows a structured format with clear headings and sections for various disclosures. It does not contain tables or figures but has multiple paragraphs of text."
+      },
+      {
+        "page": "page2.jpg",
+        "tier": 1,
+        "reasoning": "The table of contents is clean, organized, and straightforward without any complex layouts or figures that would indicate a higher tier."
+      },
+      {
+        "page": "page3.jpg",
+        "tier": 1,
+        "reasoning": "The layout is straightforward and clean, consisting of a single-column text format without any tables or figures."
+      }
+    ],
+    "elapsed_seconds": 61.898,
+    "usage": {
+      "input_tokens": 4890,
+      "output_tokens": 138
+    },
+    "provider": "ollama",
+    "model": "qwen2.5vl:3b"
+  },
+  {
+    "norm": "10k-nvda-10k",
+    "file": "10k-nvda-10k.pdf",
+    "gold_int": 5,
+    "gold_cont": 4.5,
+    "predicted_tier": 2,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 2,
+        "reasoning": "The document is a standard SEC Form 10-Q for NVIDIA Corporation, which follows a typical layout with structured fields and checkboxes for user input."
+      },
+      {
+        "page": "page2.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, consisting of a table of contents that lists the sections and their corresponding pages in a clear, linear format without any additional visual elements or complex structures."
+      },
+      {
+        "page": "page3.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, featuring a single-column format without any tables or figures, which aligns with the Tier 1 criteria."
+      }
+    ],
+    "elapsed_seconds": 57.761,
+    "usage": {
+      "input_tokens": 4890,
+      "output_tokens": 148
+    },
+    "provider": "ollama",
+    "model": "qwen2.5vl:3b"
+  },
+  {
+    "norm": "10k-oracle",
+    "file": "10k-oracle.pdf",
+    "gold_int": 2,
+    "gold_cont": 1.5,
+    "predicted_tier": 1,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, consisting of a single-column text format without any tables or figures."
+      },
+      {
+        "page": "page2.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, consisting of a table of contents with clear headings and subheadings for each section. There are no tables or figures present."
+      },
+      {
+        "page": "page3.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, consisting of a single-column text format without any tables or figures."
+      }
+    ],
+    "elapsed_seconds": 57.37,
+    "usage": {
+      "input_tokens": 4890,
+      "output_tokens": 126
+    },
+    "provider": "ollama",
+    "model": "qwen2.5vl:3b"
+  },
+  {
+    "norm": "10k-target",
+    "file": "10k-target.pdf",
+    "gold_int": 5,
+    "gold_cont": 5.0,
+    "predicted_tier": 1,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The image shows a vibrant and colorful scene from an indoor setting, likely a retail store or showroom, with a focus on a decorative display featuring red flowers and a Target mascot figurine. The layout is visually appealing but does not contain any complex structural elements such as tables, figures, or nested layouts."
+      },
+      {
+        "page": "page2.jpg",
+        "tier": 0,
+        "reasoning": "The provided image is blank, containing no text or visual elements to evaluate the layout complexity."
+      },
+      {
+        "page": "page3.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, featuring a single-column text format with minimal visual complexity beyond the bar graphs and pie charts used to represent financial data."
+      }
+    ],
+    "elapsed_seconds": 58.46,
+    "usage": {
+      "input_tokens": 4791,
+      "output_tokens": 162
+    },
+    "provider": "ollama",
+    "model": "qwen2.5vl:3b"
+  },
+  {
+    "norm": "10k-walmart-2025",
+    "file": "10k-walmart-2025.pdf",
+    "gold_int": 2,
+    "gold_cont": 2.0,
+    "predicted_tier": 2,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 2,
+        "reasoning": "The document is a standard SEC Form 10-K for Walmart Inc., which follows a typical layout with structured information in columns and rows, including company details, securities registered, and regulatory compliance indicators."
+      },
+      {
+        "page": "page2.jpg",
+        "tier": 1,
+        "reasoning": "The layout is straightforward and consists of text-based questions without any visual elements or complex layouts."
+      },
+      {
+        "page": "page3.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, featuring a table of contents that lists various sections with corresponding page numbers. There are no tables or figures present."
+      }
+    ],
+    "elapsed_seconds": 58.775,
+    "usage": {
+      "input_tokens": 4890,
+      "output_tokens": 142
+    },
+    "provider": "ollama",
+    "model": "qwen2.5vl:3b"
+  },
+  {
+    "norm": "arxiv_1505.02767",
+    "file": "arxiv_1505.02767.pdf",
+    "gold_int": 1,
+    "gold_cont": 1.0,
+    "predicted_tier": 1,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and linear, consisting of text in two columns without any tables or figures."
+      },
+      {
+        "page": "page2.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and consists of a single-column text without tables or figures, which aligns with Tier 1."
+      },
+      {
+        "page": "page3.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, consisting of a single-column text without tables or figures."
+      }
+    ],
+    "elapsed_seconds": 61.423,
+    "usage": {
+      "input_tokens": 5187,
+      "output_tokens": 115
+    },
+    "provider": "ollama",
+    "model": "qwen2.5vl:3b"
+  },
+  {
+    "norm": "arxiv_1505.03305",
+    "file": "arxiv_1505.03305.pdf",
+    "gold_int": 2,
+    "gold_cont": 2.0,
+    "predicted_tier": 1,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and linear, consisting of text in two columns without any tables or figures."
+      },
+      {
+        "page": "page2.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and consists of a single-column text without tables or figures, which aligns with Tier 1."
+      },
+      {
+        "page": "page3.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and consists of text only, without any tables or figures."
+      }
+    ],
+    "elapsed_seconds": 62.623,
+    "usage": {
+      "input_tokens": 5187,
+      "output_tokens": 113
+    },
+    "provider": "ollama",
+    "model": "qwen2.5vl:3b"
+  },
+  {
+    "norm": "arxiv_1505.03308",
+    "file": "arxiv_1505.03308.pdf",
+    "gold_int": 1,
+    "gold_cont": 1.0,
+    "predicted_tier": 1,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, consisting of text in two columns without any tables or figures."
+      },
+      {
+        "page": "page2.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and linear, consisting of text in a single column without any tables or figures."
+      },
+      {
+        "page": "page3.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures."
+      }
+    ],
+    "elapsed_seconds": 61.019,
+    "usage": {
+      "input_tokens": 5187,
+      "output_tokens": 113
+    },
+    "provider": "ollama",
+    "model": "qwen2.5vl:3b"
+  },
+  {
+    "norm": "arxiv_1606.03963",
+    "file": "arxiv_1606.03963.pdf",
+    "gold_int": 3,
+    "gold_cont": 3.0,
+    "predicted_tier": 2,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, consisting of text in two columns without any tables or figures."
+      },
+      {
+        "page": "page2.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and consists of a single-column text without tables, figures, or complex hierarchies."
+      },
+      {
+        "page": "page3.jpg",
+        "tier": 2,
+        "reasoning": "The layout is straightforward and includes two figures, which are typical for a section in an academic paper discussing statistical data."
+      }
+    ],
+    "elapsed_seconds": 62.505,
+    "usage": {
+      "input_tokens": 4890,
+      "output_tokens": 118
+    },
+    "provider": "ollama",
+    "model": "qwen2.5vl:3b"
+  },
+  {
+    "norm": "arxiv_1611.04529",
+    "file": "arxiv_1611.04529.pdf",
+    "gold_int": 4,
+    "gold_cont": 3.5,
+    "predicted_tier": 1,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, consisting of text in two columns without any tables or figures."
+      },
+      {
+        "page": "page2.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and linear, consisting of text in a single column without tables or figures."
+      },
+      {
+        "page": "page3.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures."
+      }
+    ],
+    "elapsed_seconds": 62.263,
+    "usage": {
+      "input_tokens": 4890,
+      "output_tokens": 112
+    },
+    "provider": "ollama",
+    "model": "qwen2.5vl:3b"
+  },
+  {
+    "norm": "arxiv_1704.06910",
+    "file": "arxiv_1704.06910.pdf",
+    "gold_int": 4,
+    "gold_cont": 4.0,
+    "predicted_tier": 1,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, consisting of a single-column text with an abstract section that introduces the topic and methodology without any complex visual elements or tables."
+      },
+      {
+        "page": "page2.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures."
+      },
+      {
+        "page": "page3.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and linear, consisting of text only without any tables or figures."
+      }
+    ],
+    "elapsed_seconds": 61.6,
+    "usage": {
+      "input_tokens": 5187,
+      "output_tokens": 126
+    },
+    "provider": "ollama",
+    "model": "qwen2.5vl:3b"
+  },
+  {
+    "norm": "arxiv_1801.00862",
+    "file": "arxiv_1801.00862.pdf",
+    "gold_int": 1,
+    "gold_cont": 1.0,
+    "predicted_tier": 2,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 2,
+        "reasoning": "The layout is clean and straightforward, consisting of text in two columns without any tables or figures."
+      },
+      {
+        "page": "page2.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and linear, consisting of text in a single column without tables or figures."
+      },
+      {
+        "page": "page3.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and linear, consisting of text in a single column without tables or figures."
+      }
+    ],
+    "elapsed_seconds": 62.096,
+    "usage": {
+      "input_tokens": 5187,
+      "output_tokens": 111
+    },
+    "provider": "ollama",
+    "model": "qwen2.5vl:3b"
+  },
+  {
+    "norm": "arxiv_1804.03719",
+    "file": "arxiv_1804.03719.pdf",
+    "gold_int": 5,
+    "gold_cont": 5.0,
+    "predicted_tier": 1,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, consisting of a title, authors' names, affiliations, an abstract, and a table of contents with clear headings and subheadings."
+      },
+      {
+        "page": "page2.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, consisting of a single-column text format without any tables or figures."
+      },
+      {
+        "page": "page3.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, consisting of a single-column text format without any tables or figures."
+      }
+    ],
+    "elapsed_seconds": 48.114,
+    "usage": {
+      "input_tokens": 3792,
+      "output_tokens": 129
+    },
+    "provider": "ollama",
+    "model": "qwen2.5vl:3b"
+  },
+  {
+    "norm": "arxiv_2005.06839",
+    "file": "arxiv_2005.06839.pdf",
+    "gold_int": 3,
+    "gold_cont": 2.5,
+    "predicted_tier": 1,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, consisting of a single-column text format without tables or figures."
+      },
+      {
+        "page": "page2.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures."
+      },
+      {
+        "page": "page3.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, consisting of text in a single column without any tables or figures."
+      }
+    ],
+    "elapsed_seconds": 63.343,
+    "usage": {
+      "input_tokens": 5187,
+      "output_tokens": 113
+    },
+    "provider": "ollama",
+    "model": "qwen2.5vl:3b"
+  },
+  {
+    "norm": "arxiv_2008.13369",
+    "file": "arxiv_2008.13369.pdf",
+    "gold_int": 4,
+    "gold_cont": 4.0,
+    "predicted_tier": 1,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, consisting of two columns for the authors' information and a single column for the abstract and keywords. The text is well-formatted with clear headings and sections."
+      },
+      {
+        "page": "page2.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and linear, consisting of a single-column text with no tables or figures."
+      },
+      {
+        "page": "page3.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and linear, consisting of a single-column text with minimal visual complexity beyond the table in Table 1."
+      }
+    ],
+    "elapsed_seconds": 63.808,
+    "usage": {
+      "input_tokens": 4890,
+      "output_tokens": 144
+    },
+    "provider": "ollama",
+    "model": "qwen2.5vl:3b"
+  },
+  {
+    "norm": "arxiv_2103.07934",
+    "file": "arxiv_2103.07934.pdf",
+    "gold_int": 5,
+    "gold_cont": 5.0,
+    "predicted_tier": 1,
+    "per_page": [
+      {
+        "page": "page1.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and linear, consisting of text in a single column without tables or figures."
+      },
+      {
+        "page": "page2.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and linear, consisting of a single-column text with no tables or figures."
+      },
+      {
+        "page": "page3.jpg",
+        "tier": 1,
+        "reasoning": "The layout is clean and straightforward, consisting of a single-column text with no tables or figures."
+      }
+    ],
+    "elapsed_seconds": 46.348,
+    "usage": {
+      "input_tokens": 3792,
+      "output_tokens": 119
+    },
+    "provider": "ollama",
+    "model": "qwen2.5vl:3b"
+  }
+]

@@ -1,0 +1,2752 @@
+[
+  {
+    "file": "10k-2025-cisco-full-annual-report.pdf",
+    "overall_msri": 4.0712,
+    "total_pages": 128,
+    "pages_processed": 128,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 3.1956,
+      "visuals": 0.1874,
+      "tables": 0.6882
+    },
+    "avg_layout_multiplier": 2.1274,
+    "length_multiplier": 8.278,
+    "aggregated_metrics": {
+      "total_words": 66490,
+      "total_visuals": 17,
+      "total_tables": 132,
+      "total_boxes": 277
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 10.206
+  },
+  {
+    "file": "10k-GOOG-10-K-2025.pdf",
+    "overall_msri": 4.2771,
+    "total_pages": 99,
+    "pages_processed": 99,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 3.2169,
+      "visuals": 0.0,
+      "tables": 1.0602
+    },
+    "avg_layout_multiplier": 2.222,
+    "length_multiplier": 7.8927,
+    "aggregated_metrics": {
+      "total_words": 52356,
+      "total_visuals": 0,
+      "total_tables": 149,
+      "total_boxes": 248
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 4.495
+  },
+  {
+    "file": "10k-amazon.pdf",
+    "overall_msri": 6.6281,
+    "total_pages": 83,
+    "pages_processed": 83,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 3.5727,
+      "visuals": 0.0,
+      "tables": 3.0554
+    },
+    "avg_layout_multiplier": 2.5981,
+    "length_multiplier": 7.6283,
+    "aggregated_metrics": {
+      "total_words": 42191,
+      "total_visuals": 0,
+      "total_tables": 344,
+      "total_boxes": 427
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 6.173
+  },
+  {
+    "file": "10k-coca-cola-2025.pdf",
+    "overall_msri": 4.4181,
+    "total_pages": 139,
+    "pages_processed": 139,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 3.4682,
+      "visuals": 0.063,
+      "tables": 0.887
+    },
+    "avg_layout_multiplier": 2.1728,
+    "length_multiplier": 8.4017,
+    "aggregated_metrics": {
+      "total_words": 91836,
+      "total_visuals": 4,
+      "total_tables": 174,
+      "total_boxes": 317
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 7.811
+  },
+  {
+    "file": "10k-ey-2025.pdf",
+    "overall_msri": 4.1268,
+    "total_pages": 150,
+    "pages_processed": 150,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 3.3305,
+      "visuals": 0.0812,
+      "tables": 0.7151
+    },
+    "avg_layout_multiplier": 2.1231,
+    "length_multiplier": 8.516,
+    "aggregated_metrics": {
+      "total_words": 78760,
+      "total_visuals": 6,
+      "total_tables": 157,
+      "total_boxes": 313
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 9.999
+  },
+  {
+    "file": "10k-hsbc-2025.pdf",
+    "overall_msri": 4.1925,
+    "total_pages": 197,
+    "pages_processed": 197,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 3.4696,
+      "visuals": 0.011,
+      "tables": 0.7119
+    },
+    "avg_layout_multiplier": 2.103,
+    "length_multiplier": 8.9248,
+    "aggregated_metrics": {
+      "total_words": 111605,
+      "total_visuals": 1,
+      "total_tables": 199,
+      "total_boxes": 397
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 18.445
+  },
+  {
+    "file": "10k-nvda-10k.pdf",
+    "overall_msri": 3.4033,
+    "total_pages": 45,
+    "pages_processed": 45,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 2.6349,
+      "visuals": 0.0,
+      "tables": 0.7684
+    },
+    "avg_layout_multiplier": 2.1833,
+    "length_multiplier": 6.71,
+    "aggregated_metrics": {
+      "total_words": 22390,
+      "total_visuals": 0,
+      "total_tables": 60,
+      "total_boxes": 105
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 2.766
+  },
+  {
+    "file": "10k-oracle.pdf",
+    "overall_msri": 4.134,
+    "total_pages": 139,
+    "pages_processed": 139,
+    "pages_failed": 0,
+    "contains_scanned_pages": true,
+    "scanned_page_fraction": 0.0072,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 3.2944,
+      "visuals": 0.0147,
+      "tables": 0.8248
+    },
+    "avg_layout_multiplier": 2.1459,
+    "length_multiplier": 8.4017,
+    "aggregated_metrics": {
+      "total_words": 75034,
+      "total_visuals": 1,
+      "total_tables": 164,
+      "total_boxes": 304
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 14.861
+  },
+  {
+    "file": "10k-target.pdf",
+    "overall_msri": 4.1105,
+    "total_pages": 91,
+    "pages_processed": 91,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 2.9771,
+      "visuals": 0.0598,
+      "tables": 1.0736
+    },
+    "avg_layout_multiplier": 2.2093,
+    "length_multiplier": 7.7663,
+    "aggregated_metrics": {
+      "total_words": 37284,
+      "total_visuals": 3,
+      "total_tables": 138,
+      "total_boxes": 230
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 7.664
+  },
+  {
+    "file": "10k-walmart-2025.pdf",
+    "overall_msri": 4.1201,
+    "total_pages": 102,
+    "pages_processed": 102,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 3.2309,
+      "visuals": 0.0189,
+      "tables": 0.8702
+    },
+    "avg_layout_multiplier": 2.1731,
+    "length_multiplier": 7.9375,
+    "aggregated_metrics": {
+      "total_words": 62904,
+      "total_visuals": 1,
+      "total_tables": 131,
+      "total_boxes": 234
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 10.87
+  },
+  {
+    "file": "Pitch deck Guidelines.pdf",
+    "overall_msri": 0.9324,
+    "total_pages": 2,
+    "pages_processed": 2,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 0.7719,
+      "visuals": 0.0,
+      "tables": 0.1605
+    },
+    "avg_layout_multiplier": 2.0986,
+    "length_multiplier": 2.0397,
+    "aggregated_metrics": {
+      "total_words": 829,
+      "total_visuals": 0,
+      "total_tables": 2,
+      "total_boxes": 4
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.372
+  },
+  {
+    "file": "arxiv_1505.02767.pdf",
+    "overall_msri": 2.2594,
+    "total_pages": 13,
+    "pages_processed": 13,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.8779,
+      "visuals": 0.0,
+      "tables": 0.3815
+    },
+    "avg_layout_multiplier": 2.0986,
+    "length_multiplier": 4.8474,
+    "aggregated_metrics": {
+      "total_words": 6225,
+      "total_visuals": 0,
+      "total_tables": 13,
+      "total_boxes": 26
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.798
+  },
+  {
+    "file": "arxiv_1505.03305.pdf",
+    "overall_msri": 2.9573,
+    "total_pages": 13,
+    "pages_processed": 13,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.9524,
+      "visuals": 0.608,
+      "tables": 0.3968
+    },
+    "avg_layout_multiplier": 2.1831,
+    "length_multiplier": 4.8474,
+    "aggregated_metrics": {
+      "total_words": 6241,
+      "total_visuals": 6,
+      "total_tables": 13,
+      "total_boxes": 32
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.95
+  },
+  {
+    "file": "arxiv_1505.03308.pdf",
+    "overall_msri": 1.8705,
+    "total_pages": 8,
+    "pages_processed": 8,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.5463,
+      "visuals": 0.0,
+      "tables": 0.3242
+    },
+    "avg_layout_multiplier": 2.0986,
+    "length_multiplier": 4.1192,
+    "aggregated_metrics": {
+      "total_words": 3376,
+      "total_visuals": 0,
+      "total_tables": 8,
+      "total_boxes": 16
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.691
+  },
+  {
+    "file": "arxiv_1606.03963.pdf",
+    "overall_msri": 3.1983,
+    "total_pages": 14,
+    "pages_processed": 14,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.9337,
+      "visuals": 0.8145,
+      "tables": 0.45
+    },
+    "avg_layout_multiplier": 2.2497,
+    "length_multiplier": 4.9586,
+    "aggregated_metrics": {
+      "total_words": 5022,
+      "total_visuals": 8,
+      "total_tables": 15,
+      "total_boxes": 37
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 1.175
+  },
+  {
+    "file": "arxiv_1611.04529.pdf",
+    "overall_msri": 2.8848,
+    "total_pages": 10,
+    "pages_processed": 10,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.7882,
+      "visuals": 0.1084,
+      "tables": 0.9882
+    },
+    "avg_layout_multiplier": 2.3816,
+    "length_multiplier": 4.4539,
+    "aggregated_metrics": {
+      "total_words": 3393,
+      "total_visuals": 1,
+      "total_tables": 22,
+      "total_boxes": 33
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.667
+  },
+  {
+    "file": "arxiv_1704.06910.pdf",
+    "overall_msri": 2.7602,
+    "total_pages": 13,
+    "pages_processed": 13,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.6232,
+      "visuals": 0.6988,
+      "tables": 0.4383
+    },
+    "avg_layout_multiplier": 2.2274,
+    "length_multiplier": 4.8474,
+    "aggregated_metrics": {
+      "total_words": 2251,
+      "total_visuals": 7,
+      "total_tables": 14,
+      "total_boxes": 34
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.952
+  },
+  {
+    "file": "arxiv_1801.00862.pdf",
+    "overall_msri": 2.5489,
+    "total_pages": 20,
+    "pages_processed": 20,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 2.1166,
+      "visuals": 0.0,
+      "tables": 0.4323
+    },
+    "avg_layout_multiplier": 2.0986,
+    "length_multiplier": 5.4936,
+    "aggregated_metrics": {
+      "total_words": 9705,
+      "total_visuals": 0,
+      "total_tables": 20,
+      "total_boxes": 40
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 1.058
+  },
+  {
+    "file": "arxiv_1804.03719.pdf",
+    "overall_msri": 4.2667,
+    "total_pages": 96,
+    "pages_processed": 96,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 2.6086,
+      "visuals": 0.7425,
+      "tables": 0.9156
+    },
+    "avg_layout_multiplier": 2.2573,
+    "length_multiplier": 7.8465,
+    "aggregated_metrics": {
+      "total_words": 36658,
+      "total_visuals": 47,
+      "total_tables": 125,
+      "total_boxes": 268
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 20.436
+  },
+  {
+    "file": "arxiv_2005.06839.pdf",
+    "overall_msri": 2.7424,
+    "total_pages": 14,
+    "pages_processed": 14,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.9768,
+      "visuals": 0.361,
+      "tables": 0.4047
+    },
+    "avg_layout_multiplier": 2.1762,
+    "length_multiplier": 4.9586,
+    "aggregated_metrics": {
+      "total_words": 6548,
+      "total_visuals": 4,
+      "total_tables": 14,
+      "total_boxes": 32
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.602
+  },
+  {
+    "file": "arxiv_2008.13369.pdf",
+    "overall_msri": 2.6503,
+    "total_pages": 10,
+    "pages_processed": 10,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.513,
+      "visuals": 0.608,
+      "tables": 0.5293
+    },
+    "avg_layout_multiplier": 2.2855,
+    "length_multiplier": 4.4539,
+    "aggregated_metrics": {
+      "total_words": 1513,
+      "total_visuals": 5,
+      "total_tables": 13,
+      "total_boxes": 28
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.719
+  },
+  {
+    "file": "arxiv_2103.07934.pdf",
+    "overall_msri": 2.7602,
+    "total_pages": 31,
+    "pages_processed": 31,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 2.1078,
+      "visuals": 0.0966,
+      "tables": 0.5558
+    },
+    "avg_layout_multiplier": 2.1395,
+    "length_multiplier": 6.151,
+    "aggregated_metrics": {
+      "total_words": 6974,
+      "total_visuals": 2,
+      "total_tables": 34,
+      "total_boxes": 67
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 1.845
+  },
+  {
+    "file": "arxiv_2112.01298.pdf",
+    "overall_msri": 3.0125,
+    "total_pages": 48,
+    "pages_processed": 48,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 2.2966,
+      "visuals": 0.1726,
+      "tables": 0.5433
+    },
+    "avg_layout_multiplier": 2.1286,
+    "length_multiplier": 6.8068,
+    "aggregated_metrics": {
+      "total_words": 9845,
+      "total_visuals": 5,
+      "total_tables": 48,
+      "total_boxes": 101
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 1.143
+  },
+  {
+    "file": "arxiv_2203.13619.pdf",
+    "overall_msri": 2.9919,
+    "total_pages": 17,
+    "pages_processed": 17,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.9817,
+      "visuals": 0.6013,
+      "tables": 0.4088
+    },
+    "avg_layout_multiplier": 2.2171,
+    "length_multiplier": 5.2498,
+    "aggregated_metrics": {
+      "total_words": 6295,
+      "total_visuals": 8,
+      "total_tables": 16,
+      "total_boxes": 41
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.948
+  },
+  {
+    "file": "arxiv_2211.02350.pdf",
+    "overall_msri": 4.0994,
+    "total_pages": 10,
+    "pages_processed": 10,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 2.1701,
+      "visuals": 0.0,
+      "tables": 1.9293
+    },
+    "avg_layout_multiplier": 2.66,
+    "length_multiplier": 4.4539,
+    "aggregated_metrics": {
+      "total_words": 4772,
+      "total_visuals": 0,
+      "total_tables": 44,
+      "total_boxes": 54
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.733
+  },
+  {
+    "file": "arxiv_2211.12434.pdf",
+    "overall_msri": 1.0637,
+    "total_pages": 3,
+    "pages_processed": 3,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 0.8553,
+      "visuals": 0.0,
+      "tables": 0.2084
+    },
+    "avg_layout_multiplier": 2.0986,
+    "length_multiplier": 2.6479,
+    "aggregated_metrics": {
+      "total_words": 520,
+      "total_visuals": 0,
+      "total_tables": 3,
+      "total_boxes": 6
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.317
+  },
+  {
+    "file": "arxiv_2301.01279.pdf",
+    "overall_msri": 2.0582,
+    "total_pages": 10,
+    "pages_processed": 10,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.7077,
+      "visuals": 0.0,
+      "tables": 0.3505
+    },
+    "avg_layout_multiplier": 2.0986,
+    "length_multiplier": 4.4539,
+    "aggregated_metrics": {
+      "total_words": 4669,
+      "total_visuals": 0,
+      "total_tables": 10,
+      "total_boxes": 20
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.714
+  },
+  {
+    "file": "arxiv_2302.12119.pdf",
+    "overall_msri": 3.3522,
+    "total_pages": 9,
+    "pages_processed": 9,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.9144,
+      "visuals": 0.9167,
+      "tables": 0.5211
+    },
+    "avg_layout_multiplier": 2.3774,
+    "length_multiplier": 4.2958,
+    "aggregated_metrics": {
+      "total_words": 5237,
+      "total_visuals": 7,
+      "total_tables": 12,
+      "total_boxes": 28
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.824
+  },
+  {
+    "file": "arxiv_2306.05212.pdf",
+    "overall_msri": 1.6943,
+    "total_pages": 5,
+    "pages_processed": 5,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.2521,
+      "visuals": 0.1662,
+      "tables": 0.2761
+    },
+    "avg_layout_multiplier": 2.1561,
+    "length_multiplier": 3.4142,
+    "aggregated_metrics": {
+      "total_words": 1476,
+      "total_visuals": 1,
+      "total_tables": 5,
+      "total_boxes": 11
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.475
+  },
+  {
+    "file": "arxiv_2308.02033.pdf",
+    "overall_msri": 1.3335,
+    "total_pages": 4,
+    "pages_processed": 4,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.0912,
+      "visuals": 0.0,
+      "tables": 0.2423
+    },
+    "avg_layout_multiplier": 2.0986,
+    "length_multiplier": 3.0794,
+    "aggregated_metrics": {
+      "total_words": 1261,
+      "total_visuals": 0,
+      "total_tables": 4,
+      "total_boxes": 8
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.369
+  },
+  {
+    "file": "arxiv_2308.12400.pdf",
+    "overall_msri": 2.8667,
+    "total_pages": 26,
+    "pages_processed": 26,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 2.2096,
+      "visuals": 0.0551,
+      "tables": 0.602
+    },
+    "avg_layout_multiplier": 2.1761,
+    "length_multiplier": 5.8871,
+    "aggregated_metrics": {
+      "total_words": 8602,
+      "total_visuals": 1,
+      "total_tables": 32,
+      "total_boxes": 59
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.99
+  },
+  {
+    "file": "arxiv_2312.05276.pdf",
+    "overall_msri": 3.081,
+    "total_pages": 10,
+    "pages_processed": 10,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.7558,
+      "visuals": 0.3669,
+      "tables": 0.9583
+    },
+    "avg_layout_multiplier": 2.3969,
+    "length_multiplier": 4.4539,
+    "aggregated_metrics": {
+      "total_words": 6417,
+      "total_visuals": 3,
+      "total_tables": 21,
+      "total_boxes": 34
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 1.192
+  },
+  {
+    "file": "arxiv_2312.06975.pdf",
+    "overall_msri": 1.7375,
+    "total_pages": 5,
+    "pages_processed": 5,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.4003,
+      "visuals": 0.0,
+      "tables": 0.3372
+    },
+    "avg_layout_multiplier": 2.1561,
+    "length_multiplier": 3.4142,
+    "aggregated_metrics": {
+      "total_words": 2974,
+      "total_visuals": 0,
+      "total_tables": 6,
+      "total_boxes": 11
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.955
+  },
+  {
+    "file": "arxiv_2401.15284.pdf",
+    "overall_msri": 2.6156,
+    "total_pages": 20,
+    "pages_processed": 20,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 2.1135,
+      "visuals": 0.0669,
+      "tables": 0.4353
+    },
+    "avg_layout_multiplier": 2.113,
+    "length_multiplier": 5.4936,
+    "aggregated_metrics": {
+      "total_words": 8998,
+      "total_visuals": 1,
+      "total_tables": 20,
+      "total_boxes": 41
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.998
+  },
+  {
+    "file": "arxiv_2403.02240.pdf",
+    "overall_msri": 2.8249,
+    "total_pages": 15,
+    "pages_processed": 15,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.8092,
+      "visuals": 0.5998,
+      "tables": 0.4159
+    },
+    "avg_layout_multiplier": 2.191,
+    "length_multiplier": 5.0621,
+    "aggregated_metrics": {
+      "total_words": 3828,
+      "total_visuals": 9,
+      "total_tables": 15,
+      "total_boxes": 39
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 1.81
+  },
+  {
+    "file": "arxiv_2404.08668.pdf",
+    "overall_msri": 2.5368,
+    "total_pages": 17,
+    "pages_processed": 17,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.9003,
+      "visuals": 0.1503,
+      "tables": 0.4862
+    },
+    "avg_layout_multiplier": 2.1625,
+    "length_multiplier": 5.2498,
+    "aggregated_metrics": {
+      "total_words": 4834,
+      "total_visuals": 2,
+      "total_tables": 19,
+      "total_boxes": 38
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.604
+  },
+  {
+    "file": "arxiv_2407.01572.pdf",
+    "overall_msri": 4.9091,
+    "total_pages": 35,
+    "pages_processed": 35,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 2.5919,
+      "visuals": 1.7531,
+      "tables": 0.5641
+    },
+    "avg_layout_multiplier": 2.3751,
+    "length_multiplier": 6.333,
+    "aggregated_metrics": {
+      "total_words": 12369,
+      "total_visuals": 37,
+      "total_tables": 35,
+      "total_boxes": 107
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 1.528
+  },
+  {
+    "file": "arxiv_2407.07093.pdf",
+    "overall_msri": 2.3588,
+    "total_pages": 14,
+    "pages_processed": 14,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.7155,
+      "visuals": 0.0,
+      "tables": 0.6433
+    },
+    "avg_layout_multiplier": 2.1892,
+    "length_multiplier": 4.9586,
+    "aggregated_metrics": {
+      "total_words": 3311,
+      "total_visuals": 0,
+      "total_tables": 20,
+      "total_boxes": 34
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.905
+  },
+  {
+    "file": "arxiv_2408.00025.pdf",
+    "overall_msri": 3.1414,
+    "total_pages": 23,
+    "pages_processed": 23,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.6215,
+      "visuals": 1.2662,
+      "tables": 0.2537
+    },
+    "avg_layout_multiplier": 2.2186,
+    "length_multiplier": 5.7032,
+    "aggregated_metrics": {
+      "total_words": 5865,
+      "total_visuals": 24,
+      "total_tables": 13,
+      "total_boxes": 60
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.831
+  },
+  {
+    "file": "arxiv_2408.03613.pdf",
+    "overall_msri": 2.9884,
+    "total_pages": 12,
+    "pages_processed": 12,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 2.0921,
+      "visuals": 0.0,
+      "tables": 0.8963
+    },
+    "avg_layout_multiplier": 2.2786,
+    "length_multiplier": 4.7274,
+    "aggregated_metrics": {
+      "total_words": 8127,
+      "total_visuals": 0,
+      "total_tables": 25,
+      "total_boxes": 37
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 1.598
+  },
+  {
+    "file": "arxiv_2408.13006.pdf",
+    "overall_msri": 3.2081,
+    "total_pages": 25,
+    "pages_processed": 25,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 2.0875,
+      "visuals": 0.6729,
+      "tables": 0.4477
+    },
+    "avg_layout_multiplier": 2.1807,
+    "length_multiplier": 5.8283,
+    "aggregated_metrics": {
+      "total_words": 6786,
+      "total_visuals": 12,
+      "total_tables": 24,
+      "total_boxes": 61
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.871
+  },
+  {
+    "file": "arxiv_2501.02842.pdf",
+    "overall_msri": 2.8558,
+    "total_pages": 35,
+    "pages_processed": 35,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 2.3114,
+      "visuals": 0.044,
+      "tables": 0.5003
+    },
+    "avg_layout_multiplier": 2.1068,
+    "length_multiplier": 6.333,
+    "aggregated_metrics": {
+      "total_words": 11813,
+      "total_visuals": 1,
+      "total_tables": 35,
+      "total_boxes": 71
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 1.152
+  },
+  {
+    "file": "arxiv_2503.04521.pdf",
+    "overall_msri": 3.4989,
+    "total_pages": 19,
+    "pages_processed": 19,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 2.3357,
+      "visuals": 0.6559,
+      "tables": 0.5072
+    },
+    "avg_layout_multiplier": 2.2225,
+    "length_multiplier": 5.4167,
+    "aggregated_metrics": {
+      "total_words": 15293,
+      "total_visuals": 8,
+      "total_tables": 21,
+      "total_boxes": 48
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 1.744
+  },
+  {
+    "file": "arxiv_2504.08817.pdf",
+    "overall_msri": 2.6015,
+    "total_pages": 13,
+    "pages_processed": 13,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.8087,
+      "visuals": 0.397,
+      "tables": 0.3958
+    },
+    "avg_layout_multiplier": 2.1772,
+    "length_multiplier": 4.8474,
+    "aggregated_metrics": {
+      "total_words": 4326,
+      "total_visuals": 4,
+      "total_tables": 13,
+      "total_boxes": 30
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.639
+  },
+  {
+    "file": "arxiv_2504.09138.pdf",
+    "overall_msri": 5.8346,
+    "total_pages": 9,
+    "pages_processed": 9,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 2.1236,
+      "visuals": 2.8621,
+      "tables": 0.8489
+    },
+    "avg_layout_multiplier": 2.6634,
+    "length_multiplier": 4.2958,
+    "aggregated_metrics": {
+      "total_words": 4798,
+      "total_visuals": 23,
+      "total_tables": 16,
+      "total_boxes": 48
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 1.348
+  },
+  {
+    "file": "arxiv_2504.16770.pdf",
+    "overall_msri": 1.5597,
+    "total_pages": 12,
+    "pages_processed": 12,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.0984,
+      "visuals": 0.3373,
+      "tables": 0.124
+    },
+    "avg_layout_multiplier": 1.9635,
+    "length_multiplier": 4.7274,
+    "aggregated_metrics": {
+      "total_words": 707,
+      "total_visuals": 4,
+      "total_tables": 4,
+      "total_boxes": 20
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.632
+  },
+  {
+    "file": "arxiv_2506.15909.pdf",
+    "overall_msri": 3.6001,
+    "total_pages": 11,
+    "pages_processed": 11,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 2.1089,
+      "visuals": 1.088,
+      "tables": 0.4032
+    },
+    "avg_layout_multiplier": 2.3388,
+    "length_multiplier": 4.5968,
+    "aggregated_metrics": {
+      "total_words": 7920,
+      "total_visuals": 10,
+      "total_tables": 11,
+      "total_boxes": 32
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.785
+  },
+  {
+    "file": "arxiv_2506.21988.pdf",
+    "overall_msri": 2.0816,
+    "total_pages": 15,
+    "pages_processed": 15,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.6494,
+      "visuals": 0.0,
+      "tables": 0.4322
+    },
+    "avg_layout_multiplier": 2.1178,
+    "length_multiplier": 5.0621,
+    "aggregated_metrics": {
+      "total_words": 2936,
+      "total_visuals": 0,
+      "total_tables": 16,
+      "total_boxes": 31
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 1.006
+  },
+  {
+    "file": "arxiv_2508.04217.pdf",
+    "overall_msri": 2.6392,
+    "total_pages": 7,
+    "pages_processed": 7,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.8005,
+      "visuals": 0.0,
+      "tables": 0.8388
+    },
+    "avg_layout_multiplier": 2.3407,
+    "length_multiplier": 3.9189,
+    "aggregated_metrics": {
+      "total_words": 5078,
+      "total_visuals": 0,
+      "total_tables": 15,
+      "total_boxes": 22
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.687
+  },
+  {
+    "file": "arxiv_2509.09254.pdf",
+    "overall_msri": 7.5433,
+    "total_pages": 40,
+    "pages_processed": 40,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 2.6908,
+      "visuals": 3.0676,
+      "tables": 1.7849
+    },
+    "avg_layout_multiplier": 2.6231,
+    "length_multiplier": 6.5333,
+    "aggregated_metrics": {
+      "total_words": 13048,
+      "total_visuals": 61,
+      "total_tables": 101,
+      "total_boxes": 202
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 2.228
+  },
+  {
+    "file": "arxiv_2509.11056.pdf",
+    "overall_msri": 3.6206,
+    "total_pages": 14,
+    "pages_processed": 14,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 2.3348,
+      "visuals": 0.0,
+      "tables": 1.2858
+    },
+    "avg_layout_multiplier": 2.4237,
+    "length_multiplier": 4.9586,
+    "aggregated_metrics": {
+      "total_words": 9684,
+      "total_visuals": 0,
+      "total_tables": 39,
+      "total_boxes": 53
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 1.078
+  },
+  {
+    "file": "arxiv_2510.00183.pdf",
+    "overall_msri": 1.8802,
+    "total_pages": 8,
+    "pages_processed": 8,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.381,
+      "visuals": 0.0,
+      "tables": 0.4993
+    },
+    "avg_layout_multiplier": 2.1853,
+    "length_multiplier": 4.1192,
+    "aggregated_metrics": {
+      "total_words": 1445,
+      "total_visuals": 0,
+      "total_tables": 11,
+      "total_boxes": 19
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.763
+  },
+  {
+    "file": "arxiv_2510.11852.pdf",
+    "overall_msri": 1.9986,
+    "total_pages": 6,
+    "pages_processed": 6,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.4905,
+      "visuals": 0.1496,
+      "tables": 0.3585
+    },
+    "avg_layout_multiplier": 2.1945,
+    "length_multiplier": 3.6876,
+    "aggregated_metrics": {
+      "total_words": 2831,
+      "total_visuals": 1,
+      "total_tables": 7,
+      "total_boxes": 14
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.532
+  },
+  {
+    "file": "arxiv_2512.10504.pdf",
+    "overall_msri": 3.9281,
+    "total_pages": 9,
+    "pages_processed": 9,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.9376,
+      "visuals": 1.1961,
+      "tables": 0.7945
+    },
+    "avg_layout_multiplier": 2.4742,
+    "length_multiplier": 4.2958,
+    "aggregated_metrics": {
+      "total_words": 5825,
+      "total_visuals": 15,
+      "total_tables": 16,
+      "total_boxes": 40
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 2.101
+  },
+  {
+    "file": "arxiv_2512.15072.pdf",
+    "overall_msri": 2.5168,
+    "total_pages": 14,
+    "pages_processed": 14,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 2.0365,
+      "visuals": 0.0862,
+      "tables": 0.3941
+    },
+    "avg_layout_multiplier": 2.1192,
+    "length_multiplier": 4.9586,
+    "aggregated_metrics": {
+      "total_words": 9468,
+      "total_visuals": 1,
+      "total_tables": 14,
+      "total_boxes": 29
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.899
+  },
+  {
+    "file": "arxiv_2601.16513.pdf",
+    "overall_msri": 2.726,
+    "total_pages": 16,
+    "pages_processed": 16,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.9783,
+      "visuals": 0.3286,
+      "tables": 0.4191
+    },
+    "avg_layout_multiplier": 2.1665,
+    "length_multiplier": 5.1589,
+    "aggregated_metrics": {
+      "total_words": 6383,
+      "total_visuals": 4,
+      "total_tables": 16,
+      "total_boxes": 36
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.902
+  },
+  {
+    "file": "arxiv_2603.28944.pdf",
+    "overall_msri": 3.2429,
+    "total_pages": 60,
+    "pages_processed": 60,
+    "pages_failed": 0,
+    "contains_scanned_pages": true,
+    "scanned_page_fraction": 0.3667,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.5972,
+      "visuals": 1.1138,
+      "tables": 0.5319
+    },
+    "avg_layout_multiplier": 2.2077,
+    "length_multiplier": 7.1415,
+    "aggregated_metrics": {
+      "total_words": 6138,
+      "total_visuals": 39,
+      "total_tables": 56,
+      "total_boxes": 155
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 2.34
+  },
+  {
+    "file": "arxiv_2606.05868.pdf",
+    "overall_msri": 3.1078,
+    "total_pages": 14,
+    "pages_processed": 14,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 2.0213,
+      "visuals": 0.6357,
+      "tables": 0.4508
+    },
+    "avg_layout_multiplier": 2.2538,
+    "length_multiplier": 4.9586,
+    "aggregated_metrics": {
+      "total_words": 6127,
+      "total_visuals": 7,
+      "total_tables": 15,
+      "total_boxes": 36
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.547
+  },
+  {
+    "file": "cureus-0010-00000003231.pdf",
+    "overall_msri": 2.5945,
+    "total_pages": 6,
+    "pages_processed": 6,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.5542,
+      "visuals": 0.525,
+      "tables": 0.5152
+    },
+    "avg_layout_multiplier": 2.3297,
+    "length_multiplier": 3.6876,
+    "aggregated_metrics": {
+      "total_words": 2806,
+      "total_visuals": 3,
+      "total_tables": 9,
+      "total_boxes": 18
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.651
+  },
+  {
+    "file": "legal-20M2020 - 2020 - TO AUTHORIZE THE COUNCIL OF THE CITY OF CALGARY TO PROHIBIT BUSINESS.pdf",
+    "overall_msri": 1.5771,
+    "total_pages": 5,
+    "pages_processed": 5,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.1349,
+      "visuals": 0.1662,
+      "tables": 0.2761
+    },
+    "avg_layout_multiplier": 2.1561,
+    "length_multiplier": 3.4142,
+    "aggregated_metrics": {
+      "total_words": 1105,
+      "total_visuals": 1,
+      "total_tables": 5,
+      "total_boxes": 11
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.32
+  },
+  {
+    "file": "legal-32M98 - Business Licence - Office Consolidation.pdf",
+    "overall_msri": 3.1843,
+    "total_pages": 71,
+    "pages_processed": 71,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 2.5979,
+      "visuals": 0.0,
+      "tables": 0.5864
+    },
+    "avg_layout_multiplier": 2.0953,
+    "length_multiplier": 7.394,
+    "aggregated_metrics": {
+      "total_words": 20432,
+      "total_visuals": 0,
+      "total_tables": 71,
+      "total_boxes": 142
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 3.777
+  },
+  {
+    "file": "legal-33m2016-buildingmaintenancebylaw.pdf",
+    "overall_msri": 1.807,
+    "total_pages": 7,
+    "pages_processed": 7,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.3563,
+      "visuals": 0.1363,
+      "tables": 0.3144
+    },
+    "avg_layout_multiplier": 2.1397,
+    "length_multiplier": 3.9189,
+    "aggregated_metrics": {
+      "total_words": 1847,
+      "total_visuals": 1,
+      "total_tables": 7,
+      "total_boxes": 15
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.498
+  },
+  {
+    "file": "legal-jus-kb-affidavit-records.pdf",
+    "overall_msri": 3.299,
+    "total_pages": 15,
+    "pages_processed": 15,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.6654,
+      "visuals": 1.1909,
+      "tables": 0.4428
+    },
+    "avg_layout_multiplier": 2.2521,
+    "length_multiplier": 5.0621,
+    "aggregated_metrics": {
+      "total_words": 2460,
+      "total_visuals": 13,
+      "total_tables": 15,
+      "total_boxes": 43
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.649
+  },
+  {
+    "file": "misc-2025-Annual-Financial-Report.pdf",
+    "overall_msri": 4.0767,
+    "total_pages": 134,
+    "pages_processed": 134,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 3.0563,
+      "visuals": 0.2478,
+      "tables": 0.7726
+    },
+    "avg_layout_multiplier": 2.145,
+    "length_multiplier": 8.3468,
+    "aggregated_metrics": {
+      "total_words": 53488,
+      "total_visuals": 17,
+      "total_tables": 146,
+      "total_boxes": 297
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 7.093
+  },
+  {
+    "file": "pb-APIS_BPIS_Current.pdf",
+    "overall_msri": 2.5002,
+    "total_pages": 20,
+    "pages_processed": 20,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 2.0678,
+      "visuals": 0.0,
+      "tables": 0.4323
+    },
+    "avg_layout_multiplier": 2.0986,
+    "length_multiplier": 5.4936,
+    "aggregated_metrics": {
+      "total_words": 8290,
+      "total_visuals": 0,
+      "total_tables": 20,
+      "total_boxes": 40
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 1.736
+  },
+  {
+    "file": "pb-Airbus-Commercial-Aircraft-CADC.pdf",
+    "overall_msri": 2.4186,
+    "total_pages": 60,
+    "pages_processed": 60,
+    "pages_failed": 0,
+    "contains_scanned_pages": true,
+    "scanned_page_fraction": 0.45,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.4351,
+      "visuals": 0.6624,
+      "tables": 0.321
+    },
+    "avg_layout_multiplier": 2.0966,
+    "length_multiplier": 7.1415,
+    "aggregated_metrics": {
+      "total_words": 4291,
+      "total_visuals": 26,
+      "total_tables": 34,
+      "total_boxes": 120
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 1.441
+  },
+  {
+    "file": "pb-MSFT-Microsoft-Surface-Pro-11th-Edition-Fact-Sheet.pdf",
+    "overall_msri": 4.333,
+    "total_pages": 17,
+    "pages_processed": 17,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.6915,
+      "visuals": 2.1652,
+      "tables": 0.4763
+    },
+    "avg_layout_multiplier": 2.4126,
+    "length_multiplier": 5.2498,
+    "aggregated_metrics": {
+      "total_words": 2723,
+      "total_visuals": 25,
+      "total_tables": 16,
+      "total_boxes": 58
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.741
+  },
+  {
+    "file": "pb-NVIDIA-H100-NVL-GPU.pdf",
+    "overall_msri": 3.4366,
+    "total_pages": 23,
+    "pages_processed": 23,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.9504,
+      "visuals": 0.7379,
+      "tables": 0.7482
+    },
+    "avg_layout_multiplier": 2.3065,
+    "length_multiplier": 5.7032,
+    "aggregated_metrics": {
+      "total_words": 4583,
+      "total_visuals": 12,
+      "total_tables": 32,
+      "total_boxes": 67
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.787
+  },
+  {
+    "file": "pb-ai-systems-security-assessment-data-sheetpdf.pdf",
+    "overall_msri": 1.2071,
+    "total_pages": 2,
+    "pages_processed": 2,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 0.842,
+      "visuals": 0.0,
+      "tables": 0.3651
+    },
+    "avg_layout_multiplier": 2.3863,
+    "length_multiplier": 2.0397,
+    "aggregated_metrics": {
+      "total_words": 650,
+      "total_visuals": 0,
+      "total_tables": 4,
+      "total_boxes": 6
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.264
+  },
+  {
+    "file": "pb-att-sase-with-pan-solution-brief.pdf",
+    "overall_msri": 2.387,
+    "total_pages": 4,
+    "pages_processed": 4,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.3887,
+      "visuals": 0.3748,
+      "tables": 0.6236
+    },
+    "avg_layout_multiplier": 2.4543,
+    "length_multiplier": 3.0794,
+    "aggregated_metrics": {
+      "total_words": 1903,
+      "total_visuals": 2,
+      "total_tables": 8,
+      "total_boxes": 14
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.455
+  },
+  {
+    "file": "pb-falcon-cloud-security-cdr-data-sheetpdf.pdf",
+    "overall_msri": 1.4485,
+    "total_pages": 4,
+    "pages_processed": 4,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.129,
+      "visuals": 0.0,
+      "tables": 0.3195
+    },
+    "avg_layout_multiplier": 2.1705,
+    "length_multiplier": 3.0794,
+    "aggregated_metrics": {
+      "total_words": 1203,
+      "total_visuals": 0,
+      "total_tables": 5,
+      "total_boxes": 9
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.303
+  },
+  {
+    "file": "pb-falcon-shield-key-features-data-sheetpdf.pdf",
+    "overall_msri": 2.2013,
+    "total_pages": 10,
+    "pages_processed": 10,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.6243,
+      "visuals": 0.2168,
+      "tables": 0.3601
+    },
+    "avg_layout_multiplier": 2.1561,
+    "length_multiplier": 4.4539,
+    "aggregated_metrics": {
+      "total_words": 3159,
+      "total_visuals": 2,
+      "total_tables": 10,
+      "total_boxes": 22
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.615
+  },
+  {
+    "file": "pb-iPad_Pro_11_and_13_inch_PER_Oct2025.pdf",
+    "overall_msri": 2.0314,
+    "total_pages": 6,
+    "pages_processed": 6,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.4023,
+      "visuals": 0.3272,
+      "tables": 0.302
+    },
+    "avg_layout_multiplier": 2.1837,
+    "length_multiplier": 3.6876,
+    "aggregated_metrics": {
+      "total_words": 2609,
+      "total_visuals": 2,
+      "total_tables": 6,
+      "total_boxes": 14
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.556
+  },
+  {
+    "file": "pb-next-gen-siem-simplifying-security-data-onboardingpdf.pdf",
+    "overall_msri": 2.8346,
+    "total_pages": 5,
+    "pages_processed": 5,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.3972,
+      "visuals": 1.0594,
+      "tables": 0.3781
+    },
+    "avg_layout_multiplier": 2.4756,
+    "length_multiplier": 3.4142,
+    "aggregated_metrics": {
+      "total_words": 1366,
+      "total_visuals": 6,
+      "total_tables": 6,
+      "total_boxes": 17
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.357
+  },
+  {
+    "file": "pb-nvidia-l40s-product-brief.pdf",
+    "overall_msri": 2.8838,
+    "total_pages": 20,
+    "pages_processed": 20,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.8192,
+      "visuals": 0.5456,
+      "tables": 0.519
+    },
+    "avg_layout_multiplier": 2.2328,
+    "length_multiplier": 5.4936,
+    "aggregated_metrics": {
+      "total_words": 3955,
+      "total_visuals": 8,
+      "total_tables": 22,
+      "total_boxes": 50
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.845
+  },
+  {
+    "file": "pb-palo-alto-networks-ngfw-panorama-solution-brief.pdf",
+    "overall_msri": 2.4834,
+    "total_pages": 2,
+    "pages_processed": 2,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 0.9865,
+      "visuals": 0.961,
+      "tables": 0.5358
+    },
+    "avg_layout_multiplier": 2.7329,
+    "length_multiplier": 2.0397,
+    "aggregated_metrics": {
+      "total_words": 899,
+      "total_visuals": 3,
+      "total_tables": 5,
+      "total_boxes": 10
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.304
+  },
+  {
+    "file": "pb-splunk-app-for-aws.pdf",
+    "overall_msri": 3.3674,
+    "total_pages": 2,
+    "pages_processed": 2,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.0509,
+      "visuals": 2.097,
+      "tables": 0.2194
+    },
+    "avg_layout_multiplier": 2.8688,
+    "length_multiplier": 2.0397,
+    "aggregated_metrics": {
+      "total_words": 828,
+      "total_visuals": 7,
+      "total_tables": 2,
+      "total_boxes": 11
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.299
+  },
+  {
+    "file": "petn4-781-exhibits.pdf",
+    "overall_msri": 2.6054,
+    "total_pages": 28,
+    "pages_processed": 28,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.924,
+      "visuals": 0.3163,
+      "tables": 0.3651
+    },
+    "avg_layout_multiplier": 2.0608,
+    "length_multiplier": 5.9983,
+    "aggregated_metrics": {
+      "total_words": 11217,
+      "total_visuals": 6,
+      "total_tables": 21,
+      "total_boxes": 55
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 1.157
+  },
+  {
+    "file": "reseach-WHO-leadership-is-essential-for-the-elimination-of.pdf",
+    "overall_msri": 0.8101,
+    "total_pages": 1,
+    "pages_processed": 1,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 0.4773,
+      "visuals": 0.2434,
+      "tables": 0.0895
+    },
+    "avg_layout_multiplier": 2.3863,
+    "length_multiplier": 1.0,
+    "aggregated_metrics": {
+      "total_words": 877,
+      "total_visuals": 1,
+      "total_tables": 1,
+      "total_boxes": 3
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.356
+  },
+  {
+    "file": "research-Annual-Report-2025-Final-Oct-8-2025.pdf",
+    "overall_msri": 5.3308,
+    "total_pages": 122,
+    "pages_processed": 122,
+    "pages_failed": 0,
+    "contains_scanned_pages": true,
+    "scanned_page_fraction": 0.0492,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 2.9021,
+      "visuals": 1.7,
+      "tables": 0.7287
+    },
+    "avg_layout_multiplier": 2.2774,
+    "length_multiplier": 8.206,
+    "aggregated_metrics": {
+      "total_words": 37783,
+      "total_visuals": 107,
+      "total_tables": 123,
+      "total_boxes": 346
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 10.689
+  },
+  {
+    "file": "research-Are-new-technologies-translatable-to-point-of-care.pdf",
+    "overall_msri": 1.3346,
+    "total_pages": 2,
+    "pages_processed": 2,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 0.9148,
+      "visuals": 0.2482,
+      "tables": 0.1715
+    },
+    "avg_layout_multiplier": 2.2425,
+    "length_multiplier": 2.0397,
+    "aggregated_metrics": {
+      "total_words": 1741,
+      "total_visuals": 1,
+      "total_tables": 2,
+      "total_boxes": 5
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.428
+  },
+  {
+    "file": "research-Artificial-intelligence-in-health-care--within-tou.pdf",
+    "overall_msri": 0.8056,
+    "total_pages": 1,
+    "pages_processed": 1,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 0.4728,
+      "visuals": 0.2434,
+      "tables": 0.0895
+    },
+    "avg_layout_multiplier": 2.3863,
+    "length_multiplier": 1.0,
+    "aggregated_metrics": {
+      "total_words": 751,
+      "total_visuals": 1,
+      "total_tables": 1,
+      "total_boxes": 3
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.345
+  },
+  {
+    "file": "research-Changes-to-NHS-charges--what-does-this-mean-for-ou.pdf",
+    "overall_msri": 1.3346,
+    "total_pages": 2,
+    "pages_processed": 2,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 0.9148,
+      "visuals": 0.2482,
+      "tables": 0.1715
+    },
+    "avg_layout_multiplier": 2.2425,
+    "length_multiplier": 2.0397,
+    "aggregated_metrics": {
+      "total_words": 1770,
+      "total_visuals": 1,
+      "total_tables": 2,
+      "total_boxes": 5
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.375
+  },
+  {
+    "file": "research-Concerns-about-cardiotoxicity-in-the-HERA-trial-\u2013-.pdf",
+    "overall_msri": 1.3346,
+    "total_pages": 2,
+    "pages_processed": 2,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 0.9148,
+      "visuals": 0.2482,
+      "tables": 0.1715
+    },
+    "avg_layout_multiplier": 2.2425,
+    "length_multiplier": 2.0397,
+    "aggregated_metrics": {
+      "total_words": 1877,
+      "total_visuals": 1,
+      "total_tables": 2,
+      "total_boxes": 5
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.379
+  },
+  {
+    "file": "research-Concerns-about-cardiotoxicity-in-the-HERA-trial_la.pdf",
+    "overall_msri": 0.8101,
+    "total_pages": 1,
+    "pages_processed": 1,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 0.4773,
+      "visuals": 0.2434,
+      "tables": 0.0895
+    },
+    "avg_layout_multiplier": 2.3863,
+    "length_multiplier": 1.0,
+    "aggregated_metrics": {
+      "total_words": 906,
+      "total_visuals": 1,
+      "total_tables": 1,
+      "total_boxes": 3
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.372
+  },
+  {
+    "file": "research-Dangerous-words_lancet.pdf",
+    "overall_msri": 1.1475,
+    "total_pages": 1,
+    "pages_processed": 1,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 0.5173,
+      "visuals": 0.5323,
+      "tables": 0.0979
+    },
+    "avg_layout_multiplier": 2.6094,
+    "length_multiplier": 1.0,
+    "aggregated_metrics": {
+      "total_words": 754,
+      "total_visuals": 2,
+      "total_tables": 1,
+      "total_boxes": 4
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.358
+  },
+  {
+    "file": "research-Department-of-Error_2017_lancet.pdf",
+    "overall_msri": 0.4984,
+    "total_pages": 1,
+    "pages_processed": 1,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 0.4197,
+      "visuals": 0.0,
+      "tables": 0.0787
+    },
+    "avg_layout_multiplier": 2.0986,
+    "length_multiplier": 1.0,
+    "aggregated_metrics": {
+      "total_words": 971,
+      "total_visuals": 0,
+      "total_tables": 1,
+      "total_boxes": 2
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.356
+  },
+  {
+    "file": "research-ESFFramework.pdf",
+    "overall_msri": 3.8895,
+    "total_pages": 121,
+    "pages_processed": 121,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 2.8624,
+      "visuals": 0.4968,
+      "tables": 0.5303
+    },
+    "avg_layout_multiplier": 2.1058,
+    "length_multiplier": 8.1937,
+    "aggregated_metrics": {
+      "total_words": 73230,
+      "total_visuals": 35,
+      "total_tables": 98,
+      "total_boxes": 254
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 8.507
+  },
+  {
+    "file": "research-Offline--Are-China's-global-ambitions-good-for-glo.pdf",
+    "overall_msri": 1.8882,
+    "total_pages": 1,
+    "pages_processed": 1,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 0.5758,
+      "visuals": 1.2019,
+      "tables": 0.1105
+    },
+    "avg_layout_multiplier": 2.9459,
+    "length_multiplier": 1.0,
+    "aggregated_metrics": {
+      "total_words": 687,
+      "total_visuals": 4,
+      "total_tables": 1,
+      "total_boxes": 6
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.337
+  },
+  {
+    "file": "research-Our-responsibility-to-protect-the-Rohingya_lancet.pdf",
+    "overall_msri": 1.1475,
+    "total_pages": 1,
+    "pages_processed": 1,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 0.5173,
+      "visuals": 0.5323,
+      "tables": 0.0979
+    },
+    "avg_layout_multiplier": 2.6094,
+    "length_multiplier": 1.0,
+    "aggregated_metrics": {
+      "total_words": 754,
+      "total_visuals": 2,
+      "total_tables": 1,
+      "total_boxes": 4
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.356
+  },
+  {
+    "file": "research-paper-1407.7260v1.pdf",
+    "overall_msri": 2.702,
+    "total_pages": 8,
+    "pages_processed": 8,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.7937,
+      "visuals": 0.5652,
+      "tables": 0.3431
+    },
+    "avg_layout_multiplier": 2.2212,
+    "length_multiplier": 4.1192,
+    "aggregated_metrics": {
+      "total_words": 5954,
+      "total_visuals": 4,
+      "total_tables": 8,
+      "total_boxes": 20
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.563
+  },
+  {
+    "file": "research-paper-41598_2020_Article_59514.pdf",
+    "overall_msri": 2.6601,
+    "total_pages": 8,
+    "pages_processed": 8,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.7588,
+      "visuals": 0.3994,
+      "tables": 0.5019
+    },
+    "avg_layout_multiplier": 2.2982,
+    "length_multiplier": 4.1192,
+    "aggregated_metrics": {
+      "total_words": 4705,
+      "total_visuals": 3,
+      "total_tables": 11,
+      "total_boxes": 22
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 3.589
+  },
+  {
+    "file": "sample-tables.pdf",
+    "overall_msri": 2.8334,
+    "total_pages": 11,
+    "pages_processed": 11,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.665,
+      "visuals": 0.0,
+      "tables": 1.1683
+    },
+    "avg_layout_multiplier": 2.5187,
+    "length_multiplier": 4.5968,
+    "aggregated_metrics": {
+      "total_words": 1364,
+      "total_visuals": 0,
+      "total_tables": 29,
+      "total_boxes": 40
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 1.14
+  },
+  {
+    "file": "scanned-0000958516.jpg",
+    "overall_msri": 6.5,
+    "total_pages": 1,
+    "pages_processed": 1,
+    "pages_failed": 0,
+    "contains_scanned_pages": true,
+    "scanned_page_fraction": 1.0,
+    "dominant_scanned": true,
+    "factor_contributions": {
+      "text": 1.3,
+      "visuals": 3.315,
+      "tables": 1.95
+    },
+    "avg_layout_multiplier": 1.6931,
+    "length_multiplier": 1.0,
+    "aggregated_metrics": {
+      "total_words": 0,
+      "total_visuals": 1,
+      "total_tables": 0,
+      "total_boxes": 1
+    },
+    "source_type": "image",
+    "elapsed_seconds": 0.296
+  },
+  {
+    "file": "scanned-1003102483.jpg",
+    "overall_msri": 6.5,
+    "total_pages": 1,
+    "pages_processed": 1,
+    "pages_failed": 0,
+    "contains_scanned_pages": true,
+    "scanned_page_fraction": 1.0,
+    "dominant_scanned": true,
+    "factor_contributions": {
+      "text": 1.3,
+      "visuals": 3.315,
+      "tables": 1.95
+    },
+    "avg_layout_multiplier": 1.6931,
+    "length_multiplier": 1.0,
+    "aggregated_metrics": {
+      "total_words": 0,
+      "total_visuals": 1,
+      "total_tables": 0,
+      "total_boxes": 1
+    },
+    "source_type": "image",
+    "elapsed_seconds": 0.232
+  },
+  {
+    "file": "scanned-10054448_10054450.jpg",
+    "overall_msri": 6.5,
+    "total_pages": 1,
+    "pages_processed": 1,
+    "pages_failed": 0,
+    "contains_scanned_pages": true,
+    "scanned_page_fraction": 1.0,
+    "dominant_scanned": true,
+    "factor_contributions": {
+      "text": 1.3,
+      "visuals": 3.315,
+      "tables": 1.95
+    },
+    "avg_layout_multiplier": 1.6931,
+    "length_multiplier": 1.0,
+    "aggregated_metrics": {
+      "total_words": 0,
+      "total_visuals": 1,
+      "total_tables": 0,
+      "total_boxes": 1
+    },
+    "source_type": "image",
+    "elapsed_seconds": 0.242
+  },
+  {
+    "file": "scanned-10064589_10064594.jpg",
+    "overall_msri": 6.5,
+    "total_pages": 1,
+    "pages_processed": 1,
+    "pages_failed": 0,
+    "contains_scanned_pages": true,
+    "scanned_page_fraction": 1.0,
+    "dominant_scanned": true,
+    "factor_contributions": {
+      "text": 1.3,
+      "visuals": 3.315,
+      "tables": 1.95
+    },
+    "avg_layout_multiplier": 1.6931,
+    "length_multiplier": 1.0,
+    "aggregated_metrics": {
+      "total_words": 0,
+      "total_visuals": 1,
+      "total_tables": 0,
+      "total_boxes": 1
+    },
+    "source_type": "image",
+    "elapsed_seconds": 0.235
+  },
+  {
+    "file": "scanned-10234326_10234328.jpg",
+    "overall_msri": 6.5,
+    "total_pages": 1,
+    "pages_processed": 1,
+    "pages_failed": 0,
+    "contains_scanned_pages": true,
+    "scanned_page_fraction": 1.0,
+    "dominant_scanned": true,
+    "factor_contributions": {
+      "text": 1.3,
+      "visuals": 3.315,
+      "tables": 1.95
+    },
+    "avg_layout_multiplier": 1.6931,
+    "length_multiplier": 1.0,
+    "aggregated_metrics": {
+      "total_words": 0,
+      "total_visuals": 1,
+      "total_tables": 0,
+      "total_boxes": 1
+    },
+    "source_type": "image",
+    "elapsed_seconds": 0.238
+  },
+  {
+    "file": "scanned-13091906.jpg",
+    "overall_msri": 6.5,
+    "total_pages": 1,
+    "pages_processed": 1,
+    "pages_failed": 0,
+    "contains_scanned_pages": true,
+    "scanned_page_fraction": 1.0,
+    "dominant_scanned": true,
+    "factor_contributions": {
+      "text": 1.3,
+      "visuals": 3.315,
+      "tables": 1.95
+    },
+    "avg_layout_multiplier": 1.6931,
+    "length_multiplier": 1.0,
+    "aggregated_metrics": {
+      "total_words": 0,
+      "total_visuals": 1,
+      "total_tables": 0,
+      "total_boxes": 1
+    },
+    "source_type": "image",
+    "elapsed_seconds": 0.234
+  },
+  {
+    "file": "scanned-2020350100.jpg",
+    "overall_msri": 6.5,
+    "total_pages": 1,
+    "pages_processed": 1,
+    "pages_failed": 0,
+    "contains_scanned_pages": true,
+    "scanned_page_fraction": 1.0,
+    "dominant_scanned": true,
+    "factor_contributions": {
+      "text": 1.3,
+      "visuals": 3.315,
+      "tables": 1.95
+    },
+    "avg_layout_multiplier": 1.6931,
+    "length_multiplier": 1.0,
+    "aggregated_metrics": {
+      "total_words": 0,
+      "total_visuals": 1,
+      "total_tables": 0,
+      "total_boxes": 1
+    },
+    "source_type": "image",
+    "elapsed_seconds": 0.22
+  },
+  {
+    "file": "scanned-2023636688.jpg",
+    "overall_msri": 6.5,
+    "total_pages": 1,
+    "pages_processed": 1,
+    "pages_failed": 0,
+    "contains_scanned_pages": true,
+    "scanned_page_fraction": 1.0,
+    "dominant_scanned": true,
+    "factor_contributions": {
+      "text": 1.3,
+      "visuals": 3.315,
+      "tables": 1.95
+    },
+    "avg_layout_multiplier": 1.6931,
+    "length_multiplier": 1.0,
+    "aggregated_metrics": {
+      "total_words": 0,
+      "total_visuals": 1,
+      "total_tables": 0,
+      "total_boxes": 1
+    },
+    "source_type": "image",
+    "elapsed_seconds": 0.219
+  },
+  {
+    "file": "scanned-2023995006.jpg",
+    "overall_msri": 6.5,
+    "total_pages": 1,
+    "pages_processed": 1,
+    "pages_failed": 0,
+    "contains_scanned_pages": true,
+    "scanned_page_fraction": 1.0,
+    "dominant_scanned": true,
+    "factor_contributions": {
+      "text": 1.3,
+      "visuals": 3.315,
+      "tables": 1.95
+    },
+    "avg_layout_multiplier": 1.6931,
+    "length_multiplier": 1.0,
+    "aggregated_metrics": {
+      "total_words": 0,
+      "total_visuals": 1,
+      "total_tables": 0,
+      "total_boxes": 1
+    },
+    "source_type": "image",
+    "elapsed_seconds": 0.222
+  },
+  {
+    "file": "scanned-2063075627.jpg",
+    "overall_msri": 6.5,
+    "total_pages": 1,
+    "pages_processed": 1,
+    "pages_failed": 0,
+    "contains_scanned_pages": true,
+    "scanned_page_fraction": 1.0,
+    "dominant_scanned": true,
+    "factor_contributions": {
+      "text": 1.3,
+      "visuals": 3.315,
+      "tables": 1.95
+    },
+    "avg_layout_multiplier": 1.6931,
+    "length_multiplier": 1.0,
+    "aggregated_metrics": {
+      "total_words": 0,
+      "total_visuals": 1,
+      "total_tables": 0,
+      "total_boxes": 1
+    },
+    "source_type": "image",
+    "elapsed_seconds": 0.202
+  },
+  {
+    "file": "scanned-2067314284_2067314285.jpg",
+    "overall_msri": 6.5,
+    "total_pages": 1,
+    "pages_processed": 1,
+    "pages_failed": 0,
+    "contains_scanned_pages": true,
+    "scanned_page_fraction": 1.0,
+    "dominant_scanned": true,
+    "factor_contributions": {
+      "text": 1.3,
+      "visuals": 3.315,
+      "tables": 1.95
+    },
+    "avg_layout_multiplier": 1.6931,
+    "length_multiplier": 1.0,
+    "aggregated_metrics": {
+      "total_words": 0,
+      "total_visuals": 1,
+      "total_tables": 0,
+      "total_boxes": 1
+    },
+    "source_type": "image",
+    "elapsed_seconds": 0.205
+  },
+  {
+    "file": "scanned-2069753721_3722.jpg",
+    "overall_msri": 6.5,
+    "total_pages": 1,
+    "pages_processed": 1,
+    "pages_failed": 0,
+    "contains_scanned_pages": true,
+    "scanned_page_fraction": 1.0,
+    "dominant_scanned": true,
+    "factor_contributions": {
+      "text": 1.3,
+      "visuals": 3.315,
+      "tables": 1.95
+    },
+    "avg_layout_multiplier": 1.6931,
+    "length_multiplier": 1.0,
+    "aggregated_metrics": {
+      "total_words": 0,
+      "total_visuals": 1,
+      "total_tables": 0,
+      "total_boxes": 1
+    },
+    "source_type": "image",
+    "elapsed_seconds": 0.203
+  },
+  {
+    "file": "scanned-500515948.jpg",
+    "overall_msri": 6.5,
+    "total_pages": 1,
+    "pages_processed": 1,
+    "pages_failed": 0,
+    "contains_scanned_pages": true,
+    "scanned_page_fraction": 1.0,
+    "dominant_scanned": true,
+    "factor_contributions": {
+      "text": 1.3,
+      "visuals": 3.315,
+      "tables": 1.95
+    },
+    "avg_layout_multiplier": 1.6931,
+    "length_multiplier": 1.0,
+    "aggregated_metrics": {
+      "total_words": 0,
+      "total_visuals": 1,
+      "total_tables": 0,
+      "total_boxes": 1
+    },
+    "source_type": "image",
+    "elapsed_seconds": 0.23
+  },
+  {
+    "file": "scanned-Handwritten-Concern-Form-reporting-Domestic-Abuse-Good-Example.pdf",
+    "overall_msri": 1.5348,
+    "total_pages": 10,
+    "pages_processed": 10,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 0.5814,
+      "visuals": 0.9534,
+      "tables": 0.0
+    },
+    "avg_layout_multiplier": 2.0986,
+    "length_multiplier": 4.4539,
+    "aggregated_metrics": {
+      "total_words": 70,
+      "total_visuals": 10,
+      "total_tables": 0,
+      "total_boxes": 20
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.475
+  },
+  {
+    "file": "scanned-US465588-paper-patent.pdf",
+    "overall_msri": 1.2062,
+    "total_pages": 2,
+    "pages_processed": 2,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 0.6484,
+      "visuals": 0.4665,
+      "tables": 0.0913
+    },
+    "avg_layout_multiplier": 2.2425,
+    "length_multiplier": 2.0397,
+    "aggregated_metrics": {
+      "total_words": 695,
+      "total_visuals": 2,
+      "total_tables": 1,
+      "total_boxes": 5
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.34
+  },
+  {
+    "file": "scanned-slerexe_company_scanned.pdf",
+    "overall_msri": 6.5,
+    "total_pages": 1,
+    "pages_processed": 1,
+    "pages_failed": 0,
+    "contains_scanned_pages": true,
+    "scanned_page_fraction": 1.0,
+    "dominant_scanned": true,
+    "factor_contributions": {
+      "text": 1.3,
+      "visuals": 3.315,
+      "tables": 1.95
+    },
+    "avg_layout_multiplier": 1.6931,
+    "length_multiplier": 1.0,
+    "aggregated_metrics": {
+      "total_words": 0,
+      "total_visuals": 1,
+      "total_tables": 0,
+      "total_boxes": 1
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.186
+  },
+  {
+    "file": "ubc_enewsletter_guide.pdf",
+    "overall_msri": 2.8371,
+    "total_pages": 10,
+    "pages_processed": 10,
+    "pages_failed": 0,
+    "contains_scanned_pages": false,
+    "scanned_page_fraction": 0.0,
+    "dominant_scanned": false,
+    "factor_contributions": {
+      "text": 1.5111,
+      "visuals": 0.9778,
+      "tables": 0.3482
+    },
+    "avg_layout_multiplier": 2.2542,
+    "length_multiplier": 4.4539,
+    "aggregated_metrics": {
+      "total_words": 2183,
+      "total_visuals": 8,
+      "total_tables": 9,
+      "total_boxes": 27
+    },
+    "source_type": "pdf",
+    "elapsed_seconds": 0.569
+  }
+]

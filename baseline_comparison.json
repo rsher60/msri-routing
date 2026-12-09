@@ -1,0 +1,67 @@
+{
+  "run_timestamp": "2026-08-19T19:48:29.930279",
+  "n_documents": 90,
+  "human_ceiling": {
+    "spearman": 0.9156,
+    "weighted_kappa": 0.8631
+  },
+  "results": [
+    {
+      "score": "overall_msri  (full composite formula)",
+      "loo_weighted_kappa": 0.378,
+      "loo_spearman": 0.549,
+      "pct_of_ceiling_kappa": 43.8
+    },
+    {
+      "score": "page count",
+      "loo_weighted_kappa": 0.3173,
+      "loo_spearman": 0.4874,
+      "pct_of_ceiling_kappa": 36.8
+    },
+    {
+      "score": "log(1 + page count)",
+      "loo_weighted_kappa": 0.3173,
+      "loo_spearman": 0.4874,
+      "pct_of_ceiling_kappa": 36.8
+    },
+    {
+      "score": "word count",
+      "loo_weighted_kappa": 0.3161,
+      "loo_spearman": 0.4564,
+      "pct_of_ceiling_kappa": 36.6
+    },
+    {
+      "score": "log(1 + word count)",
+      "loo_weighted_kappa": 0.3161,
+      "loo_spearman": 0.4564,
+      "pct_of_ceiling_kappa": 36.6
+    },
+    {
+      "score": "image/visual count",
+      "loo_weighted_kappa": 0.1639,
+      "loo_spearman": 0.2691,
+      "pct_of_ceiling_kappa": 19.0
+    },
+    {
+      "score": "table count",
+      "loo_weighted_kappa": 0.363,
+      "loo_spearman": 0.5715,
+      "pct_of_ceiling_kappa": 42.1
+    },
+    {
+      "score": "box count  (paragraphs+tables+visuals)",
+      "loo_weighted_kappa": 0.3685,
+      "loo_spearman": 0.5567,
+      "pct_of_ceiling_kappa": 42.7
+    },
+    {
+      "score": "log(1 + box count)",
+      "loo_weighted_kappa": 0.3685,
+      "loo_spearman": 0.5567,
+      "pct_of_ceiling_kappa": 42.7
+    }
+  ],
+  "best_naive_baseline": "box count  (paragraphs+tables+visuals)",
+  "overall_msri_kappa": 0.378,
+  "composite_beats_best_naive": true
+}

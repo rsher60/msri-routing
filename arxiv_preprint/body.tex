@@ -1,0 +1,272 @@
+\section{Introduction}
+
+A system that answers questions about uploaded PDFs, or summarizes them, pays for each document twice: once to turn the file into text and once for model inference on that text. Routing can lower both costs. A document whose text layer extracts cleanly can go to plain text extraction and a small language model (SLM). A document that needs OCR, a vision-language model (VLM) or a larger model can be sent there instead. LLM routers such as RouteLLM \citep{ong2024routellm} and FrugalGPT \citep{chen2023frugalgpt} already make the model choice per request, from the query and from model outputs. For requests that come with a document, the router also has to judge the document, and it has to do so before inference, from a signal that costs little compared with the inference it is meant to save.
+
+This project started from the intuition that the signal could be how structurally complex the document looks: how much of its content sits in tables, figures, columns and scanned images instead of running text. A memo in plain prose looks easy, and a 10-K filing with a hundred pages of financial tables looks hard. If the intuition holds, a cheap complexity score computed from the PDF tells a router which documents the cheap path will mishandle.
+
+We built that score and tested the intuition. Section 2 states the routing setup and the hypothesis. Section 3 defines structural complexity with a rubric, collects human labels for 90 documents, and benchmarks cheap and model-based predictors of the human label, including their compute cost. Section 4 reports a pre-registered experiment that asks the question the router depends on: do documents rated as more complex lose more text when a cheap extractor reads them? On this corpus they do not. The documents rated most complex extracted well, and the worst losses came from a word-spacing failure that occurred at every complexity level.
+
+\textbf{Contributions.}
+
+\begin{enumerate}
+\def\labelenumi{\arabic{enumi}.}
+\tightlist
+\item
+  We state a \textbf{two-stage routing setup} for document requests, in which an extraction path is chosen before a model, and identify the property a pre-inference signal must predict for the cheap path to be safe: extraction loss.
+\item
+  We release a \textbf{five-tier structural-complexity rubric and a 90-document gold set}, with first-pass and post-re-scoring agreement both reported.
+\item
+  We \textbf{benchmark cheap and model-based predictors of perceived complexity} under one leave-one-out protocol: a closed-form formula, the Multimodal Structural Richness Index (MSRI), single layout counts, a supervised XGBoost model and a 3B zero-shot VLM, with measured compute cost. The CPU-only predictors are statistically tied; the small VLM is near chance and about 280 times slower than MSRI.
+\item
+  We report a \textbf{pre-registered negative result}: perceived structural complexity, whether rated by humans or predicted from layout features, does not predict how much text a cheap extractor loses on this corpus.
+\item
+  We discuss what this implies for \textbf{routing between small and large models}, in particular that the extraction decision has to come before the model decision.
+\end{enumerate}
+
+We do not build a router, run any SLM or LLM on downstream tasks, or measure inference cost. Section 5 separates what the results show from what they suggest, and Appendix A discusses related work.
+
+\section{Problem Setup: Routing Before Inference}
+
+A document request consists of a PDF \(d\) and a task \(q\), such as a question or a summarization instruction. A two-stage pipeline first chooses an extraction path \(e\) (for example, reading the PDF's text layer, running OCR, or passing page images to a VLM), which produces the text \(x_e(d)\) the model will read. It then chooses a model \(m\) from a pool that contains small and large language models. The cost of serving the request is
+
+\[
+C(d, q) = C_{\text{ext}}(e, d) + C_{\text{inf}}\big(m, x_e(d), q\big).
+\]
+
+Both choices have to be made before \(C_{\text{inf}}\) is paid, from a signal \(z(d)\) whose own cost is small relative to it.
+
+Two properties of this setup drive the rest of the paper. First, the model reads only \(x_e(d)\), so content that the extraction path drops is unavailable to every model in the pool, small or large. Second, the cheapest route, a text-layer extractor followed by a small model, is appropriate only for documents where the cheap text \(x_{\text{cheap}}(d)\) is close to the document's content. We write \(\ell(d)\) for the extraction loss of the cheap path, measured against a reference conversion (Section 4.1). A pre-inference signal that protects the cheap route should rank documents by \(\ell(d)\).
+
+The hypothesis we test is that perceived structural complexity \(c(d)\) is such a signal:
+
+\[
+H:\quad \rho_s\big(c(d), \ell(d)\big) > 0,
+\]
+
+where \(\rho_s\) is Spearman's rank correlation. We test \(H\) with \(c(d)\) given by human ratings and by cheap predictors of those ratings. We do not evaluate the second stage, the choice of \(m\), and we do not measure \(C_{\text{inf}}\).
+
+\section{Measuring Perceived Structural Complexity}
+
+\subsection{Rubric and Gold Labels}
+
+We define structural complexity as a property of layout: how much of a document's meaning lives outside its running text, in tables, figures, multi-column arrangements or scanned images. It is independent of subject difficulty and of length. A long novel in plain prose is tier 1. The rubric (Appendix B) has five tiers, from flat single-column text (1) to spatial or schematic content such as blueprints and nested multi-axis tables (5), with a decision tree and a five-document calibration exercise.
+
+The corpus has 110 documents from six families: arXiv preprints, medical articles, product briefs, SEC 10-K filings and annual reports, legal and municipal documents, and scanned images. Three annotators scored the corpus independently. Annotators A1 and A2 agreed moderately (weighted Cohen's \ensuremath{\kappa} \citep{cohen1960,cohen1968} = 0.561); A3 agreed poorly with both (\ensuremath{\kappa} = 0.128 and 0.273) and was excluded, a decision made after seeing these numbers. A1 and A2 then re-scored the 46 documents they disagreed on, each blind to both earlier scores. On the 90 documents that form the evaluation set, agreement after re-scoring is \ensuremath{\kappa} = 0.863 (95\% CI {[}0.78, 0.93{]}). Because only disputed documents were re-scored, this second figure can only rise and overstates single-pass reliability; we treat 0.561 as the reliability of one independent pass. The gold label is the rounded mean of A1 and A2. Appendix D gives the full annotation record, and Table 3 (Section 6) lists every exclusion and data issue in one place.
+
+\textbf{What the human label measures.} The annotation guide puts this definition into practice through extraction. It asks annotators to rate ``how difficult it would be for an automated system to extract and interpret'' a document's content, and each tier definition includes a prediction about extraction; tier 1, for example, reads ``A basic text extractor would capture the full content perfectly'' (Appendix B quotes all five). Annotators judged this from the page alone, spending 60 to 90 seconds looking at each document's structure without reading it, and the rubric's criteria are visual: columns, tables, figures, scanned pages and whether text can be selected. The gold label is therefore a visual judgment of expected extraction difficulty, which we call perceived structural complexity. The separation between layout and extraction that this paper reports comes from measurement, not from the instructions: Section 4 compares the annotators' expectations, and features that predict them, with the extraction loss we measured. A rubric worded in purely visual terms might yield different labels; we did not test one.
+
+\textbf{Documents without a text layer.} Tier 4 covers scans, image files and PDFs whose text cannot be selected. For these documents the cheap path has no text to read, so they form a separate routing regime: a check for an extractable text layer can identify them before any complexity judgment is needed. MSRI's scanned-page flag (Appendix C) is one such check, though it has not been tested against human labels. The evaluation set contains no document from the scanned-image family and none whose pages are mostly scanned, so the results in this paper concern PDFs with a usable text layer.
+
+\subsection{The MSRI Score}
+
+MSRI, the Multimodal Structural Richness Index, is a closed-form score computed from \texttt{pdfplumber} output. For each page it counts words, raster images and tables, converts them into three bounded densities, and takes a weighted sum (text 0.20, visual 0.51, tables 0.30). It scales that sum by a multiplier that grows with the number of layout boxes (paragraphs, tables and images) on the page. The document score averages the page scores and applies a logarithmic length multiplier. Documents whose pages are mostly scanned receive a fixed override score. Appendix C gives the equations. The weights were recovered by regressing the gold labels on the three factor components, so they were fit on the evaluation documents; Section 3.4 (Table 1) reports a fully nested estimate that removes this bias, and Appendix E gives the refit weights.
+
+\subsection{Evaluation Protocol}
+
+All predictors are scored against the gold label with weighted \ensuremath{\kappa} and with Spearman's \ensuremath{\rho} \citep{spearman1904}, using leave-one-out cross-validation. A continuous score is mapped to tiers by quantile calibration: each held-out document is placed at its percentile rank among the training documents and assigned the tier that reproduces the training label frequencies. Every predictor except the VLM, which outputs tiers directly, receives the same calibration. Confidence intervals come from a 2,000-replicate percentile bootstrap \citep{efron1979} that resamples documents and reruns the whole procedure.
+
+\subsection{Results: Accuracy and Cost of the Pre-Check}
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.6296}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.2407}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.1296}}@{}}
+\caption{Agreement with the human gold label (n = 90, leave-one-out). Brackets give the 95\% bootstrap CI.}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Predictor
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Weighted \ensuremath{\kappa}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Spearman \ensuremath{\rho}
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Predictor
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Weighted \ensuremath{\kappa}
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Spearman \ensuremath{\rho}
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Human, first independent pass (A1 vs.~A2) & 0.561 & \\
+MSRI, locked weights & 0.378 {[}0.24, 0.51{]} & 0.549 \\
+MSRI, weights refit inside each fold (fully nested) & 0.342 & 0.546 \\
+Layout-box count & 0.369 & 0.557 \\
+Table count & 0.363 & 0.572 \\
+XGBoost on 8 layout features & 0.332 & 0.530 \\
+Qwen2.5-VL 3B, zero-shot, 3 pages per document (n = 87) & 0.057 & 0.224 \\
+\end{longtable}
+
+MSRI reaches about two-thirds of the first-pass human agreement (0.378 against 0.561). With only three weights fit to the labels and no trained model, it is statistically tied with a plain count of layout boxes and with an XGBoost regressor \citep{chen2016xgboost} trained on eight raw layout features that exclude MSRI's own output. Its advantage over the box count is that it splits the score into text, visual and table shares; it is not more accurate.
+
+The VLM baseline is a small model, Qwen2.5-VL 3B \citep{bai2025qwen}, run locally through Ollama at temperature 0, shown the rubric and three pages per document, with no calibration. It scored near chance and rated most documents tier 1. This is a weak baseline: the model is small and uncalibrated, and its Spearman \ensuremath{\rho}, which calibration would not change, is 0.224. Reading more pages did not help on the one document we tried. On all 139 pages of a 10-K filing that both annotators rated tier 5, the model's highest per-page rating was tier 3.
+
+Cost matters as much as accuracy for a pre-inference signal. On that 139-page filing, MSRI's feature extraction and scoring took 11.76 seconds; the local VLM took 55.4 minutes, about 24 seconds per page, roughly 280 times longer. Across the 110-document corpus (median 10 pages), MSRI took a median of 0.8 seconds per document on a CPU, with no model call. Box count and XGBoost use the same extraction and cost about the same.
+
+At this point the CPU-only predictors are an adequate and inexpensive measure of how complex a document looks to an annotator, and the small VLM is neither accurate nor cheap in this configuration. Section 4 tests whether perceived complexity is what the router needs.
+
+\section{A Pre-Registered Test of the Routing Hypothesis}
+
+\subsection{Design}
+
+Before computing any loss value we committed the loss metrics, predictors, primary test, sensitivity set and the acceptance rule for the reference to a private development repository (see the Reproducibility Statement). The analysis script checks a hash of that configuration and refuses to run if it has changed.
+
+For each of the 90 documents we compare the text returned by \texttt{pdfplumber} 0.11.10 (default \texttt{extract\_text()} settings; MSRI reads its features from the same library) against a reference conversion by Docling 2.156.0 \citep{auer2024docling} with OCR enabled and TableFormer in accurate mode. Docling converted all 90 documents (2,738 pages) without error. Both texts are Unicode-normalized, lowercased and stripped of markdown syntax and punctuation. The metrics are:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Sequence loss} \(\ell(d)\): 1 minus the multiset recall of the reference's word 4-grams in the cheap output. It rises when words are missing, wrong or out of order.
+\item
+  \textbf{Text loss} (1 minus unigram recall) and \textbf{order loss} (sequence loss minus text loss), which separate missing words from scrambled ones.
+\item
+  \textbf{Table-row loss:} the share of reference table rows with at least two non-empty cells whose tokens do not appear in order on one line of the cheap output (56 documents have such rows).
+\end{itemize}
+
+The primary test of \(H\) is Spearman's \ensuremath{\rho} between MSRI and sequence loss on all 90 documents, with a bootstrap confidence interval, plus a paired bootstrap of the difference between MSRI's \ensuremath{\rho} and the box count's \ensuremath{\rho}. A sensitivity set drops the two documents with at least 10\% scanned pages.
+
+\subsection{Validating the Reference}
+
+Docling is itself a model, so its output was checked before use. The pre-registered rule required at least 24 of 30 sampled pages (two pages from each of three documents per gold tier) to be rated usable or minor by a human checker comparing the conversion with the rendered page; the checker saw no scores or tiers. The result was 21 usable, 6 minor and 3 unusable (27 of 30), with at least 5 of 6 acceptable pages in every tier, so the reference was accepted. The three unusable pages are dominated by images, which Docling replaces with a placeholder. Two pages appeared to be missing their first paragraph; in both, the paragraph had started on the previous page, and Docling assigns it to that page, where we confirmed it is present. Loss is computed per document, so this has no effect on the results.
+
+\subsection{Results}
+
+\begin{longtable}[]{@{}lllll@{}}
+\caption{Spearman \ensuremath{\rho} between each predictor and extraction loss (n = 90; 56 for table-row loss; 87 for the VLM). Only the MSRI and sequence-loss cell is the pre-registered test; the others are exploratory.}\tabularnewline
+\toprule\noalign{}
+Predictor & Sequence loss & Text loss & Order loss & Table-row loss \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+Predictor & Sequence loss & Text loss & Order loss & Table-row loss \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+MSRI & \textbf{\ensuremath{-}0.22} {[}\ensuremath{-}0.43, \ensuremath{-}0.003{]} & 0.01 & \ensuremath{-}0.27 & \ensuremath{-}0.24 \\
+Layout-box count & \ensuremath{-}0.28 & \ensuremath{-}0.04 & \ensuremath{-}0.40 & \ensuremath{-}0.32 \\
+Page count & \ensuremath{-}0.31 & \ensuremath{-}0.07 & \ensuremath{-}0.48 & \ensuremath{-}0.34 \\
+Word count & \ensuremath{-}0.31 & \ensuremath{-}0.10 & \ensuremath{-}0.33 & \ensuremath{-}0.30 \\
+Human gold tier (mean) & \ensuremath{-}0.06 & 0.00 & \ensuremath{-}0.08 & \ensuremath{-}0.22 \\
+VLM tier & \ensuremath{-}0.11 & \ensuremath{-}0.01 & \ensuremath{-}0.09 & 0.04 \\
+\end{longtable}
+
+MSRI correlates negatively with sequence loss (\ensuremath{\rho} = \ensuremath{-}0.22, 95\% CI {[}\ensuremath{-}0.43, \ensuremath{-}0.003{]}): documents it rates more complex lost, if anything, slightly less text. \(H\) is not supported. The box count does no better (difference in \ensuremath{\rho}, MSRI minus box count: +0.06, CI {[}\ensuremath{-}0.05, 0.17{]}), and the sensitivity set agrees (\ensuremath{\rho} = \ensuremath{-}0.24, CI {[}\ensuremath{-}0.44, \ensuremath{-}0.02{]}, n = 88). Used to flag the half of the corpus with above-median loss, MSRI has a ROC AUC of 0.38. The human tiers are not predictive either (\ensuremath{\rho} = \ensuremath{-}0.06, CI {[}\ensuremath{-}0.29, 0.16{]}), so the failure is not a matter of MSRI approximating human judgment poorly. Because the guide asked annotators to anticipate extraction difficulty (Section 3.1), this is also a test of visual judgments of extraction difficulty, and those judgments did not predict measured loss. No measure of perceived complexity predicts text loss (all \textbar \ensuremath{\rho}\textbar{} \ensuremath{\le} 0.12 across the predictors we tested), and every size-related measure correlates negatively with order loss: longer documents lost a smaller share of their word sequence.
+
+MSRI's table share might be expected to predict table-row loss. It does not, once overall MSRI is controlled for (partial \ensuremath{\rho} = 0.06).
+
+\subsection{Where the Loss Occurs}
+
+Median sequence loss is 0.05 for the ten 10-K filings, 0.09 for the four legal documents and 0.51 for the 47 arXiv papers. Each 10-K filing lost between 2.5\% and 7.4\% of its word 4-grams. These long, table-dense documents are among those humans and MSRI rate as most complex, and their text layers extract cleanly.
+
+The arXiv losses have a specific cause. On 32 of the 47 papers, \texttt{pdfplumber}'s default extraction drops the spaces between words, so a sentence comes out as one long token (``whilegenerativeartificialintelligence''). We count a paper as affected when more than 2\% of its normalized tokens are 20 or more characters long; the count depends on this rule. This is real loss for any retrieval or summarization step that receives the text. It follows from how the PDF encodes glyph spacing, not from layout: the affected papers span every human tier from 1 to 5 (median 4), and MSRI's correlation with the share of run-together tokens is 0.08. In an exploratory analysis that was not pre-registered, removing the 32 affected papers makes the MSRI correlation more negative (\ensuremath{\rho} = \ensuremath{-}0.45, CI {[}\ensuremath{-}0.69, \ensuremath{-}0.17{]}, n = 58), so the spacing failure does not by itself explain the result.
+
+\subsection{Disclosed Correction for Reference Markup}
+
+A code review after the pre-registered analysis found text in Docling's markdown that the cheap extractor can never produce. HTML escapes turn into tokens (\texttt{\&amp;} becomes ``amp''; 1,038 occurrences in 54 documents), placeholders such as \texttt{\textless{}!-\/-\ image\ -\/-\textgreater{}} (831 in 79 documents) and \texttt{\textless{}!-\/-\ formula-not-decoded\ -\/-\textgreater{}} (510 in 23) are present, and link URLs are kept. The pre-registered metric counts all of these as lost text. In table-row loss, a merged cell that Docling repeats across columns (17\% of qualifying rows) makes a fully recovered row count as lost. Removing these artifacts and rerunning the same tests, an analysis that was not pre-registered, gives \ensuremath{\rho} = \ensuremath{-}0.21 (CI {[}\ensuremath{-}0.41, +0.01{]}) for MSRI against sequence loss, a box-count difference of +0.05 (CI {[}\ensuremath{-}0.06, +0.15{]}), \ensuremath{\rho} = \ensuremath{-}0.22 (CI {[}\ensuremath{-}0.42, \ensuremath{-}0.004{]}) on the sensitivity set, and \ensuremath{\rho} = \ensuremath{-}0.29 against table-row loss. The conclusion that perceived complexity does not predict loss is unchanged. Whether the correlation is reliably negative depends on this artifact handling, so we describe the result as non-positive, not as reversed.
+
+\section{Implications for Routing Between Small and Large Models}
+
+The results separate two properties that the routing intuition treated as one. Perceived structural complexity describes the page as a reader sees it; annotators can rate it with moderate reliability, and cheap features can predict it. Extraction difficulty depends on how faithfully the PDF's text layer encodes that page, including properties such as glyph spacing that are invisible on the rendered page. On this corpus the two are unrelated. The paragraphs below follow from the setup in Section 2 and the results in Section 4; none of them is a measured result, since we did not run any router, SLM or LLM on downstream tasks.
+
+\textbf{The extraction decision comes first.} In the setup of Section 2 the model reads only \(x_e(d)\), so words that the extractor drops are absent from every model's input, and choosing a larger model at inference time cannot restore them. Routing on perceived complexity would send documents like the 10-K filings, which extracted well, to a more expensive path, and would leave documents like the affected arXiv papers on the cheap path, where their losses happen before inference. A router should therefore first decide how to extract a document (trust the text layer, change extractor, or use OCR or a VLM) and then choose between small and large models for the task.
+
+\textbf{The extraction decision needs its own signal.} The run-together tokens that marked the arXiv failure can be counted in the cheap output, at no more cost than MSRI, since both start from the same \texttt{pdfplumber} pass. Other candidates that use only the cheap output are the share of tokens found in a dictionary and the agreement between two cheap extractors. We have not tested any of these as predictors of \(\ell(d)\); Section 7 describes how we plan to.
+
+\textbf{The model decision is a separate, open question.} Once the text is intact, perceived complexity might still indicate which documents need a larger model, for example tasks that require reasoning over many tables. This paper does not test that.
+
+\textbf{A small model as the pre-check.} A different design lets a small VLM read page images and decide the route. Zero-shot and uncalibrated, the 3B model we tested rated most documents tier 1 and took about 24 seconds per page, so in this configuration it was neither accurate enough nor cheap enough to act as the pre-check. Larger or fine-tuned models may do better; we did not test them.
+
+The complexity score still has uses. It describes a corpus cheaply, and its factor shares are a reasonable starting point for choosing handling, such as table-aware extraction for table-dominated documents. That mapping is a proposal; the one direct test we ran, table share against table-row loss, was negative.
+
+\section{Limitations}
+
+Table 3 collects every exclusion, correction and data issue in the study, with its size and its effect on the results. The broader limits of scope follow the table.
+
+\begin{longtable}[]{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.2857}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.1905}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.4381}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 6\tabcolsep) * \real{0.0857}}@{}}
+\caption{Exclusions, corrections and data issues. ``Where'' gives the section or appendix that reports each one.}\tabularnewline
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Issue
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Size
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Handling and effect on results
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Where
+\end{minipage} \\
+\midrule\noalign{}
+\endfirsthead
+\toprule\noalign{}
+\begin{minipage}[b]{\linewidth}\raggedright
+Issue
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Size
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Handling and effect on results
+\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+Where
+\end{minipage} \\
+\midrule\noalign{}
+\endhead
+\bottomrule\noalign{}
+\endlastfoot
+Annotator A3 excluded after agreement was computed & 1 of 3 annotators (\ensuremath{\kappa} 0.128 and 0.273 with the others) & Gold label uses A1 and A2 only & 3.1, D \\
+Re-scoring limited to disputed documents & 46 of 93 documents & Agreement rises from 0.561 to 0.863, which overstates reliability; 0.561 is reported as single-pass reliability & 3.1, D \\
+Source file lost before re-scoring & 7 documents & Original scores kept & D \\
+Disagreement after re-scoring & 7 documents & The two scores are averaged & D \\
+Consensus label with no feature record & 3 of 93 documents & Excluded, leaving n = 90 & D \\
+Rubric wording refers to extraction & All five tiers & Label read as a visual judgment of expected extraction difficulty & 3.1, B \\
+No mostly scanned documents & 0 in the evaluation set & Results cover PDFs with a usable text layer only; the scanned override is untested & 3.1, C \\
+Partly scanned documents & 2 with at least 10\% scanned pages & Excluded in the sensitivity set; \ensuremath{\rho} = \ensuremath{-}0.24 without them & 4.1, 4.3 \\
+Formula weights fit on the evaluation documents & 3 weights & Fully nested \ensuremath{\kappa} = 0.342 reported alongside 0.378 & 3.2, 3.4, E \\
+VLM did not score every document & 3 of 90 documents & VLM results use n = 87 & 3.4 \\
+Reference checked by one checker & 30 pages & 27 of 30 acceptable; agreement on the check cannot be reported & 4.2 \\
+Docling timeout not enforced & 1 document (197 pages, 59 minutes) & Output complete and used & 6 \\
+Empty reference pages & 24 pages in 6 documents & Slightly understates those documents' loss & 6 \\
+Reference markup counted as loss & Escapes in 54 documents, placeholders in 79 & Post hoc correction gives \ensuremath{\rho} = \ensuremath{-}0.21 {[}\ensuremath{-}0.41, +0.01{]}; result described as non-positive & 4.5 \\
+Word-spacing count depends on a threshold & 32 of 47 arXiv papers & Rule: more than 2\% of tokens 20 or more characters long & 4.4 \\
+\end{longtable}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Scope of the negative result.} It covers one cheap extractor (\texttt{pdfplumber} with default settings), one reference (Docling) and loss of words. It does not measure loss of table structure, text inside images (absent from both outputs), or downstream answer quality. Another extractor could produce a different loss profile, although the negative correlation remains after the spacing-affected papers are removed.
+\item
+  \textbf{No inference measurements.} We measured the cost of computing the routing signal and of one VLM baseline. We did not measure SLM or LLM inference cost, token counts or answer quality under any routing policy.
+\item
+  \textbf{VLM baseline.} A 3B model, uncalibrated, reading three pages. It does not represent larger VLMs.
+\item
+  \textbf{Sample.} Ninety documents chosen to span the complexity range, not a random sample of any deployment. No mainly scanned document is in the evaluation set, so the result says nothing about documents without a usable text layer.
+\end{itemize}
+
+\section{Conclusion and Next Steps}
+
+Annotators can rate how structurally complex a PDF looks with moderate reliability, and cheap layout features predict that rating about as well as a supervised model and far better than a small VLM, at a small fraction of the VLM's cost. In a pre-registered test, neither the predicted nor the human rating predicted how much text a cheap extractor loses. The documents rated most complex extracted well, and the largest losses came from a spacing failure that occurred at every tier. A router that sends documents between small and large models therefore needs a direct, cheap estimate of extraction quality, and should act on it before it chooses a model.
+
+Our next study will test such estimates, computed from the cheap extraction itself, against extraction loss on a new held-out corpus, since the run-together-token signal was found on this one. It will also measure what this paper did not: inference cost, latency and answer quality for each extraction route and model size.
+
+\subsection*{AI Use Statement}
+\addcontentsline{toc}{subsection}{AI Use Statement}
+
+Generative AI tools were used for coding assistance and draft editing. \confirm{Check that this matches how you used AI tools; edit if not.}
+
+\subsection*{Reproducibility Statement}
+\addcontentsline{toc}{subsection}{Reproducibility Statement}
+
+Code, configuration, per-document losses and a full technical report are in the project repository at \url{https://github.com/rsher60/msri-routing}. The pre-registered configuration (\texttt{extraction\_loss/analysis\_config.json}) was committed on 5 December 2026 in a private development repository (commit \texttt{5209485}), before any loss value was computed. The released repository was created later with fresh history and does not contain that commit; it includes the configuration file, byte-identical to the pre-registered version, and its README lists the file's SHA-256 hash. Versions: \texttt{pdfplumber} 0.11.10; Docling 2.156.0 (docling-core 2.109.0, RapidOCR 3.10.0). Bootstrap seeds: 20261205 for Section 4, 20260816 for Section 3. XGBoost: 100 estimators, maximum depth 3, learning rate 0.05.
+
+\subsection*{Ethics Statement}
+\addcontentsline{toc}{subsection}{Ethics Statement}
+
+Human annotation consisted of rating the visual layout of documents on a five-tier rubric. Annotators are referred to by role only, and no information about them is reported. Annotators were not paid. \confirm{State where the 110 documents came from and that they are public or licensed for this use.}
