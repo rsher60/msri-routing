@@ -51,7 +51,7 @@ The extraction-loss analysis plan (`extraction_loss/analysis_config.json`, SHA-2
   year          = {2026},
   eprint        = {2612.14284},
   archivePrefix = {arXiv},
-  primaryClass  = {cs.CL},
+  primaryClass  = {cs.AI},
   url           = {https://arxiv.org/abs/2612.14284}
 }
 ```
