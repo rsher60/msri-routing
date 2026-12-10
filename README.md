@@ -2,6 +2,8 @@
 
 Code, data and paper sources for *Layout Complexity Does Not Predict Extraction Loss: A Pre-Registered Test of a Routing Signal for Small and Large Language Models* (Riddhiman Sherlekar).
 
+Paper: [arXiv:2612.14284](https://arxiv.org/abs/2612.14284)
+
 The paper tests whether how structurally complex a PDF looks predicts how much text a cheap extractor (`pdfplumber`) loses against a reference conversion (Docling). It introduces MSRI (Multimodal Structural Richness Index), a closed-form layout score, and compares it with human ratings, single layout counts, XGBoost and a small vision-language model.
 
 ## Contents
@@ -39,6 +41,20 @@ python kappa_pairwise.py
 ## Pre-registration
 
 The extraction-loss analysis plan (`extraction_loss/analysis_config.json`, SHA-256 `9dfdae7f6f59129562d8510b380e4f6d775c7f80d0efa384a2d070c436614f8c`) was committed on 2026-12-05 in the private development repository (commit `5209485`), before any loss value was computed. This public repository was created later with fresh history, so that commit is not part of it. The file here is byte-identical to the pre-registered version, and `extraction_loss/analysis.py` refuses to run if the configuration differs from its first committed version.
+
+## Citation
+
+```bibtex
+@misc{sherlekar2026layout,
+  title         = {Layout Complexity Does Not Predict Extraction Loss: A Pre-Registered Test of a Routing Signal for Small and Large Language Models},
+  author        = {Sherlekar, Riddhiman},
+  year          = {2026},
+  eprint        = {2612.14284},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  url           = {https://arxiv.org/abs/2612.14284}
+}
+```
 
 ## License
 
